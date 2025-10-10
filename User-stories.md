@@ -5,11 +5,14 @@
 3. As a user, I want to filter the courses by cost of living, so that I can filter which results fit my budget.
 4. As a user, I want to filter the courses by country, so that I can see the countries I am interested in.
 5. As a user, I want to filter the universities by availability of public transport, so that I can see the universities I can commute easily to.
+6. As a user, I want to filter universities by language of instruction so that I can study in a language I am comfortable with.
+
 6. As a user, I want to see available scholarships for each university so that I can plan financially.
 7. As a user, I want to search universities by name so that I can quickly find the one I am looking for.
 8. As a user, I want to see the list of available courses for each university so that I can explore my study options.
 9. As a user, I want to see admission requirements for each course so that I can understand eligibility criteria.
 10. As a user, I want to recover my account if I forget my password so that I don’t lose access.
+
 
 11. As a logged user, I want to review my university so that other students can have honest opinions about it.
 12. As a logged user, I want to see reviews by another students so that I can have honest opinions about the universities.
