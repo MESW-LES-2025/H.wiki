@@ -8,7 +8,7 @@ This document describes the domain analysis of the project, identifying its main
 
 The platform aims to help students explore **university courses and institutions** in Portugal and abroad.  
 It provides detailed information, filtering options, and personalized recommendations to assist students in making informed study choices.  
-Users can browse, compare, and save favorite universities and courses, while administrators ensure data accuracy through DGES imports and content moderation.
+Users can browse, compare, and save favorite universities and courses, while administrators ensure data accuracy and content moderation.
 
 ---
 
