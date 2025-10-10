@@ -8,3 +8,5 @@
 5. As a user, I want to filter the courses by cost of living, so that I can filter which results fit my budget.
 6. As a user, I want to filter the courses by country, so that I can see the countries I am interested in.
 7. As a user, I want to filter the universities by availability of public transport, so that I can see the universities I can commute easily to.
+8. As a user, I want to save my favorite universities so that I have direct access to them.
+9. 
