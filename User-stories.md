@@ -16,7 +16,7 @@
 | Profile Editing | High | As a user, I want to edit my profile so that I keep my personal information updated |
 | Filter by Cost of Living | High | As a user, I want to filter the courses by cost of living so that I can filter which results fit my budget |
 | Filter by Country | High | As a user, I want to filter the courses by country so that I can see the countries I am interested in |
-| Filter by Public Transport | Medium | As a user, I want to filter the universities by availability of public transport so that I can see the universities I can commute easily to |
+| Filter by Mobility | Medium | As a user, I want to filter the universities by availability of public transport so that I can see the universities I can commute easily to |
 | Filter by Language | High | As a user, I want to filter universities by language of instruction so that I can study in a language I am comfortable with |
 | View Scholarships | High | As a user, I want to see available scholarships for each university so that I can plan financially |
 | Search by Name | High | As a user, I want to search universities by name so that I can quickly find the one I am looking for |
