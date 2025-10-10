@@ -21,3 +21,6 @@
 
 17. As an administrator, I want to add or edit university information so that the data on the platform stays accurate and up to date.
 18. As an administrator, I want to moderate reviews and remove inappropriate content so that the community maintains a respectful environment.
+
+19. As a premium user, I want to access predictive analytics (e.g., chances of admission) so that I can make better-informed decisions.
+20. As a premium user, I want to receive personalized course suggestions based on my profile and previous activity.
