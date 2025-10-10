@@ -1,3 +1,11 @@
+| Identifier | Description |
+|---|---|
+| User  | A non-authenticated user. Can freely browse the catalog of courses and institutions, use filters, and view detailed pages, but cannot save favorites, compare courses, or leave feedback. Can register or log in to access more features. |
+| Visitor | User without account, can create an account or log on to an existing one. |
+| Registered User | An authenticated user (with an account created via email, Google, or Microsoft). Can do everything a Visitor can plus: save courses as favorites, create personalized lists, compare courses, and (in future versions) leave reviews or ratings. |
+| Administrator | A user with full administrative permissions. Can manage the catalog, approve or edit imported data, manually create or edit institutions and courses, manage users and roles, and configure taxonomies (areas, regions, etc.). |
+| OAuth API | API used to register and authenticate users. |
+
 **Project's user stories**
 
 1. As a user, I want to create an account so that I can have access to my preferences.
