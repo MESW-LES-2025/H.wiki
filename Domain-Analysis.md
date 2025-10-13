@@ -14,6 +14,9 @@ Users can browse, compare, and save favorite universities and courses, while adm
 
 ## **2. Actors**
 
+
+<img width="506" height="352" alt="actors" src="https://github.com/user-attachments/assets/8b831e33-7b8c-4d68-817b-e22d55ea59fc" />
+
 | **Identifier** | **Description** |
 |-----------------|-----------------|
 | **Visitor** | Non-registered user. Can browse the catalog of universities and courses, view details, and use filters. Can create an account or log in to access more features. |
