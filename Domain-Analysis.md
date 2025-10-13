@@ -14,8 +14,8 @@ Users can browse, compare, and save favorite universities and courses, while adm
 
 ## **2. Actors**
 
+<img width="591" height="400" alt="Screenshot from 2025-10-13 12-54-38" src="https://github.com/user-attachments/assets/e4bfd5b6-7826-4314-b678-78cc5acaa367" />
 
-<img width="506" height="352" alt="actors" src="https://github.com/user-attachments/assets/8b831e33-7b8c-4d68-817b-e22d55ea59fc" />
 
 | **Identifier** | **Description** |
 |-----------------|-----------------|
