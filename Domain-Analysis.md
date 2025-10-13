@@ -19,9 +19,9 @@ Users can browse, compare, and save favorite universities and courses, while adm
 
 | **Identifier** | **Description** |
 |-----------------|-----------------|
-| **Visitor** | Non-registered user. Can browse the catalog of universities and courses, view details, and use filters. Can create an account or log in to access more features. |
-| **Registered User** | Authenticated user (via email, Google, or Microsoft). Can save favorites, manage personal lists, and (in future versions) leave reviews or ratings. |
-| **Premium User** | Registered user with a paid plan. Has access to advanced features such as ??? TBD |
+| **Unauthenticated User** | Non-registered user. Can browse the catalog of universities and courses, view details, and use filters. Can create an account or log in to access more features. |
+| **Authentucated User** | Logged in user. Can save favorites, manage personal lists, and leave reviews or ratings. |
+| **Premium User** | Registered user with a paid plan. Has access to advanced features such as ? |
 | **Administrator** | User responsible for maintaining data consistency, moderating content, and managing user accounts and permissions. |
 | **OAuth API** | External service used to authenticate users securely (Google/Microsoft login). |
 
