@@ -1,4 +1,4 @@
-# 🎓 **Welcome to the Project Wiki**
+# 🎓 **Welcome to the LES Project Wiki**
 
 Welcome to the official wiki of our project developed as part of the LES course.  
 This documentation provides a complete overview of the project’s **vision**, **domain**, **actors**, and **requirements**, serving as a central point for understanding the system’s design and purpose.
