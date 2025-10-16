@@ -1,8 +1,8 @@
 | Identifier | Description |
 |---|---|
-| User  | A non-authenticated user. Can freely browse the catalog of courses and institutions, use filters, and view detailed pages, but cannot save favorites, compare courses, or leave feedback. Can register or log in to access more features. |
-| Visitor | User without account, can create an account or log on to an existing one. |
-| Registered User | An authenticated user (with an account created via email, Google, or Microsoft). Can do everything a Visitor can plus: save courses as favorites, create personalized lists, compare courses, and (in future versions) leave reviews or ratings. |
+| User  | A generic entity that represents any person interacting with the system. |
+| Unauthenticated User | User without account, can create an account or log on to an existing one. Can freely browse the catalog of courses and institutions, use filters, and view detailed pages, but cannot save favorites, compare courses, or leave feedback. Can register or log in to access more features. |
+| Authenticated User | An authenticated user (with an account created via email, Google, or Microsoft). Can do everything a Visitor can plus: save courses as favorites, create personalized lists, compare courses, and (in future versions) leave reviews or ratings. |
 | Administrator | A user with full administrative permissions. Can manage the catalog, approve or edit imported data, manually create or edit institutions and courses, manage users and roles, and configure taxonomies (areas, regions, etc.). |
 | OAuth API | API used to register and authenticate users. |
 
@@ -13,7 +13,7 @@
 | Title | Priority | Description |
 |-------|----------|-------------|
 | Account Creation | High | As a user, I want to create an account so that I can have access to my preferences |
-| Profile Editing | High | As a user, I want to edit my profile so that I keep my personal information updated |
+| Sign in | High | As a user, I want to enter my account so that I can have access to my preferences |
 | Filter by Cost of Living | High | As a user, I want to filter the courses by cost of living so that I can filter which results fit my budget |
 | Filter by Country | High | As a user, I want to filter the courses by country so that I can see the countries I am interested in |
 | Filter by Mobility | Medium | As a user, I want to filter the universities by availability of public transport so that I can see the universities I can commute easily to |
@@ -34,6 +34,7 @@
 | Save Favorite Universities | Medium | As a logged user, I want to save my favorite universities so that I have direct access to them |
 | Manage Favorites List | Medium | As a logged user, I want to manage my list of favorite universities so that I can add or remove them anytime |
 | Change Password | High | As a logged user, I want to change my password so that my account remains secure |
+| Profile Editing | High | As a user, I want to edit my profile so that I keep my personal information updated |
 
 ## Administrator Stories
 
