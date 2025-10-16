@@ -83,23 +83,14 @@ Although these elements may interact with the platform, they are not maintained 
 The domain model defines the conceptual structure of the system and the relationships between its core entities.  
 Each element represents a distinct component of the higher education environment and contributes to the overall functionality of the platform.
 
-The **User** entity is central to the system. A user may register, authenticate, and perform several actions depending on their assigned role.  
-Three main user types are identified: **Student**, **Premium User**, and **Administrator**.  
-Students represent the standard user group with access to basic features such as browsing and reviewing universities or courses.  
-Premium users extend this functionality by accessing advanced analytical and personalised tools.  
-Administrators oversee the platform’s integrity, manage data accuracy, and moderate user activity.
+Users are categorized into three types: Students, Premium Users (with subscription-based features), and Administrators (platform managers). Students can browse content, write Reviews, and save Favourites for courses or universities.
 
-The **University** entity serves as the top-level organisational unit.  
-Each university is composed of one or more **Courses**, which represent structured academic programmes available to students.  
-Every course is further divided into **Subjects**, and each subject is taught by one or more **Professors**.  
-This hierarchy captures the academic composition of higher education institutions and provides the foundation for detailed browsing and comparison features.
+The academic structure centers on Universities, which offer multiple Courses and operate through Campus locations. Each Course consists of Curricular Units taught by Professors. Courses are classified by type (Bachelor, Master, Doctorate) and have associated Admission Requirements and Scholarships.
 
-Users may interact with these entities by submitting **Reviews**, which serve as qualitative feedback and contribute to community engagement.  
-Each review is written by a single user and may refer to a specific university, course, subject, or professor.  
-This relationship allows the platform to gather diverse perspectives on teaching quality and institutional experience.
+Key relationships include Universities offering Courses, Students creating Reviews and Favourites, and Courses being composed of Curricular Units. This structure supports the platform's core functionality: enabling students to explore, compare, and make informed decisions about higher education opportunities.
 
-Although not explicitly represented in this diagram, additional conceptual entities such as **Favourite**, **Scholarship**, and **Recommendation** extend the system’s functionality.  
-Favourites allow users to bookmark institutions or courses, Scholarships provide information about financial support opportunities, and the Recommendation component analyses user data to suggest academic paths aligned with personal interests.
+<img width="1027" height="679" alt="image" src="https://github.com/user-attachments/assets/0f6ae5d4-3d2a-42c6-ba52-ee005f029e70" />
+
 
 
 ### **Textual Diagram**
