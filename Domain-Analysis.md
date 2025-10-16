@@ -89,6 +89,3 @@ Key relationships include Universities offering Courses, Students creating Revie
 
 <img width="1027" height="679" alt="image" src="https://github.com/user-attachments/assets/0f6ae5d4-3d2a-42c6-ba52-ee005f029e70" />
 
-
-
-### **Textual Diagram**
