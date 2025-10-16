@@ -78,8 +78,6 @@ Although these elements may interact with the platform, they are not maintained 
 
 ## **5. Domain Model**
 
-### **Main Entities**
-
 The domain model defines the conceptual structure of the system and the relationships between its core entities.  
 Each element represents a distinct component of the higher education environment and contributes to the overall functionality of the platform.
 
