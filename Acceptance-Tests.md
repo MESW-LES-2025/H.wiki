@@ -56,3 +56,45 @@ Given the user is editting his profile <br>
 When the user clicks in the save button <br>
 Then the user should be redirected to his profit page <br>
 And then the user should see the updated information
+
+### Courses Page
+
+#### Content Visualization
+
+Given the user is in the 'Courses' Page <br>
+Then the user should see courses available
+
+#### Search Bar Filter
+
+Given the user in in the 'Courses' Page <br>
+When the user types something the the search bar <br>
+And then clicks the search button <br>
+Then the user should see the filtered list of courses
+
+#### Location Filter
+
+Given the user in in the 'Courses' Page <br>
+When the user clicks in the 'Location' filter button <br>
+Then the user should see a popup window with the available locations which he can filter by
+
+#### Apply Location Filter
+
+Given the user in in the Location Filter Popup <br>
+When the user checks some locations <br>
+And then click in the 'Apply Filters' button <br>
+Then the popup window should close <br>
+And then the user should see the filtered courses
+
+#### Program Type Filter
+
+Given the user in in the 'Courses' Page <br>
+When the user clicks in the 'Program Type' filter button <br>
+Then the user should see a popup window with the available program types which he can filter by
+
+#### Apply Program type Filter
+
+Given the user in in the Program Type Filter Popup <br>
+When the user checks some program types <br>
+And then click in the 'Apply Filters' button <br>
+Then the popup window should close <br>
+And then the user should see the filtered courses
