@@ -20,10 +20,11 @@ And then the user should remain in the same page
 
 Given the user is on the registration page
 When the users enters valid credentials
-And clicks the loginbutton
+And clicks the login button
 Then the user should be redirected to his profile page
 
 Given the user is on the registration page
-When the users enters valid credentials
-And clicks the loginbutton
-Then the user should be redirected to his profile page
+When the users enters invalid credentials
+And clicks the login button
+The user should see a error message
+And then the user should remain in the same page
