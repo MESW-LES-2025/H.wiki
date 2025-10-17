@@ -12,8 +12,8 @@ Each component was analysed according to usability, scalability, and alignment w
 
 | **Component** | **Options Considered** | **Selected Technology** | **Justification** |
 |----------------|------------------------|--------------------------|-------------------|
-| **Frontend** | - | **-** | - |
-| **Backend** | - | **-** | - |
+| **Frontend** | - | **React** | - |
+| **Backend** | - | **Java** | - |
 | **Database** | - | **-** | - |
 | **Authentication** | - | **-** | - |
 | **Hosting / Deployment** | - | **-** | - |
