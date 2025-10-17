@@ -28,3 +28,31 @@ When the users enters invalid credentials
 And clicks the login button
 The user should see a error message
 And then the user should remain in the same page
+
+### User Profile
+
+#### Accessing the Profile page
+
+Given the user is not logged in
+When the user accesses his profile page
+Then the user should be redirected to the login page
+
+####  Personal Information
+
+Given the user is logged in
+When the user accesses his profile page
+Then the user should see his profile information
+
+#### Edit Profile
+
+Given the user is on his profile page
+When the user clicks in the edit button
+Then the user should be redirected to the 'Edit Profile' page
+And then the user should be able to edit his profile
+
+#### Save Profile Changes
+
+Given the user is editting his profile
+When the user clicks in the save button
+Then the user should be redirected to his profit page
+And then the user should see the updated information
