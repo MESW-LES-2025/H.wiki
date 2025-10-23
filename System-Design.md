@@ -10,13 +10,13 @@ It aims to ensure that both the **technical architecture** and **user experience
 The following table summarises the technologies evaluated for the development of the platform.  
 Each component was analysed according to usability, scalability, and alignment with the team’s skills.
 
-| **Component** | **Options Considered** | **Selected Technology** | **Justification** |
-|----------------|------------------------|--------------------------|-------------------|
-| **Frontend** | - | **React** | - |
-| **Backend** | - | **Java** | - |
-| **Database** | - | **-** | - |
-| **Authentication** | - | **-** | - |
-| **Hosting / Deployment** | - | **-** | - |
+| **Component** | **Selected Technology** | **Justification** |
+|----------------|--------------------------|-------------------|
+| **Frontend** | **React** | React offers a component-based architecture which enables fast, reusable UI development and strong community support, ideal for building dynamic and responsive user interfaces. |
+| **Backend** | **Java** | Java is a robust, scalable, and secure language with a mature ecosystem, great for building reliable backend services and handling complex business logic. |
+| **Database** | **-** | - |
+| **Authentication**| **-** | - |
+| **Hosting / Deployment**| **-** | - |
 
 ---
 
