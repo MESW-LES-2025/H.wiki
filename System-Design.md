@@ -24,13 +24,19 @@ Each component was analysed according to usability, scalability, and alignment w
 This subsection presents the **user interface mock-ups** designed to illustrate the core user flows and navigation structure of the platform.  
 The mock-ups were created in **Figma** to visualise and refine the system before implementation.
 
+### **Login Page**
+
+<img width="1575" height="1164" alt="image" src="https://github.com/user-attachments/assets/2472d850-a91e-42f2-82c2-13cba96b104a" />
+
+### **Register page**
+
+<img width="1575" height="1164" alt="image" src="https://github.com/user-attachments/assets/c424837c-948c-4708-bf0d-33ff38c68463" />
+
 ### **Home / Search Page**
 
-**image**
 
 _The homepage allows users to explore universities and courses using various filters such as location, area of study, and tuition fees._
 
-etc, etc...
 
 ---
 
