@@ -15,7 +15,6 @@ Each component was analysed according to usability, scalability, and alignment w
 | **Frontend** | **React** | React offers a component-based architecture which enables fast, reusable UI development and strong community support, ideal for building dynamic and responsive user interfaces. |
 | **Backend** | **Java** | Java is a robust, scalable, and secure language with a mature ecosystem, great for building reliable backend services and handling complex business logic. |
 | **Database** | **-** | - |
-| **Authentication**| **-** | - |
 | **Hosting / Deployment**| **-** | - |
 
 ---
