@@ -26,12 +26,11 @@ The mock-ups were created in **Figma** to visualise and refine the system before
 
 ### **Login Page**
 
-<src="https://github.com/user-attachments/assets/2472d850-a91e-42f2-82c2-13cba96b104a" style="width: 100%; height:auto;" alt="Login Page" />
-
+<img src="https://github.com/user-attachments/assets/2472d850-a91e-42f2-82c2-13cba96b104a" style="width: 100%; height: auto;" alt="Login Page" />
 
 ### **Register page**
 
-<img width="1575" height="1164" alt="image" src="https://github.com/user-attachments/assets/c424837c-948c-4708-bf0d-33ff38c68463" />
+<img src="https://github.com/user-attachments/assets/c424837c-948c-4708-bf0d-33ff38c68463" style="width: 100%; height: auto;" alt="Register Page" />
 
 ### **Home / Search Page**
 
