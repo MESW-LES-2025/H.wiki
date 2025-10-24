@@ -1,4 +1,4 @@
-| Identifier | Description |
+| Identifier | Description | 
 |---|---|
 | User  | A generic entity that represents any person interacting with the system. |
 | Unauthenticated User | User without account. Can freely browse the catalog of courses and institutions, use filters, and view detailed pages, but cannot save favorites, compare courses, or leave feedback. Can register or log in to access more features. |
@@ -10,19 +10,19 @@
 
 ### General User Stories
 
-| Title | Priority | Description |
-|-------|----------|-------------|
-| Account Creation | High | As a user, I want to create an account so that I can have access to my preferences |
-| Sign in | High | As a user, I want to enter my account so that I can have access to my preferences |
-| Filter by Cost of Living | High | As a user, I want to filter the courses by cost of living so that I can filter which results fit my budget |
-| Filter by Country | High | As a user, I want to filter the courses by country so that I can see the countries I am interested in |
-| Filter by Mobility | Medium | As a user, I want to filter the universities by availability of public transport so that I can see the universities I can commute easily to |
-| Filter by Language | High | As a user, I want to filter universities by language of instruction so that I can study in a language I am comfortable with |
-| View Scholarships | High | As a user, I want to see available scholarships for each university so that I can plan financially |
-| Search by Name | High | As a user, I want to search universities by name so that I can quickly find the one I am looking for |
-| View Course List | High | As a user, I want to see the list of available courses for each university so that I can explore my study options |
-| View Admission Requirements | High | As a user, I want to see admission requirements for each course so that I can understand eligibility criteria |
-| Password Recovery | High | As a user, I want to recover my account if I forget my password so that I don't lose access |
+| Title | Priority | Description | Issue Link |
+|-------|----------|-------------| --------- |
+| Account Creation | High | As a user, I want to create an account so that I can have access to my preferences | [issue link](https://github.com/MESW-LES-2025/H/issues/1) |
+| Sign in | High | As a user, I want to enter my account so that I can have access to my preferences | |
+| Filter by Cost of Living | High | As a user, I want to filter the courses by cost of living so that I can filter which results fit my budget | |
+| Filter by Country | High | As a user, I want to filter the courses by country so that I can see the countries I am interested in | |
+| Filter by Mobility | Medium | As a user, I want to filter the universities by availability of public transport so that I can see the universities I can commute easily to | |
+| Filter by Language | High | As a user, I want to filter universities by language of instruction so that I can study in a language I am comfortable with | |
+| View Scholarships | High | As a user, I want to see available scholarships for each university so that I can plan financially | |
+| Search by Name | High | As a user, I want to search universities by name so that I can quickly find the one I am looking for | |
+| View Course List | High | As a user, I want to see the list of available courses for each university so that I can explore my study options | |
+| View Admission Requirements | High | As a user, I want to see admission requirements for each course so that I can understand eligibility criteria | |
+| Password Recovery | High | As a user, I want to recover my account if I forget my password so that I don't lose access | |
 
 ### Logged User Stories
 
