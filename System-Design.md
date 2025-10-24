@@ -35,10 +35,6 @@ The mock-ups were created in **Figma** to visualise and refine the system before
 ### **Home / Search Page**
 
 
-_The homepage allows users to explore universities and courses using various filters such as location, area of study, and tuition fees._
-
-
----
 
 ## **3. Acceptance Test Cases**
 
