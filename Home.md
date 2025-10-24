@@ -18,4 +18,5 @@ Our platform is designed to help students **discover, compare, and choose univer
 | [ **Domain Analysis**](./Domain-Analysis) | Explores the system’s conceptual foundation, defining key actors, boundaries, and domain language. |
 | [ **Product Vision**](./Product-Vision) | Presents the purpose, goals, and long-term aspirations of the product. Includes the Product Vision Board. |
 | [ **User Stories**](./User-stories) | Lists the main user interactions and requirements, organised by actor and priority. |
+| [ **System Design**](./System-Design) | |
 
