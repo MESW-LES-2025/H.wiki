@@ -14,21 +14,22 @@
 |-------|----------|-------------| --------- |
 | Account Creation | High | As a user, I want to create an account so that I can have access to my preferences | [url](https://github.com/MESW-LES-2025/H/issues/1) |
 | Sign in | High | As a user, I want to enter my account so that I can have access to my preferences |[url](https://github.com/MESW-LES-2025/H/issues/3)|
+| Password Recovery | High | As a user, I want to recover my account if I forget my password so that I don't lose access | |
 | Filter by Cost of Living | High | As a user, I want to filter the courses by cost of living so that I can filter which results fit my budget | |
 | Filter by Country | High | As a user, I want to filter the courses by country so that I can see the countries I am interested in | |
 | Filter by Mobility | Medium | As a user, I want to filter the universities by availability of public transport so that I can see the universities I can commute easily to | |
 | Filter by Language | High | As a user, I want to filter universities by language of instruction so that I can study in a language I am comfortable with | |
 | View Scholarships | High | As a user, I want to see available scholarships for each university so that I can plan financially | |
 | Search by Name | High | As a user, I want to search universities by name so that I can quickly find the one I am looking for | |
+| View University Page | High | As a user, I want to view the university page so that I can see what is the academic offer, the contact info and more information|[url](https://github.com/MESW-LES-2025/H/issues/4)|
 | View Course List | High | As a user, I want to see the list of available courses for each university so that I can explore my study options | |
 | View Admission Requirements | High | As a user, I want to see admission requirements for each course so that I can understand eligibility criteria | |
-| Password Recovery | High | As a user, I want to recover my account if I forget my password so that I don't lose access | |
 
 ### Logged User Stories
 
 | Title | Priority | Description | Issue Link |
 |-------|----------|-------------| ---------- |
-| View Profile | High | As a logged user, I want to view my profile so that I have access to my data and my preferences | |[url](https://github.com/MESW-LES-2025/H/issues/2)|
+| View Profile | High | As a logged user, I want to view my profile so that I have access to my data and my preferences | [url](https://github.com/MESW-LES-2025/H/issues/2)|
 | Write University Review | Medium | As a logged user, I want to review my university so that other students can have honest opinions about it | |
 | Read Student Reviews | High | As a logged user, I want to see reviews by another students so that I can have honest opinions about the universities | |
 | Manage Reviews | Medium | As a logged user, I want to edit or delete my reviews so that I can update my opinion if necessary | |
