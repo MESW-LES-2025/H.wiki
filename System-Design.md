@@ -93,9 +93,5 @@ Each test describes a scenario from the user's perspective and defines clear suc
 **Outcome:**  
 Each acceptance test verifies a distinct functional behaviour of the platform, ensuring traceability between **requirements** and **delivered features**.
 
----
 
-## **4. Summary**
-
-TO-DO
 
