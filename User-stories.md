@@ -23,8 +23,8 @@
 | Search by Name | High | As a user, I want to search universities by name so that I can quickly find the one I am looking for | |
 | View University Page | High | As a user, I want to view the university page so that I can see what is the academic offer, the contact info and more information|[url](https://github.com/MESW-LES-2025/H/issues/4)|
 | View Course Page | High | As a user, I want to view the course page so that I can see what the syllabus, admission requirements and other information | [url](https://github.com/MESW-LES-2025/H/issues/1) |
-| View Course List | High | As a user, I want to see the list of available courses for each university so that I can explore my study options | |
-| View Admission Requirements | High | As a user, I want to see admission requirements for each course so that I can understand eligibility criteria | |
+| View Course List | High | As a user, I want to see the list of available courses for each university so that I can explore my study options | [url](https://github.com/MESW-LES-2025/H/issues/4)|
+| View Admission Requirements | High | As a user, I want to see admission requirements for each course so that I can understand eligibility criteria | [url](https://github.com/MESW-LES-2025/H/issues/1) |
 
 ### Logged User Stories
 
