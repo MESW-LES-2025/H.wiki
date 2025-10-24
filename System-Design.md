@@ -66,12 +66,9 @@ Each test describes a scenario from the user’s perspective and defines clear s
 | ATC-22   | As an administrator, I want to moderate reviews and remove inappropriate content so that the community maintains a respectful environment | Admin logged in, on reviews moderation page | 1. Select inappropriate reviews<br>2. Remove or approve                               | Inappropriate reviews removed or approved                                                      |
 | ATC-23   | As a premium user, I want to access predictive analytics (e.g., chances of admission) so that I can make better-informed decisions | Premium user, logged in         | 1. Access analytics section                                                          | Predictive analytics displayed                                                                  |
 | ATC-24   | As a premium user, I want to receive personalized course suggestions based on my profile and previous activity | Premium user, logged in         | 1. View recommended courses on dashboard                                            | Personalized course suggestions displayed                                                       |
-| ATC-25 | As a user, I want to search for a course so that I can explore study options. | User is on the homepage. | 1. Enter "Engineering" in the search bar.<br>2. Press "Search". | The system displays a list of courses related to “Engineering”. 
-|
-| ATC-26 | As a logged-in user, I want to save a course as a favourite so that I can view it later. | User is authenticated. | 1. Open a course details page.<br>2. Click “Add to favourites”. | The course appears in the user’s favourites list. 
-|
-| ATC-27 | As a user, I want to filter universities by location so that I can view nearby options. | User is on the search page. | 1. Select the “City” filter.<br>2. Choose “Lisbon”.<br>3. Apply filters. | The platform displays only universities located in Lisbon. 
-|
+| ATC-25 | As a user, I want to search for a course so that I can explore study options. | User is on the homepage. | 1. Enter "Engineering" in the search bar.<br>2. Press "Search". | The system displays a list of courses related to “Engineering”. |
+| ATC-26 | As a logged-in user, I want to save a course as a favourite so that I can view it later. | User is authenticated. | 1. Open a course details page.<br>2. Click “Add to favourites”. | The course appears in the user’s favourites list. |
+| ATC-27 | As a user, I want to filter universities by location so that I can view nearby options. | User is on the search page. | 1. Select the “City” filter.<br>2. Choose “Lisbon”.<br>3. Apply filters. | The platform displays only universities located in Lisbon. |
 | ATC-28 | As an admin, I want to edit course information so that the catalog remains accurate. | User is logged in as administrator. | 1. Access admin dashboard.<br>2. Edit course data and save. | The modified information appears correctly in the public catalog. |
 
 
