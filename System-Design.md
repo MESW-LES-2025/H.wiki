@@ -12,9 +12,9 @@ Each component was analysed according to usability, scalability, and alignment w
 
 | **Component** | **Selected Technology** | **Justification** |
 |----------------|--------------------------|-------------------|
-| **Frontend** | **React** | React offers a component-based architecture which enables fast, reusable UI development and strong community support, ideal for building dynamic and responsive user interfaces. |
-| **Backend** | **Java** | Java is a robust, scalable, and secure language with a mature ecosystem, great for building reliable backend services and handling complex business logic. |
-| **Database** | **-** | - |
+| **Frontend** | **Angular** | Angular offers a component-based architecture which enables fast, reusable UI development and strong community support, ideal for building dynamic and responsive user interfaces. |
+| **Backend** | **Java springboot** | Java is a robust, scalable, and secure language with a mature ecosystem, great for building reliable backend services and handling complex business logic. |
+| **Database** | **PostgreSQL** | PostgreSQL is a powerful, open source object-relational database system with over 35 years of active development |
 | **Hosting / Deployment**| **-** | - |
 
 ---
