@@ -34,7 +34,8 @@
 | Save Favorite Universities | Medium | As a logged user, I want to save my favorite universities so that I have direct access to them |
 | Manage Favorites List | Medium | As a logged user, I want to manage my list of favorite universities so that I can add or remove them anytime |
 | Change Password | High | As a logged user, I want to change my password so that my account remains secure |
-| Profile Editing | High | As a user, I want to edit my profile so that I keep my personal information updated |
+| Profile Editing | High | As a logged user, I want to edit my profile so that I keep my personal information updated |
+| Account Deletion| High | As a logged user, I want to delete my account so I can remove my personal data and stop using the service |
 
 ## Administrator Stories
 
@@ -49,3 +50,4 @@
 |-------|----------|-------------|
 | Access Predictive Analytics | Low | As a premium user, I want to access predictive analytics (e.g., chances of admission) so that I can make better-informed decisions |
 | Receive Personalized Suggestions | Medium | As a premium user, I want to receive personalized course suggestions based on my profile and previous activity |
+| Cancel Subscription| Medium | As a premium user, I want to cancel my subscription so that I don't pay for a service I don't use anymore |
