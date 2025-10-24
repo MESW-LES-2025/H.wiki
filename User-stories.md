@@ -28,6 +28,7 @@
 
 | Title | Priority | Description | Issue Link |
 |-------|----------|-------------| ---------- |
+| View Profile | High | As a logged user, I want to view my profile so that I have access to my data and my preferences | |[url](https://github.com/MESW-LES-2025/H/issues/2)|
 | Write University Review | Medium | As a logged user, I want to review my university so that other students can have honest opinions about it | |
 | Read Student Reviews | High | As a logged user, I want to see reviews by another students so that I can have honest opinions about the universities | |
 | Manage Reviews | Medium | As a logged user, I want to edit or delete my reviews so that I can update my opinion if necessary | |
