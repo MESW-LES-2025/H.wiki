@@ -72,6 +72,14 @@ Each test describes a scenario from the user’s perspective and defines clear s
 | ATC-26 | As a logged-in user, I want to save a course as a favourite so that I can view it later. | User is authenticated. | 1. Open a course details page.<br>2. Click “Add to favourites”. | The course appears in the user’s favourites list. |
 | ATC-27 | As a user, I want to filter universities by location so that I can view nearby options. | User is on the search page. | 1. Select the “City” filter.<br>2. Choose “Lisbon”.<br>3. Apply filters. | The platform displays only universities located in Lisbon. |
 | ATC-28 | As an admin, I want to edit course information so that the catalog remains accurate. | User is logged in as administrator. | 1. Access admin dashboard.<br>2. Edit course data and save. | The modified information appears correctly in the public catalog. |
+| ATC-29 | As a logged user, I want to delete my account so that I can remove my data from the platform | User logged in, on profile/settings page | 1. Click "Delete Account"<br>2. Confirm deletion | Account deleted successfully<br>User data removed from system |
+| ATC-30 | As a user, I want to view detailed university information so that I can learn about the institution | User on Universities page | 1. Click on a university<br>2. View university page | University details displayed including location, facilities, and description |
+| ATC-31 | As a user, I want to see contact information for a university so that I can reach out with questions | User on university page | View contact section | University contact information displayed including email, phone, and website |
+| ATC-32 | As a user, I want to see campus facilities information so that I can evaluate the university's resources | User on university page | View facilities section | Campus facilities and amenities displayed |
+| ATC-33 | As a user, I want to view detailed course information so that I can understand the program content | User on Courses page | 1. Click on a course<br>2. View course page | Course details displayed including curriculum, duration, and fees |
+| ATC-34 | As a user, I want to see course tuition fees so that I can plan my budget | User on course page | View fees section | Tuition fees and additional costs displayed |
+| ATC-35 | As a user, I want to see course duration and start dates so that I can plan my enrollment timeline | User on course page | View course schedule section | Duration, start dates, and academic calendar displayed |
+| ATC-36 | As a user, I want to see career prospects for a course so that I can evaluate future opportunities | User on course page | View career prospects section | Career information and potential job roles displayed |
 
 
 
