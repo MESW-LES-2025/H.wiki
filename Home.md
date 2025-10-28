@@ -19,4 +19,6 @@ Our platform is designed to help students **discover, compare, and choose univer
 | [ **Product Vision**](./Product-Vision) | Presents the purpose, goals, and long-term aspirations of the product. Includes the Product Vision Board. |
 | [ **User Stories**](./User-stories) | Lists the main user interactions and requirements, organised by actor and priority. |
 | [ **System Design**](./System-Design) | Presents technology stack, user interface mock-ups, and acceptance test cases.|
+| [ **Iteration 0**](./Iteration-0) | Used for comparison between start and end of the sprint.|
+
 
