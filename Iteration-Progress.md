@@ -1,3 +1,5 @@
+This page tracks the evolution of each sprint iteration by documenting task progression through visual snapshots, enabling comparison between sprint start and end states.
+
 # 1. Iteration 0
 
 ## Start of Iteration 0
