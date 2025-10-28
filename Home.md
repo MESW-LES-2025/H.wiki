@@ -5,9 +5,9 @@ This documentation provides a complete overview of the project’s **vision**, *
 
 ---
 
-## **Project Overview**
+## **Project Overview** - Lernia
 
-Our platform is designed to help students **discover, compare, and choose university courses and institutions** with confidence.  
+**Lernia** is a platform is designed to help students **discover, compare, and choose university courses and institutions** with confidence.  
 
 ---
 
