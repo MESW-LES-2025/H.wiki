@@ -43,11 +43,6 @@ The mock-ups were created in **Figma** to visualise and refine the system before
 The **acceptance test cases** validate that the system satisfies the user stories defined during requirements analysis.  
 Each test describes a scenario from the user’s perspective and defines clear success criteria.
 
-## **3. Acceptance Test Cases**
-
-The **acceptance test cases** validate that the system satisfies the user stories defined during requirements analysis.  
-Each test describes a scenario from the user's perspective and defines clear success criteria.
-
 
 | **ID** | **User Story** | **Preconditions** | **Steps** | **Expected Result** |
 |--------|----------------|-------------------|------------|---------------------|
