@@ -1,1 +1,4 @@
+## Start of Iteration 0
+(The 2 issues without assignee are Gessica's because we were unable to assign her)
+
 <img width="732" height="884" alt="image" src="https://github.com/user-attachments/assets/2306fa0d-308e-48e1-8632-670b6f9a54d3" />
