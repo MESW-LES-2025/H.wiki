@@ -24,7 +24,22 @@ Each component was analysed according to usability, scalability, and alignment w
 ## **2. UI Mock-ups**
 
 This subsection presents the **user interface mock-ups** designed to illustrate the core user flows and navigation structure of the platform.  
-The mock-ups were created in **Figma** to visualise and refine the system before implementation.
+The mock-ups were created in **Figma** to visualise and refine the system before implementation, ensuring a consistent aesthetic aligned with the **Lernia visual identity**.
+
+### **Brand Identity**
+
+The visual identity of **Lernia** was designed to convey **trust, learning, and modernity** through a minimalist and professional aesthetic.  
+The interface combines soft neutral tones with a vibrant accent colour that reflects clarity and engagement.
+
+<img width="551" height="247" alt="Paleta de cores" src="https://github.com/user-attachments/assets/12b4f9bd-8ba6-4d45-8404-1f7293effb29" />
+
+#### **Logo**
+
+The **Lernia logo** is based on a clean sans-serif typeface with soft edges, reflecting simplicity and accessibility.  
+
+<img width="500" height="500" alt="1" src="https://github.com/user-attachments/assets/394ede52-e6de-4285-9bbe-151f23283c36" />
+<img width="500" height="500" alt="2" src="https://github.com/user-attachments/assets/cf4b7695-516f-4b6b-8409-07092203cbd8" />
+
 
 ### **Login Page**
 
