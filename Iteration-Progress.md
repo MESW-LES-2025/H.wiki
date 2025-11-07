@@ -60,3 +60,24 @@ By the end of Iteration 1, the team successfully completed the foundation of the
 
 <img width="890" height="996" alt="Captura de ecrã 2025-11-07 145743" src="https://github.com/user-attachments/assets/04516cad-1220-4701-bb5c-6cc22074bc78" />
 
+---
+
+### Sprint Retrospective - TO DO 
+
+#### Did Well
+...
+
+---
+
+### Wiki Deliverables Summary
+
+- Video demonstration of the developed features.  
+- Sprint summary and comparison.  
+- Project board screenshots (start and end of sprint).  
+- Retrospective bullets (Did Well, Do Differently, Puzzles).
+
+---
+
+# 1. Iteration 2
+
+## Start of Iteration 2
