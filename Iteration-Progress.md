@@ -31,6 +31,14 @@ The sprint review provides an overview of the features developed by the end of t
 - A planned vs effectively developed features comparison (with screenshots from the project board).
 
 ---
+### Video / Screencast Demonstration
+
+A short video was recorded to present the main functionalities developed during Iteration 1.
+
+
+https://github.com/user-attachments/assets/3ef2bada-4201-428c-a064-792fe7e7e6c3
+
+
 
 ### Developed Features Summary
 
@@ -62,7 +70,7 @@ By the end of Iteration 1, the team successfully completed the foundation of the
 
 ---
 
-### Sprint Retrospective - TO DO 
+### Sprint Retrospective 
 
 #### Did Well
 - Time Management
