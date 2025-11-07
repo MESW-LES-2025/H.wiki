@@ -65,9 +65,14 @@ By the end of Iteration 1, the team successfully completed the foundation of the
 ### Sprint Retrospective - TO DO 
 
 #### Did Well
-...
+- Time Management
+- Followed instructions and criterias in the tasks
 
----
+#### Do Differently
+- More preparation prior to starting the development
+
+#### Puzzles
+- Entities and database configuration
 
 ### Wiki Deliverables Summary
 
