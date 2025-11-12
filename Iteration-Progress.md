@@ -94,3 +94,5 @@ By the end of Iteration 1, the team successfully completed the foundation of the
 # 1. Iteration 2
 
 ## Start of Iteration 2
+
+<img width="537" height="821" alt="image" src="https://github.com/user-attachments/assets/caf3a0d2-149f-44a0-b9b0-536e6f54010b" />
