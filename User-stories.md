@@ -20,9 +20,12 @@
 **Priority:** High  
 **Description:** As a user, I want to create an account so that I can have access to my preferences.  
 **Issue Link:** [https://github.com/MESW-LES-2025/H/issues/1](https://github.com/MESW-LES-2025/H/issues/1)  
-**Mockup:** _(Figma — Register Page)_  
+**Mockup:** _Figma — Register Page_  
+
+<img width="358" height="253" alt="image" src="https://github.com/user-attachments/assets/191c714b-6355-4c5f-9d72-62986425b4a2" />
+
 **Acceptance Tests:** ATC-01, ATC-02  
-**Assigned To:** _TBD_
+**Assigned To:** Ana Carolina Coutinho ([acarolinacc](https://github.com/acarolinacc)) & Maria Vieira ([mariajvieira](https://github.com/mariajvieira))
 
 ### **Acceptance Criteria**
 
@@ -59,9 +62,12 @@
 **Priority:** High  
 **Description:** As a user, I want to enter my account so I can access my preferences.  
 **Issue Link:** [https://github.com/MESW-LES-2025/H/issues/3](https://github.com/MESW-LES-2025/H/issues/3)  
-**Mockup:** _(Figma — Login Page)_  
+**Mockup:** _Figma — Login Page_  
+
+<img width="358" height="253" alt="image" src="https://github.com/user-attachments/assets/070b5003-18ca-41c1-bee6-43e2b5aa652e" />
+
 **Acceptance Tests:** ATC-03, ATC-04  
-**Assigned To:** _TBD_
+**Assigned To:** Ana Carolina Coutinho ([acarolinacc](https://github.com/acarolinacc)) & Maria Vieira ([mariajvieira](https://github.com/mariajvieira))
 
 ### **Acceptance Criteria**
 
