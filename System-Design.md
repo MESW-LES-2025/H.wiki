@@ -43,14 +43,24 @@ The **Lernia logo** is based on a clean sans-serif typeface with soft edges, ref
 
 ### **Login Page**
 
-<img src="https://github.com/user-attachments/assets/2472d850-a91e-42f2-82c2-13cba96b104a" style="width: 100%; height: auto;" alt="Login Page" />
+<img width="358" height="253" alt="image" src="https://github.com/user-attachments/assets/9f8a0afa-d328-478b-bd52-74ba3d5588de" />
 
 ### **Register page**
 
-<img src="https://github.com/user-attachments/assets/c424837c-948c-4708-bf0d-33ff38c68463" style="width: 100%; height: auto;" alt="Register Page" />
+<img width="709" height="500" alt="image" src="https://github.com/user-attachments/assets/b4746da7-b4e0-497f-82a3-af824606888b" />
 
 ### **Home / Search Page**
 
+<img width="285" height="783" alt="image" src="https://github.com/user-attachments/assets/4e76478d-f691-4ddb-8a6c-b8af358cf955" />
+
+
+### **University Page**
+
+<img width="363" height="493" alt="image" src="https://github.com/user-attachments/assets/786a5038-3ba5-48f5-a1ae-b47857c89ddb" />
+
+## **Course Page**
+
+<img width="361" height="490" alt="image" src="https://github.com/user-attachments/assets/0f6b5dbf-28ef-4f70-9d25-b6c06c507686" />
 
 
 ## **3. Acceptance Test Cases**
