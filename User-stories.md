@@ -43,19 +43,19 @@
 
 ### **Tasks**
 
--  Implement backend `/register` endpoint
+- [ ] Implement backend `/register` endpoint
 
--  Validate username, email and password
+- [ ] Validate username, email and password
 
--  Encrypt password using BCrypt
+- [ ] Encrypt password using BCrypt
 
--  Connect Angular form to backend
+- [ ] Connect Angular form to backend
 
--  Add frontend validation + error messages
+- [ ] Add frontend validation + error messages
 
--  Write acceptance tests
+- [ ] Write acceptance tests
 
--  Write backend unit tests
+- [ ] Write backend unit tests
 
 ## **US-02 — Sign In**
 
@@ -85,17 +85,17 @@
 
 ### **Tasks**
 
--  Implement backend `/login` with JWT
+- [ ] Implement backend `/login` with JWT
 
--  Validate credentials
+- [ ] Validate credentials
 
--  Store JWT on frontend (secure storage)
+- [ ] Store JWT on frontend (secure storage)
 
--  UI error handling
+- [ ] UI error handling
 
--  Add tests (positive + negative)
+- [ ] Add tests (positive + negative)
 
--  Add backend unit tests
+- [ ] Add backend unit tests
 
 
 
@@ -117,15 +117,15 @@
 
 ### **Tasks**
 
--  Backend: generate reset token
+- [ ] Backend: generate reset token
 
--  Implement email sending
+- [ ] Implement email sending
 
--  Create password reset frontend
+- [ ] Create password reset frontend
 
--  Connect frontend to backend
+- [ ] Connect frontend to backend
 
--  Add acceptance test
+- [ ] Add acceptance test
 
 
 ## **US-04 — Filter by Cost of Living**
@@ -145,13 +145,13 @@
 
 ### **Tasks**
 
--  Add cost-of-living attribute to course
+- [ ] Add cost-of-living attribute to course
 
--  Backend filtering logic
+- [ ] Backend filtering logic
 
--  Frontend filter UI
+- [ ] Frontend filter UI
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 ## **US-05 — Filter by Country**
@@ -171,13 +171,13 @@
 
 ### **Tasks**
 
--  Country field in course model
+- [ ] Country field in course model
 
--  Backend: country filter logic
+- [ ] Backend: country filter logic
 
--  Frontend dropdown
+- [ ] Frontend dropdown
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 ## **US-06 — Filter by Mobility (Public Transport)**
@@ -197,13 +197,13 @@
 
 ### **Tasks**
 
--  Add mobility metadata to university
+- [ ] Add mobility metadata to university
 
--  Backend filtering logic
+- [ ] Backend filtering logic
 
--  Frontend toggle button
+- [ ] Frontend toggle button
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 ## **US-07 — Filter by Language**
@@ -223,13 +223,13 @@
 
 ### **Tasks**
 
--  Add language attribute to DB
+- [ ] Add language attribute to DB
 
--  Implement backend filter
+- [ ] Implement backend filter
 
--  UI dropdown for languages
+- [ ] UI dropdown for languages
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 ## **US-08 — View Scholarships**
@@ -249,13 +249,13 @@
 
 ### **Tasks**
 
--  Scholarship model
+- [ ] Scholarship model
 
--  Backend endpoint
+- [ ] Backend endpoint
 
--  UI section for displaying scholarships
+- [ ] UI section for displaying scholarships
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 
@@ -276,11 +276,11 @@
 
 ### **Tasks**
 
--  Search bar UI
+- [ ] Search bar UI
 
--  Backend name-based query
+- [ ] Backend name-based query
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 
@@ -302,13 +302,13 @@
 
 ### **Tasks**
 
--  University detail page
+- [ ] University detail page
 
--  Backend: getUniversity endpoint
+- [ ] Backend: getUniversity endpoint
 
--  UI sections: info, contacts, facilities, courses
+- [ ] UI sections: info, contacts, facilities, courses
 
--  Acceptance tests
+- [ ] Acceptance tests
 
 
 ## **US-11 — View Course Page**
@@ -329,13 +329,13 @@
 
 ### **Tasks**
 
--  Course page UI
+- [ ] Course page UI
 
--  Backend: getCourse endpoint
+- [ ] Backend: getCourse endpoint
 
--  Populate all course metadata
+- [ ] Populate all course metadata
 
--  Acceptance tests
+- [ ] Acceptance tests
 
 
 ## **US-12 — View Course List (Per University)**
@@ -354,11 +354,11 @@
 
 ### **Tasks**
 
--  Display course list component
+- [ ] Display course list component
 
--  Backend: listCoursesByUniversity
+- [ ] Backend: listCoursesByUniversity
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 ## **US-13 — View Admission Requirements**
@@ -377,11 +377,11 @@
 
 ### **Tasks**
 
--  Requirements UI
+- [ ] Requirements UI
 
--  Backend: requirements field
+- [ ] Backend: requirements field
 
--  Acceptance test
+- [ ] Acceptance test
 
 ---
 # Logged User Stories
@@ -410,19 +410,19 @@
 
 ### **Tasks**
 
--  Implement backend `/register` endpoint
+- [ ] Implement backend `/register` endpoint
 
--  Validate username, email and password
+- [ ] Validate username, email and password
 
--  Encrypt password using BCrypt
+- [ ] Encrypt password using BCrypt
 
--  Connect Angular form to backend
+- [ ] Connect Angular form to backend
 
--  Add frontend validation + error messages
+- [ ] Add frontend validation + error messages
 
--  Write acceptance tests
+- [ ] Write acceptance tests
 
--  Write backend unit tests
+- [ ] Write backend unit tests
 
 
 
@@ -451,17 +451,17 @@
 
 ### **Tasks**
 
--  Implement backend `/login` with JWT
+- [ ] Implement backend `/login` with JWT
 
--  Validate credentials
+- [ ] Validate credentials
 
--  Store JWT on frontend (secure storage)
+- [ ] Store JWT on frontend (secure storage)
 
--  UI error handling
+- [ ] UI error handling
 
--  Add tests (positive + negative)
+- [ ] Add tests (positive + negative)
 
--  Add backend unit tests
+- [ ] Add backend unit tests
 
 
 
@@ -483,15 +483,15 @@
 
 ### **Tasks**
 
--  Backend: generate reset token
+- [ ] Backend: generate reset token
 
--  Implement email sending
+- [ ] Implement email sending
 
--  Create password reset frontend
+- [ ] Create password reset frontend
 
--  Connect frontend to backend
+- [ ] Connect frontend to backend
 
--  Add acceptance test
+- [ ] Add acceptance test
 
 
 
@@ -512,13 +512,13 @@
 
 ### **Tasks**
 
--  Add cost-of-living attribute to course
+- [ ] Add cost-of-living attribute to course
 
--  Backend filtering logic
+- [ ] Backend filtering logic
 
--  Frontend filter UI
+- [ ] Frontend filter UI
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 
@@ -539,13 +539,13 @@
 
 ### **Tasks**
 
--  Country field in course model
+- [ ] Country field in course model
 
--  Backend: country filter logic
+- [ ] Backend: country filter logic
 
--  Frontend dropdown
+- [ ] Frontend dropdown
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 
@@ -566,13 +566,13 @@
 
 ### **Tasks**
 
--  Add mobility metadata to university
+- [ ] Add mobility metadata to university
 
--  Backend filtering logic
+- [ ] Backend filtering logic
 
--  Frontend toggle button
+- [ ] Frontend toggle button
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 
@@ -593,13 +593,13 @@
 
 ### **Tasks**
 
--  Add language attribute to DB
+- [ ] Add language attribute to DB
 
--  Implement backend filter
+- [ ] Implement backend filter
 
--  UI dropdown for languages
+- [ ] UI dropdown for languages
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 
@@ -620,13 +620,13 @@
 
 ### **Tasks**
 
--  Scholarship model
+- [ ] Scholarship model
 
--  Backend endpoint
+- [ ] Backend endpoint
 
--  UI section for displaying scholarships
+- [ ] UI section for displaying scholarships
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 
@@ -647,11 +647,11 @@
 
 ### **Tasks**
 
--  Search bar UI
+- [ ] Search bar UI
 
--  Backend name-based query
+- [ ] Backend name-based query
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 
@@ -673,13 +673,13 @@
 
 ### **Tasks**
 
--  University detail page
+- [ ] University detail page
 
--  Backend: getUniversity endpoint
+- [ ] Backend: getUniversity endpoint
 
--  UI sections: info, contacts, facilities, courses
+- [ ] UI sections: info, contacts, facilities, courses
 
--  Acceptance tests
+- [ ] Acceptance tests
 
 
 
@@ -701,13 +701,13 @@
 
 ### **Tasks**
 
--  Course page UI
+- [ ] Course page UI
 
--  Backend: getCourse endpoint
+- [ ] Backend: getCourse endpoint
 
--  Populate all course metadata
+- [ ] Populate all course metadata
 
--  Acceptance tests
+- [ ] Acceptance tests
 
 
 
@@ -727,11 +727,11 @@
 
 ### **Tasks**
 
--  Display course list component
+- [ ] Display course list component
 
--  Backend: listCoursesByUniversity
+- [ ] Backend: listCoursesByUniversity
 
--  Acceptance test
+- [ ] Acceptance test
 
 
 
@@ -751,11 +751,11 @@
 
 ### **Tasks**
 
--  Requirements UI
+- [ ] Requirements UI
 
--  Backend: requirements field
+- [ ] Backend: requirements field
 
--  Acceptance test
+- [ ] Acceptance test
 
 ---
 
@@ -790,19 +790,19 @@
 
 ### **Tasks**
 
--  Admin dashboard: create/edit university form
+- [ ] Admin dashboard: create/edit university form
 
--  Backend: `POST /admin/university` (create)
+- [ ] Backend: `POST /admin/university` (create)
 
--  Backend: `PUT /admin/university/{id}` (update)
+- [ ] Backend: `PUT /admin/university/{id}` (update)
 
--  Validate fields: name, location, languages, facilities, contacts
+- [ ] Validate fields: name, location, languages, facilities, contacts
 
--  Refresh UI after save
+- [ ] Refresh UI after save
 
--  Acceptance test cases
+- [ ] Acceptance test cases
 
--  Unit tests for admin operations
+- [ ] Unit tests for admin operations
 
 
 
@@ -835,17 +835,17 @@
 
 ### **Tasks**
 
--  Admin course form UI
+- [ ] Admin course form UI
 
--  Backend: `POST /admin/course`
+- [ ] Backend: `POST /admin/course`
 
--  Backend: `PUT /admin/course/{id}`
+- [ ] Backend: `PUT /admin/course/{id}`
 
--  Link course to university model
+- [ ] Link course to university model
 
--  Acceptance test
+- [ ] Acceptance test
 
--  Unit tests for CRUD operations
+- [ ] Unit tests for CRUD operations
 
 
 
@@ -878,17 +878,17 @@
 
 ### **Tasks**
 
--  Admin moderation panel UI
+- [ ] Admin moderation panel UI
 
--  Backend: `GET /admin/reviews/pending`
+- [ ] Backend: `GET /admin/reviews/pending`
 
--  Backend: `DELETE /admin/review/{id}`
+- [ ] Backend: `DELETE /admin/review/{id}`
 
--  Backend: approve endpoint
+- [ ] Backend: approve endpoint
 
--  Acceptance test
+- [ ] Acceptance test
 
--  Unit tests for moderation logic
+- [ ] Unit tests for moderation logic
 
 
 
@@ -915,15 +915,15 @@
 
 ### **Tasks**
 
--  User management table UI
+- [ ] User management table UI
 
--  Backend: list users
+- [ ] Backend: list users
 
--  Backend: disable account
+- [ ] Backend: disable account
 
--  Audit logging
+- [ ] Audit logging
 
--  Unit tests
+- [ ] Unit tests
 
 
 
@@ -949,13 +949,13 @@
 
 ### **Tasks**
 
--  Taxonomy management UI
+- [ ] Taxonomy management UI
 
--  Backend: CRUD for taxonomies
+- [ ] Backend: CRUD for taxonomies
 
--  Update dropdowns on frontend
+- [ ] Update dropdowns on frontend
 
--  Unit tests
+- [ ] Unit tests
 
 ---
 
@@ -985,17 +985,17 @@
 
 ### **Tasks**
 
--  Create analytics dashboard UI
+- [ ] Create analytics dashboard UI
 
--  Backend endpoint: `/premium/analytics`
+- [ ] Backend endpoint: `/premium/analytics`
 
--  Connect model with recommendation or scoring logic
+- [ ] Connect model with recommendation or scoring logic
 
--  Premium access guard (frontend + backend)
+- [ ] Premium access guard (frontend + backend)
 
--  Acceptance test for premium access restriction
+- [ ] Acceptance test for premium access restriction
 
--  Unit test for scoring logic
+- [ ] Unit test for scoring logic
 
 
 
@@ -1028,17 +1028,17 @@
 
 ### **Tasks**
 
--  Build “Suggestions” UI page
+- [ ] Build “Suggestions” UI page
 
--  Backend recommender API
+- [ ] Backend recommender API
 
--  Data inputs: favorites, searches, filters, profile
+- [ ] Data inputs: favorites, searches, filters, profile
 
--  Access control (premium only)
+- [ ] Access control (premium only)
 
--  Acceptance tests (positive + negative)
+- [ ] Acceptance tests (positive + negative)
 
--  Unit tests for recommendation algorithm
+- [ ] Unit tests for recommendation algorithm
 
 
 
@@ -1071,17 +1071,17 @@
 
 ### **Tasks**
 
--  Subscription settings UI
+- [ ] Subscription settings UI
 
--  Backend endpoint: `DELETE /premium/subscription`
+- [ ] Backend endpoint: `DELETE /premium/subscription`
 
--  Update user role to non-premium
+- [ ] Update user role to non-premium
 
--  Premium access guard deactivation
+- [ ] Premium access guard deactivation
 
--  Acceptance test for role change
+- [ ] Acceptance test for role change
 
--  Unit test
+- [ ] Unit test
 
 
 ---
