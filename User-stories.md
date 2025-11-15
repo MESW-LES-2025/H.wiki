@@ -43,17 +43,15 @@
 
 ### **Tasks**
 
-- [ ] Implement backend `/register` endpoint
+- [x] Implement backend `/register` endpoint
 
-- [ ] Validate username, email and password
+- [x] Validate username, email and password
 
-- [ ] Encrypt password using BCrypt
-
-- [ ] Connect Angular form to backend
+- [x] Connect Angular form to backend
 
 - [ ] Add frontend validation + error messages
 
-- [ ] Write acceptance tests
+- [x] Write acceptance tests
 
 - [ ] Write backend unit tests
 
@@ -85,15 +83,11 @@
 
 ### **Tasks**
 
-- [ ] Implement backend `/login` with JWT
+- [x] Implement backend `/login` 
 
-- [ ] Validate credentials
-
-- [ ] Store JWT on frontend (secure storage)
+- [x] Validate credentials
 
 - [ ] UI error handling
-
-- [ ] Add tests (positive + negative)
 
 - [ ] Add backend unit tests
 
@@ -302,11 +296,11 @@
 
 ### **Tasks**
 
-- [ ] University detail page
+- [x] University detail page
 
 - [ ] Backend: getUniversity endpoint
 
-- [ ] UI sections: info, contacts, facilities, courses
+- [x] UI sections: info, contacts, facilities, courses
 
 - [ ] Acceptance tests
 
@@ -329,7 +323,7 @@
 
 ### **Tasks**
 
-- [ ] Course page UI
+- [x] Course page UI
 
 - [ ] Backend: getCourse endpoint
 
@@ -354,7 +348,7 @@
 
 ### **Tasks**
 
-- [ ] Display course list component
+- [x] UI display course list component
 
 - [ ] Backend: listCoursesByUniversity
 
@@ -410,13 +404,11 @@
 
 ### **Tasks**
 
-- [ ] Implement backend `/register` endpoint
+- [x] Implement backend `/register` endpoint
 
-- [ ] Validate username, email and password
+- [x] Validate username, email and password
 
-- [ ] Encrypt password using BCrypt
-
-- [ ] Connect Angular form to backend
+- [x] Connect Angular form to backend
 
 - [ ] Add frontend validation + error messages
 
@@ -451,15 +443,11 @@
 
 ### **Tasks**
 
-- [ ] Implement backend `/login` with JWT
+- [x] Implement backend `/login` 
 
-- [ ] Validate credentials
-
-- [ ] Store JWT on frontend (secure storage)
+- [x] Validate credentials
 
 - [ ] UI error handling
-
-- [ ] Add tests (positive + negative)
 
 - [ ] Add backend unit tests
 
