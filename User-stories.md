@@ -19,7 +19,7 @@
 
 **Priority:** High  
 **Description:** As a user, I want to create an account so that I can have access to my preferences.  
-**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/1](https://github.com/MESW-LES-2025/H/issues/1)  
+**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/1](https://github.com/MESW-LES-2025/H/issues/1) & [https://github.com/MESW-LES-2025/H/issues/22](https://github.com/MESW-LES-2025/H/issues/22)  
 **Mockup:** _Figma — Register Page_  
 
 <img width="358" height="253" alt="image" src="https://github.com/user-attachments/assets/191c714b-6355-4c5f-9d72-62986425b4a2" />
@@ -59,7 +59,7 @@
 
 **Priority:** High  
 **Description:** As a user, I want to enter my account so I can access my preferences.  
-**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/3](https://github.com/MESW-LES-2025/H/issues/3)  
+**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/3](https://github.com/MESW-LES-2025/H/issues/3) & [https://github.com/MESW-LES-2025/H/issues/23](https://github.com/MESW-LES-2025/H/issues/23) 
 **Mockup:** _Figma — Login Page_  
 
 <img width="358" height="253" alt="image" src="https://github.com/user-attachments/assets/070b5003-18ca-41c1-bee6-43e2b5aa652e" />
@@ -126,6 +126,8 @@
 
 **Priority:** High  
 **Description:** As a user, I want to filter the courses by cost of living so that I can choose options that fit my budget.  
+**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/25](https://github.com/MESW-LES-2025/H/issues/25) & [https://github.com/MESW-LES-2025/H/issues/51](https://github.com/MESW-LES-2025/H/issues/51) &[https://github.com/MESW-LES-2025/H/issues/50](https://github.com/MESW-LES-2025/H/issues/50)  
+**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/25](https://github.com/MESW-LES-2025/H/issues/25)
 **Acceptance Tests:** ATC-24  
 **Assigned To:** _TBD_
 
@@ -151,7 +153,8 @@
 ## **US-05 — Filter by Country**
 
 **Priority:** High  
-**Description:** As a user, I want to filter the courses by country so I can view the ones I am interested in.  
+**Description:** As a user, I want to filter the courses by country so I can view the ones I am interested in.
+**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/26](https://github.com/MESW-LES-2025/H/issues/26) & [https://github.com/MESW-LES-2025/H/issues/53](https://github.com/MESW-LES-2025/H/issues/53) & [https://github.com/MESW-LES-2025/H/issues/54](https://github.com/MESW-LES-2025/H/issues/54)
 **Acceptance Tests:** ATC-25  
 **Assigned To:** _TBD_
 
@@ -178,6 +181,7 @@
 
 **Priority:** Medium  
 **Description:** As a user, I want to filter universities by mobility/public transport so I can find accessible ones.  
+**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/27](https://github.com/MESW-LES-2025/H/issues/27)
 **Acceptance Tests:** ATC-11  
 **Assigned To:** _TBD_
 
@@ -204,6 +208,7 @@
 
 **Priority:** High  
 **Description:** As a user, I want to filter universities by teaching language so I can study in a comfortable language.  
+**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/28](https://github.com/MESW-LES-2025/H/issues/28) & [https://github.com/MESW-LES-2025/H/issues/54](https://github.com/MESW-LES-2025/H/issues/54) & [https://github.com/MESW-LES-2025/H/issues/55](https://github.com/MESW-LES-2025/H/issues/55)
 **Acceptance Tests:** ATC-12  
 **Assigned To:** _TBD_
 
@@ -230,6 +235,7 @@
 
 **Priority:** High  
 **Description:** As a user, I want to see available scholarships so I can plan financially.  
+**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/29](https://github.com/MESW-LES-2025/H/issues/29) & [https://github.com/MESW-LES-2025/H/issues/59](https://github.com/MESW-LES-2025/H/issues/59) & [https://github.com/MESW-LES-2025/H/issues/58](https://github.com/MESW-LES-2025/H/issues/58)
 **Acceptance Tests:** ATC-16  
 **Assigned To:** _TBD_
 
@@ -256,7 +262,8 @@
 ## **US-09 — Search by Name**
 
 **Priority:** High  
-**Description:** As a user, I want to search universities by name so I can quickly find what I’m looking for.  
+**Description:** As a user, I want to search universities by name so I can quickly find what I’m looking for. 
+**Issue Link:** [https://github.com/MESW-LES-2025/H/issues/30](https://github.com/MESW-LES-2025/H/issues/30) & [https://github.com/MESW-LES-2025/H/issues/57](https://github.com/MESW-LES-2025/H/issues/57) & [https://github.com/MESW-LES-2025/H/issues/56](https://github.com/MESW-LES-2025/H/issues/56) 
 **Acceptance Tests:** ATC-09  
 **Assigned To:** _TBD_
 
@@ -335,6 +342,9 @@
 ## **US-12 — View Course List (Per University)**
 
 **Priority:** High  
+**Description:** As a user, I want to see the list of available courses for each university so that I can easily explore all study options within that institution.  
+**Issue Link:** [#4 – FRONTEND: University Page](https://github.com/MESW-LES-2025/H/issues/4)  
+**Mockup:** _Figma – University Page (Courses section)_  
 **Acceptance Tests:** ATC-17  
 **Assigned To:** _TBD_
 
@@ -344,6 +354,11 @@
   Given I am on a university page  
   When I scroll to the courses section  
   Then all available courses are displayed.
+- **AC2 — Navigation to course details**  
+  Given I am viewing the course list for a university  
+  When I click on a specific course  
+  Then I am redirected to that course’s detail page.
+
 
 
 ### **Tasks**
@@ -357,7 +372,9 @@
 
 ## **US-13 — View Admission Requirements**
 
-**Priority:** High  
+**Priority:** High
+**Description:** As a user, I want to see the admission requirements of a course so that I can understand whether I am eligible to apply.  
+**Issue Link:** [#1 – View Course Page / Backend Course Info](https://github.com/MESW-LES-2025/H/issues/1)    
 **Acceptance Tests:** ATC-27  
 **Assigned To:** _TBD_
 
