@@ -192,7 +192,7 @@ Each action follows the **SMART** methodology (Specific, Measurable, Achievable,
 | Deploy frontend to Vercel (staging + production environments)                      | Entire Team            | Sprint 2              | Public URLs available and documented in wiki                  | Planned     |
 | Deploy backend to Railway/Render with staging & production                         | Entire Team             | Sprint 2              | Two running environments reflecting develop/main              | Planned     |
 | Create CI/CD pipelines (GitHub Actions) for build, lint, and tests                 | Entire Team | Sprint 2              | Pipeline running on each PR                                   | Planned     |
-| Connect commits to issues (#ID) and organise board with labels/milestones          | Ana Carolina                | Entire Sprint 2       | Project board becomes fully structured and traceable          | In progress |
+| Connect commits to issues (#ID) and organise board with labels/milestones          | Entire Team                | Entire Sprint 2       | Project board becomes fully structured and traceable          | In progress |
 | Implement missing backend endpoints (login/register)    | Maria & Samuel             | Sprint 2              | Base CRUD available for upcoming US                           | In progress |
 | Connect frontend pages to backend endpoints for functional navigation flow         | Entire Team            | Sprint 2              | Flow fully working                | Planned     |
 
