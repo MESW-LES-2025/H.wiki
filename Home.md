@@ -88,9 +88,7 @@ Describes _how_ the system is structured and implemented, including:
 - High-level architecture
     
 - UI mockups
-    
-- Acceptance Test Cases
-    
+        
 
 ---
 
