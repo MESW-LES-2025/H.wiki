@@ -69,7 +69,7 @@ This section gathers all functional and non-functional specifications.
 
 - 🔗 [**User Stories**](./User-stories) — complete, structured, with priorities & acceptance criteria
     
-- 🔗 _Acceptance Tests_ (included inside System Design in this version)
+- 🔗 [**Acceptance Tests**] (./Acceptance-Tests)  
     
 
 Requirements describe _what_ the system must do from the perspective of each actor.
