@@ -100,6 +100,56 @@ Lernia differentiates itself through a combination of **data centralisation**, *
 
 These strengths position Lernia not simply as a catalogue, but as a **decision-support platform**.
 
+## **6.1 Market Opportunity & Competitive Landscape**
+
+The current landscape of higher education discovery tools consists of several scattered solutions that partially address students’ needs but fail to provide a complete, coherent, and personalised decision-support experience.
+
+### **Existing Solutions**
+
+Students currently rely on a fragmented mixture of tools, including:
+
+- **Uniarea** – Focused mostly on Portuguese institutions; strong community engagement but limited analytical depth, no personalised guidance, and scarce structured data comparisons.
+    
+- **StudyPortals** – Offers large international catalogues, but suffers from inconsistent data quality, generic recommendations, and limited student-generated insights.
+    
+- **Individual University Websites** – Provide accurate information, but only for a single institution. They lack comparability and force students to navigate dozens of isolated sources.
+    
+- **Social Media & Online Forums** – Used to seek informal opinions, but provide unreliable or biased information with no validation of authenticity.
+    
+
+### **Gaps in the Current Market**
+
+Despite the number of available resources, students still struggle due to:
+
+- **Lack of personalisation** — Most platforms present identical information to all students, ignoring interests, grades.
+    
+- **Information fragmentation** — Critical data (admission requirements, scholarships, cost of living, student reviews) is dispersed across different websites.
+    
+- **Low transparency** — Few platforms show honest student reviews or unbiased comparisons.
+    
+- **No decision-support tools** — Current systems act as catalogues, not as intelligent advisors; they fail to help users understand _what_ to choose and _why_.
+    
+    
+
+### **Where Lernia Positions Itself**
+
+Lernia positions itself as a **new generation of higher education decision-support platforms**, introducing capabilities not currently available in competing tools:
+
+- A **fully centralised** academic information hub
+    
+- A **personalised recommendation engine** tailored to each student’s profile
+    
+- Transparent insights powered by **authentic student reviews**
+    
+- A cross-border exploration model supporting international comparison
+    
+- **Premium analytics** that help users evaluate compatibility and opportunities
+    
+- A user experience designed to reduce complexity and eliminate unnecessary friction
+    
+
+By bridging the gap between catalogues, guidance, and community-driven insights, Lernia positions itself not merely as an information provider, but as an **intelligent companion** that helps students navigate the most important academic decision of their lives.
+
 ---
 
 ## **7. Problem–Goal–Feature Mapping**
