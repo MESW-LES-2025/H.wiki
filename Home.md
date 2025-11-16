@@ -69,8 +69,7 @@ This section gathers all functional and non-functional specifications.
 
 - 🔗 [**User Stories**](./User-stories) — complete, structured, with priorities & acceptance criteria
     
-- 🔗 [**Acceptance Tests**] (./Acceptance-Tests)  
-    
+- 🔗 [**Acceptance Tests**](./Acceptance-Tests) — full catalogue of ATCs ensuring requirement validation    
 
 Requirements describe _what_ the system must do from the perspective of each actor.
 
