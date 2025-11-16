@@ -120,7 +120,7 @@ This section demonstrates the team’s process and continuous improvement over t
 |Maria Vieira|[https://github.com/mariajvieira](https://github.com/mariajvieira)|
 |Samuel Oliveira|https://github.com/samuoliveira13|
 |Gessica Goulart|https://github.com/gessicagoulart|
-|Francisco Jacob|https://github.com/fjacobf|
+|Felipe Ferreira|https://github.com/fjacobf|
 
 ---
 
