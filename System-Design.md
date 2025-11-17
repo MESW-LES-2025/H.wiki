@@ -328,4 +328,12 @@ At a high level, the main navigation flows are:
 
 This flow ensures that the **system design supports the behaviour described in the User Stories**, while keeping the UI simple and predictable.
 
+# **9. Component Architecture Diagram**
 
+<img width="744" height="117" alt="image" src="https://github.com/user-attachments/assets/4036e23e-1ae9-4325-b19e-af4e879dd479" />
+
+
+# **10. Sequence Flow Example (Login Flow)**
+
+
+<img width="726" height="547" alt="image" src="https://github.com/user-attachments/assets/24abd17c-3034-41d7-ab4f-b0580304c9d4" />
