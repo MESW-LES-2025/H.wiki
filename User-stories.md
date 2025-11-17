@@ -1,5 +1,5 @@
 
-# **1. Actors**
+## **1. Actors**
 
 | Identifier | Description |
 | ---------- | ----------- |
@@ -11,8 +11,6 @@
 | **OAuth API**            | External authentication provider used for safe login and registration. |
 
 ---
-
-# **Project's user stories**
 
 ## 2. User Stories
 
