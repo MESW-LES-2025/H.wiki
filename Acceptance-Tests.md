@@ -53,7 +53,6 @@ Together, these tests provide a clear **traceability path** from _requirements â
 **Expected Result:** 
   * Application functions correctly and displays properly on both devices.
 
----
 
 # Unauthenticated User
 
@@ -122,7 +121,6 @@ Together, these tests provide a clear **traceability path** from _requirements â
 **Expected Result:** 
   * User is authenticated and redirected to the authorized content/home page without creating a new account manually.
 
----
 
 # Authenticated User
 
