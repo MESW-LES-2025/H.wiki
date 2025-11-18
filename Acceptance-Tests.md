@@ -332,3 +332,7 @@ Together, these tests provide a clear **traceability path** from _requirements â
 **Expected Result:** 
   * Comprehensive and clear scholarship information is displayed for the selected scholarship.
 
+
+# Administrator
+
+**TODO**
