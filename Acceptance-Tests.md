@@ -1,5 +1,3 @@
-# **Acceptance Test Cases**
-
 The **acceptance test cases** validate that the platform behaviour matches the **User Stories** defined in the requirements.  
 Each test describes:
 
