@@ -16,32 +16,323 @@ Together, these tests provide a clear **traceability path** from _requirements �
 
 ---
 
-## **1. Acceptance Test Catalogue**
+## 1. ATC-01: View About Us Page
 
-| ID | User Story | Title | Preconditions | Steps | Expected Result |
-|----|------------|-------|---------------|-------|-----------------|
-| ATC-01 | US01 | View About Us Page | User is on any page of the website | 1. Click the “About Us” link or menu entry | The About Us page loads and displays creator info. |
-| ATC-02 | US02 | Consult FAQs | User is on any page of the website | 1. Click the “FAQs” link or menu entry | The FAQs page loads and displays common questions and answers.|
-| ATC-03 | US03 | Cross-Device Access  | User has an active account | 1. Log in using a desktop browser <br> 2. Verify functionality and layout <br>3. Log out <br>4. Log in using a mobile browser <br> 5. Verify functionality and layout | Application functions correctly and displays properly on both devices. |
-| ATC-04 | US04 | View Landing Page  | User is unauthenticated | 1. Navigate to the website URL | The landing page loads and displays clear options and introductory content for new visitors. |
-| ATC-05 | US05 | Sign Up | User is unauthenticated | 1. Navigate to the registration/signup page <br>2. Enter required information (name, email, password) <br>3. Click **"Register"**| A new user account is created. <br>User is authenticated or redirected to login for verification. |
-| ATC-06 | US06 | Sign In | User is unauthenticated | 1. Navigate to login/sign-in page <br> 2. Enter valid credentials <br> 3. Click **"Login"** | The user is authenticated and redirected to the authorized content/home page. |
-| ATC-07 | US07 | Recover Password | User is on the login page | 1. Click **"Forgot Password"** <br> 2. Enter registered email address <br> 3. Submit | A password recovery email with a reset link is sent to the user’s email address. |
-| ATC-08 | US08 | Sign In using OAuth API | User is unauthenticated | 1. Navigate to Login page <br>2. Click the **Google** or **Facebook** Sign In button <br>3. Complete OAuth login flow on the provider's page | User is authenticated and redirected to the authorized content/home page without creating a new account manually. |
-| ATC-09 | US09 | View Profile | User is authenticated and logged in | 1. Navigate to Profile page or link <br> 2. View profile details | The user’s personal information is displayed accurately and completely for review and management. |
-| ATC-10 | US10 | Edit Profile | User is authenticated and on Profile page | 1. Click **"Edit Profile"** <br> 2. Change profile details (e.g., name, email, country) <br> 3. Click **"Save"** | Profile information is updated in the system and immediately reflected on the profile page. |
-| ATC-11 | US11 | Log Out | User is authenticated and logged in | 1. Click **"Log Out"** button | The user is logged out, session ends, and redirected to the login |
-| ATC-12 | US12 | Delete Account | User is authenticated and on profile/settings page | 1. Click **"Delete Account"** <br> 2. Confirm deletion in dialog                                    | The account is deleted or deactivated as per policies. User is logged out and cannot log in again with this account. |
-| ATC-13 | US13 | View Course List | Authenticated user | 1. Navigate to Courses page | All available courses are displayed in a clear, paginated list. Only logged-in users can access the page. |
-| ATC-14 | US13 | Search Course Name | Authenticated user | 1. Navigate to Courses page <br> 2. Type in the text input. <br> 3. Click in the Apply Filters Button | Course list should update in real time without needing to press buttons. |
-| ATC-15 | US13 | Apply Filters To Course List | Authenticated user | 1. Navigate to Courses page <br> 2. Check the desired filters. <br> 3. Click in the Apply Filters Button | Course list updates dynamically, displaying only courses that match the search and/or selected filters. |
-| ATC-16 | US14 | View University List | Authenticated user | 1. Navigate to Universities page | All available universities are displayed in a clear, paginated list. Only logged-in users can access the page. |
-| ATC-17 | US14 | Search University Name | Authenticated user | 1. Navigate to Universities page <br> 2. Type in the text input. <br>  | Universitiy list should update in real time without needing to press buttons. |
-| ATC-18 | US14 | Apply Filters To Scholarship List | Authenticated user | 1. Navigate to Universities page <br> 2. Enter search text or select filter criteria. <br> 3. Click in the Apply Filters Button | Course list updates dynamically, displaying only universities that match the search and/or selected filters. |
-| ATC-19 | US15 | View Scholarship List | Authenticated user | 1. Navigate to Scholarships page | All available scholarships are displayed in a clear, paginated list. Only logged-in users can access the page. |
-| ATC-20 | US15 | Search University Name | Authenticated user | 1. Navigate to Scholarships page <br> 2. Type in the text input. <br>  | Scholarship list should update in real time without needing to press buttons. |
-| ATC-21 | US15 | Apply Filters To Scholarship List | Authenticated user | 1. Navigate to Scholarship page <br> 2. Enter search text or select filter criteria. <br> 3. Click in the Apply Filters Button | Scholarship list updates dynamically, displaying only scholarships that match the search and/or selected filters. |
-| ATC-22 | US16 | View Course Details | User is authenticated and on Courses page | 1. Click on a specific course item <br> 2. View course details including curriculum, requirements, and costs | The course detail page displays comprehensive and accurate information aiding decision making.
-| ATC-23 | US17 | View University Details | User is authenticated and on Universities page | 1. Click on a specific university <br> 2. View detailed information including programs, location, facilities, and contact info | Detailed and accurate university information is displayed for the selected institution. |
-| ATC-24 | US18 | View Scholarship Details | User is authenticated and on Scholarships page | 1. Click on a specific scholarship <br> 2. View details including eligibility, deadlines, and award amounts | Comprehensive and clear scholarship information is displayed for the selected scholarship. |
+* **Title:** View About Us Page
+* **Preconditions:** User is on any page of the website
+
+**Steps:**
+1. Click the "About Us" link or menu entry
+
+**Expected Result:** 
+  * The About Us page loads and displays creator info.
+
+
+## 2. ATC-02: Consult FAQs
+
+* **Title:** Consult FAQs
+* **Preconditions:** User is on any page of the website  
+
+**Steps:**  
+1. Click the “FAQs” link or menu entry  
+
+**Expected Result:** 
+  * The FAQs page loads and displays common questions and answers.
+
+
+## 3. ATC-03: Cross-Device Access
+
+* **Title:** Cross-Device Access
+* **Preconditions:** User has an active account  
+
+**Steps:**  
+1. Log in using a desktop browser  
+2. Verify functionality and layout  
+3. Log out  
+4. Log in using a mobile browser  
+5. Verify functionality and layout  
+
+**Expected Result:** 
+  * Application functions correctly and displays properly on both devices.
+
 ---
+
+# Unauthenticated User
+
+## 1. ATC-04: View Landing Page
+
+* **Title:** View Landing Page
+* **Preconditions:** User is unauthenticated  
+
+**Steps:**  
+1. Navigate to the website URL  
+
+**Expected Result:** 
+  * The landing page loads and displays clear options and introductory content for new visitors.
+
+
+## 2. ATC-05: Sign Up
+
+* **Title:** Sign Up
+* **Preconditions:** User is unauthenticated
+
+**Steps:**  
+1. Navigate to the registration/signup page  
+2. Enter required information (name, email, password)  
+3. Click **"Register"**  
+**Expected Result:** 
+  * A new user account is created. User is authenticated or redirected to login for verification.
+
+
+## 3. ATC-06: Sign In
+
+* **Title:** Sign In
+* **Preconditions:** User is unauthenticated  
+
+**Steps:**  
+1. Navigate to login/sign-in page  
+2. Enter valid credentials  
+3. Click **"Login"**  
+
+**Expected Result:** 
+  * The user is authenticated and redirected to the authorized content/home page.
+
+
+## 4. ATC-07: Recover Password
+
+* **Title:** Recover Password
+* **Preconditions:** User is on the login page
+  
+**Steps:**  
+1. Click **"Forgot Password"**  
+2. Enter registered email address  
+3. Submit  
+
+**Expected Result:** 
+  * A password recovery email with a reset link is sent to the user’s email address.
+
+## 5. ATC-08: Sign In using OAuth API
+
+* **Title:** Sign In using OAuth API
+* **Preconditions:** User is unauthenticated  
+
+**Steps:**  
+1. Navigate to Login page  
+2. Click the **Google** or **Facebook** Sign In button  
+3. Complete OAuth login flow on the provider's page  
+
+**Expected Result:** 
+  * User is authenticated and redirected to the authorized content/home page without creating a new account manually.
+
+---
+
+# Authenticated User
+
+## 1. ATC-09: View Profile
+
+* **Title:** View Profile
+* **Preconditions:** User is authenticated and logged in  
+
+**Steps:**  
+1. Navigate to Profile page or link  
+2. View profile details  
+
+**Expected Result:** 
+  * The user’s personal information is displayed accurately and completely for review and management.
+
+
+## 2. ATC-10: Edit Profile
+
+* **Title:** Edit Profile
+* **Preconditions:** User is authenticated and on Profile page  
+
+**Steps:**  
+1. Click **"Edit Profile"**  
+2. Change profile details (e.g., name, email, country)  
+3. Click **"Save"**  
+
+**Expected Result:** 
+  * Profile information is updated in the system and immediately reflected on the profile page.
+
+
+## 3. ATC-11: Log Out
+
+* **Title:** Log Out
+* **Preconditions:** User is authenticated and logged in  
+
+**Steps:**  
+1. Click **"Log Out"** button  
+
+**Expected Result:** 
+  * The user is logged out, session ends, and redirected to the login or landing page.
+
+
+## 4. ATC-12: Delete Account
+
+* **Title:** Delete Account
+* **Preconditions:** User is authenticated and on profile/settings page  
+
+**Steps:**  
+1. Click **"Delete Account"**  
+2. Confirm deletion in dialog  
+
+**Expected Result:** 
+  * The account is deleted or deactivated as per policies. User is logged out and cannot log in again with this account.
+
+
+## 5. ATC-13: View Course List
+
+* **Title:** View Course List
+* **Preconditions:** Authenticated user  
+
+**Steps:**  
+1. Navigate to Courses page  
+
+**Expected Result:** 
+  * All available courses are displayed in a clear, paginated list. Only logged-in users can access the page.
+
+
+## 6. ATC-14: Search Course Name
+
+* **Title:** Search Course Name
+* **Preconditions:** Authenticated user  
+
+**Steps:**  
+1. Navigate to Courses page  
+2. Type in the text input.  
+3. Click in the Apply Filters Button  
+
+**Expected Result:** 
+  * Course list should update in real time without needing to press buttons.
+
+
+## 7. ATC-15: Apply Filters To Course List
+
+* **Title:** Apply Filters To Course List
+* **Preconditions:** Authenticated user  
+
+**Steps:**  
+1. Navigate to Courses page  
+2. Check the desired filters.  
+3. Click in the Apply Filters Button  
+
+**Expected Result:** 
+  * Course list updates dynamically, displaying only courses that match the search and/or selected filters.
+
+
+## 8. ATC-16: View University List
+
+* **Title:** View University List
+* **Preconditions:** Authenticated user
+  
+**Steps:**  
+1. Navigate to Universities page  
+
+**Expected Result:** 
+  * All available universities are displayed in a clear, paginated list. Only logged-in users can access the page.
+
+
+## 9. ATC-17: Search University Name
+
+* **Title:** Search University Name
+* **Preconditions:** Authenticated user  
+
+**Steps:**  
+1. Navigate to Universities page  
+2. Type in the text input.  
+
+**Expected Result:** 
+  * University list should update in real time without needing to press buttons.
+
+
+## 10. ATC-18: Apply Filters To Scholarship List
+
+* **Title:** Apply Filters To Scholarship List
+* **Preconditions:** Authenticated user  
+
+**Steps:**  
+1. Navigate to Universities page  
+2. Enter search text or select filter criteria.  
+3. Click in the Apply Filters Button  
+
+**Expected Result:** 
+  * Course list updates dynamically, displaying only universities that match the search and/or selected filters.
+
+
+## 11. ATC-19: View Scholarship List
+
+* **Title:** View Scholarship List
+* **Preconditions:** Authenticated user  
+
+**Steps:**  
+1. Navigate to Scholarships page  
+
+**Expected Result:** 
+  * All available scholarships are displayed in a clear, paginated list. Only logged-in users can access the page.
+
+
+## 12. ATC-20: Search University Name
+
+* **Title:** Search University Name
+* **Preconditions:** Authenticated user
+  
+**Steps:**  
+1. Navigate to Scholarships page  
+2. Type in the text input.  
+
+**Expected Result:** 
+  * Scholarship list should update in real time without needing to press buttons.
+
+
+## 13. ATC-21: Apply Filters To Scholarship List
+
+* **Title:** Apply Filters To Scholarship List
+* **Preconditions:** Authenticated user  
+
+**Steps:**  
+1. Navigate to Scholarship page  
+2. Enter search text or select filter criteria.  
+3. Click in the Apply Filters Button  
+
+**Expected Result:** 
+  * Scholarship list updates dynamically, displaying only scholarships that match the search and/or selected filters.
+
+
+## 14. ATC-22: View Course Details
+
+* **Title:** View Course Details
+* **Preconditions:** User is authenticated and on Courses page  
+
+**Steps:**  
+1. Click on a specific course item  
+2. View course details including curriculum, requirements, and costs  
+
+**Expected Result:** 
+  * The course detail page displays comprehensive and accurate information aiding decision making.
+
+
+## 15. ATC-23: View University Details
+
+* **Title:** View University Details
+* **Preconditions:** User is authenticated and on Universities page  
+
+**Steps:**  
+1. Click on a specific university  
+2. View detailed information including programs, location, facilities, and contact info  
+
+**Expected Result:** 
+  * Detailed and accurate university information is displayed for the selected institution.
+
+
+## 16. ATC-24: View Scholarship Details
+
+* **Title:** View Scholarship Details
+* **Preconditions:** User is authenticated and on Scholarships page 
+ 
+**Steps:**  
+1. Click on a specific scholarship  
+2. View details including eligibility, deadlines, and award amounts  
+
+**Expected Result:** 
+  * Comprehensive and clear scholarship information is displayed for the selected scholarship.
+
