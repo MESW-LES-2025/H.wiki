@@ -264,8 +264,7 @@ By the end of Iteration 2, the team made meaningful progress in both frontend an
 
 ## **Planned vs Delivered Work**
 
-<img width="546" height="701" alt="image" src="https://github.com/user-attachments/assets/def076b9-3ff5-4b29-988a-6ae7d00aaaa9" />
-
+<img width="546" height="833" alt="image" src="https://github.com/user-attachments/assets/7045721d-b24e-4173-8f4b-f3f32284f064" />
 
 The comparison demonstrates that the team didn't met all planned objectives of the sprint, having some items in the "In Progress" column.
 
