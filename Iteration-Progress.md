@@ -221,3 +221,106 @@ The team’s focus shifted from system setup to expanding functionality, refinin
 - Strengthen alignment between visual design and functional behavior
     
 - Prepare the platform for search, filters, and more complex logic in future sprints
+
+
+# **Closing Iteration 2**
+
+
+### **Sprint Review**
+
+In this sprint, the team improved the overall organization of the project, including the database structure, added the CI/CD pipeline, and enhanced testing with both unit and acceptance tests. We also implemented new features such as a search page and filters, ensuring quality and stability across the board.
+
+### **Deliverables Presented**
+
+- A complete **demo video** summarizing the work completed
+    
+- A written summary of results and deviations
+    
+- A comparison between **planned vs completed** tasks
+    
+- Board snapshots illustrating the progression from start to finish
+
+
+## **Developed Features Summary**
+
+By the end of Iteration 2, the team made meaningful progress in both frontend and backend domains.
+
+---
+
+### **Frontend Implementations**
+
+- Implemented a search page to improve user navigation.
+- Added filtering functionality to allow users to refine search results for courses and universities.
+- Improved the test coverage with acceptance tests running in Firefox.
+- Connected frontend to backend via RESTful APIs, enabling dynamic data exchange and interaction between user interface and server logic.
+
+### **Backend Implementations**
+
+- Enhanced the database structure for better organization and performance.
+- Established a CI/CD pipeline incorporating Maven builds and automated testing.
+- Developed unit tests to validate integration and system behavior.
+
+---
+
+## **Planned vs Delivered Work**
+
+<img width="546" height="701" alt="image" src="https://github.com/user-attachments/assets/def076b9-3ff5-4b29-988a-6ae7d00aaaa9" />
+
+
+The comparison demonstrates that the team met all planned objectives of the sprint, completing all items initially defined in the Sprint Backlog.
+
+---
+
+
+---
+
+# **Sprint Retrospective — Iteration 2**
+
+The team conducted a structured Sprint Retrospective aimed at identifying strengths, weaknesses, and improvement opportunities.  
+
+---
+
+## **Did Well**
+
+- **Strong collaboration and clear communication**, enabling smooth coordination between backend and frontend efforts.
+    
+- **CI/CD pipeline was set up and running**, automating unit and acceptance tests that improved code quality.﻿
+
+- **Backend and frontend integration**, enabling seamless interaction between user interface and server.﻿
+
+- **Improved database structure**, laying a solid foundation for future development.﻿
+
+---
+
+## **Do Differently**
+
+- Improve development pace to avoid last-minute feature additions﻿, allowing more time for testing and refinement.
+
+- Plan tasks more effectively﻿, breaking down features into smaller, manageable units to ensure steady progress.
+
+---
+
+## **Challenges**
+
+- Pipeline errors due to network restrictions and firewall settings from FEUP﻿, which blocked some automated CI/CD checks from completing successfully.
+- Coordinating remote collaboration and task division﻿ under time constraints challenged workflow efficiency and communication fluidity.        
+
+---
+
+# **Improvement Plan for Sprint 3**
+
+The following improvement plan was produced based on the Sprint 2 retrospective, the teachers' evaluation criteria, and the team’s internal feedback.  
+Each action follows the **SMART** methodology (Specific, Measurable, Achievable, Relevant, Time-bound) and includes explicit ownership, deadlines, and measurable success indicators.
+
+| Action                                                                             | Responsible              | Deadline              | Success Metric                                                | Status      |
+| ---------------------------------------------------------------------------------- | ------------------------ | --------------------- | ------------------------------------------------------------- | ----------- |
+|                  |            |  | 
+
+
+These actions address the improvement points identified and reflect the team’s commitment to continuous, measurable progress.
+
+---
+
+
+        
+
