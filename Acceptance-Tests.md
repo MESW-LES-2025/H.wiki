@@ -241,9 +241,9 @@ Together, these tests provide a clear **traceability path** from _requirements â
   * University list should update in real time without needing to press buttons.
 
 
-## 10. ATC-18: Apply Filters To Scholarship List
+## 10. ATC-18: Apply Filters To University List
 
-* **Title:** Apply Filters To Scholarship List
+* **Title:** Apply Filters To University List
 * **Preconditions:** Authenticated user  
 
 **Steps:**  
