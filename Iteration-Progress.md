@@ -231,8 +231,6 @@ The team’s focus shifted from system setup to expanding functionality, refinin
 In this sprint, the team improved the overall organization of the project, including the database structure, added the CI/CD pipeline, and enhanced testing with both unit and acceptance tests. We also implemented new features such as a search page and filters, ensuring quality and stability across the board.
 
 ### **Deliverables Presented**
-
-- A complete **demo video** summarizing the work completed
     
 - A written summary of results and deviations
     
@@ -266,7 +264,7 @@ By the end of Iteration 2, the team made meaningful progress in both frontend an
 
 <img width="546" height="833" alt="image" src="https://github.com/user-attachments/assets/7045721d-b24e-4173-8f4b-f3f32284f064" />
 
-The comparison demonstrates that the team didn't met all planned objectives of the sprint, having some items in the "In Progress" column.
+The comparison demonstrates that the team didn't met all planned objectives of the sprint, having some items regarding the backend implementation of the filter in the "In Progress" column.
 
 ---
 
@@ -281,21 +279,20 @@ The team conducted a structured Sprint Retrospective aimed at identifying streng
 
 ## **Did Well**
 
-- **Strong collaboration and clear communication**, enabling smooth coordination between backend and frontend efforts.
-    
 - **CI/CD pipeline was set up and running**, automating unit and acceptance tests that improved code quality.﻿
 
 - **Backend and frontend integration**, enabling seamless interaction between user interface and server.﻿
 
 - **Improved database structure**, laying a solid foundation for future development.﻿
 
+- **Enhanced project documentation** for issues, user stories, and the wiki to improve clarity, consistency, and accessibility.
 ---
 
 ## **Do Differently**
 
-- Improve development pace to avoid last-minute feature additions﻿, allowing more time for testing and refinement.
+- Improve development pace to avoid missing sprint plans and last-minute work, allowing more time for testing and refinement.
 
-- Plan tasks more effectively﻿, breaking down features into smaller, manageable units to ensure steady progress.
+- Plan tasks more effectively by breaking down features into smaller, manageable units to ensure steady progress.
 
 ---
 
