@@ -252,7 +252,7 @@ Together, these tests provide a clear **traceability path** from _requirements â
 3. Click in the Apply Filters Button  
 
 **Expected Result:** 
-  * Course list updates dynamically, displaying only universities that match the search and/or selected filters.
+  * Universities list updates dynamically, displaying only universities that match the search and/or selected filters.
 
 
 ## 11. ATC-19: View Scholarship List
@@ -267,9 +267,9 @@ Together, these tests provide a clear **traceability path** from _requirements â
   * All available scholarships are displayed in a clear, paginated list. Only logged-in users can access the page.
 
 
-## 12. ATC-20: Search University Name
+## 12. ATC-20: Search Scholarship Name
 
-* **Title:** Search University Name
+* **Title:** Search Scholarship Name
 * **Preconditions:** Authenticated user
   
 **Steps:**  
