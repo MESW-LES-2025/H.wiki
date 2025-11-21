@@ -37,15 +37,15 @@
 | Identifier | Name | Priority | Description | Size |
 |------------|------|----------|-------------|------|
 | US09 | View Profile | High | As an Authenticated User, I want to view my profile, so that I can review and manage my personal information. | 3 |
-| US10 | Edit Profile | High | As an Authenticated User, I want to edit my profile details, so that my profile can be kept up to date. | 1 |
+| US10 | Edit Profile | High | As an Authenticated User, I want to edit my profile details, so that my profile can be kept up to date. | 3 |
 | US11 | Log Out | High | As an Authenticated User, I want to log out of my account, so that I can safely exit the platform. | 1 |
 | US12 | Delete Account | Low | As an Authenticated User, I want to delete my account, so that I remove my personal information from the system. | 1 |
-| US13 | View Courses Page | High | As an Authenticated User, I want to view the list of courses and filter them, so that I can easily find programs that match my specific criteria. | 3 |
-| US14 | View Universities Page | High | As an Authenticated User, I want to view the list of universities and filter them, so that I can explore different institutions and find the best fit. | 3 |
-| US15 | View Scholarships Page | Medium | As an Authenticated User, I want to view the list of scholarships and filter them, so that I can discover funding opportunities that match my profile. | 3 |
-| US16 | View Course Details | High | As an Authenticated User, I want to view detailed information about a specific course, so that I can learn about curriculum, requirements, and costs before making a decision. | 2 |
-| US17 | View University Details | High | As an Authenticated User, I want to view detailed information about a specific university, so that I can learn about its programs, location, facilities, and contact information. | 2 |
-| US18 | View Scholarship Details | Medium | As an Authenticated User, I want to view detailed information about a specific scholarship, so that I can understand eligibility requirements, application deadlines, and award amounts. | 2 |
+| US13 | View Courses Page | High | As an Authenticated User, I want to view the list of courses and filter them, so that I can easily find programs that match my specific criteria. | 6 |
+| US14 | View Universities Page | High | As an Authenticated User, I want to view the list of universities and filter them, so that I can explore different institutions and find the best fit. | 6 |
+| US15 | View Scholarships Page | Medium | As an Authenticated User, I want to view the list of scholarships and filter them, so that I can discover funding opportunities that match my profile. | 6 |
+| US16 | View Course Details | High | As an Authenticated User, I want to view detailed information about a specific course, so that I can learn about curriculum, requirements, and costs before making a decision. | 3 |
+| US17 | View University Details | High | As an Authenticated User, I want to view detailed information about a specific university, so that I can learn about its programs, location, facilities, and contact information. | 3 |
+| US18 | View Scholarship Details | Medium | As an Authenticated User, I want to view detailed information about a specific scholarship, so that I can understand eligibility requirements, application deadlines, and award amounts. | 3 |
 
 ### 2.4. Administrator
 
