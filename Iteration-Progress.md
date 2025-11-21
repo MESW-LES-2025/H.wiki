@@ -313,7 +313,7 @@ Each action follows the **SMART** methodology (Specific, Measurable, Achievable,
 
 | Action                                                                             | Responsible              | Deadline              | Success Metric                                                | Status      |
 | ---------------------------------------------------------------------------------- | ------------------------ | --------------------- | ------------------------------------------------------------- | ----------- |
-|                  |            |  | 
+| Finish Filters Implementation on backend                 | Gessica           | Sprint 3  | Filter functionality fully implemented, tested, and documented, with successful API responses validating the filter behavior| Planned
 Deploy frontend to Vercel (staging + production environments) |	Entire Team|	Sprint 3 | Public URLs available and documented in wiki	|Planned
 Deploy backend to Railway/Render with staging & production|	Entire Team	|Sprint 3	|Two running environments reflecting develop/main|	Planned
 
