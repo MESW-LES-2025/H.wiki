@@ -316,7 +316,7 @@ Each action follows the **SMART** methodology (Specific, Measurable, Achievable,
 | ---------------------------------------------------------------------------------- | ------------------------ | --------------------- | ------------------------------------------------------------- | ----------- |
 |                  |            |  | 
 Deploy frontend to Vercel (staging + production environments) |	Entire Team|	Sprint 3 | Public URLs available and documented in wiki	|Planned
-Deploy backend to Railway/Render with staging & production|	Entire Team	|Sprint 2	|Two running environments reflecting develop/main|	Planned
+Deploy backend to Railway/Render with staging & production|	Entire Team	|Sprint 3	|Two running environments reflecting develop/main|	Planned
 
 These actions address the improvement points identified and reflect the team’s commitment to continuous, measurable progress.
 
