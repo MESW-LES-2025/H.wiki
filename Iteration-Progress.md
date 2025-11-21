@@ -267,7 +267,7 @@ By the end of Iteration 2, the team made meaningful progress in both frontend an
 <img width="546" height="701" alt="image" src="https://github.com/user-attachments/assets/def076b9-3ff5-4b29-988a-6ae7d00aaaa9" />
 
 
-The comparison demonstrates that the team met all planned objectives of the sprint, completing all items initially defined in the Sprint Backlog.
+The comparison demonstrates that the team didn't met all planned objectives of the sprint, having some items in the "In Progress" column.
 
 ---
 
