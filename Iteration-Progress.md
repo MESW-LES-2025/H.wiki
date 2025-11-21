@@ -177,24 +177,24 @@ Each action follows the **SMART** methodology (Specific, Measurable, Achievable,
 
 | Action                                                                             | Responsible              | Deadline              | Success Metric                                                | Status      |
 | ---------------------------------------------------------------------------------- | ------------------------ | --------------------- | ------------------------------------------------------------- | ----------- |
-| Finalize the complete database schema before development starts                    | Samuel            | First days of Sprint 2 | Backend starts without needing mid-sprint schema fixes        | In progress |
+| Finalize the complete database schema before development starts                    | Samuel            | First days of Sprint 2 | Backend starts without needing mid-sprint schema fixes        | Completed |
 | Assign **all** issues immediately during sprint planning to avoid unowned work     | Entire Team                | Sprint 2 Planning     | 100% backlog items assigned                                   | Completed   |
-| Introduce two weekly alignment check-ins (15 minutes) for blockers & progress      | Entire Team              | Weekly                | Fewer unplanned delays; reduced cross-team blockers           | Scheduled   |
-| Begin implementing automated API unit tests (auth module first)                    | Entire Team             | End of Sprint 2       | ≥ 3 automated tests created and running in CI                 | Planned     |
-| Improve task breakdown to avoid oversized items (tasks ≤ 1 day each)               | Entire Team              | Sprint 2 Planning     | 90% of tasks completed within one working day                 | Planned |
-| Improve wiki structure and content clarity (Product Vision, US, Acceptance Tests)  | Ana Carolina           | Entire Sprint 2       | Wiki fully updated, consistent, and matches project status    | Planned     |
-| Add acceptance criteria (Given/When/Then) to **all** User Stories                  | Ana Carolina              | Sprint 2              | 100% of US follow standard format                             | In progress |
-| Attach UI mockups to each User Story                                               | Ana Carolina            | Mid-Sprint 2          | All US contain at least 1 visual reference                    | Planned     |
-| Link every User Story → Acceptance Test → Implementation                           | Entire Team              | End of Sprint 2       | Each US cross-referenced with tests and PRs                   | Planned     |
-| Start creating unit tests (backend + frontend)                                     | Entire Team | Sprint 2              | At least 5 unit tests created                                 | Planned     |
+| Introduce two weekly alignment check-ins (15 minutes) for blockers & progress      | Entire Team              | Weekly                | Fewer unplanned delays; reduced cross-team blockers           | Completed   |
+| Begin implementing automated API unit tests (auth module first)                    | Entire Team             | End of Sprint 2       | ≥ 3 automated tests created and running in CI                 | Completed    |
+| Improve task breakdown to avoid oversized items (tasks ≤ 1 day each)               | Entire Team              | Sprint 2 Planning     | 90% of tasks completed within one working day                 | Completed |
+| Improve wiki structure and content clarity (Product Vision, US, Acceptance Tests)  | Ana Carolina           | Entire Sprint 2       | Wiki fully updated, consistent, and matches project status    | Completed     |
+| Add acceptance criteria (Given/When/Then) to **all** User Stories                  | Ana Carolina              | Sprint 2              | 100% of US follow standard format                             | Completed |
+| Attach UI mockups to each User Story                                               | Ana Carolina            | Mid-Sprint 2          | All US contain at least 1 visual reference                    | Completed     |
+| Link every User Story → Acceptance Test → Implementation                           | Entire Team              | End of Sprint 2       | Each US cross-referenced with tests and PRs                   | Completed     |
+| Start creating unit tests (backend + frontend)                                     | Entire Team | Sprint 2              | At least 5 unit tests created                                 | Compleetd     |
 | Set up formal product releases with GitHub tags (v0.1, v0.2...)                    | Entire Team                | End of Sprint 2       | First tagged release created                                  | Planned     |
 | Add changelogs and “What’s New” summaries for each sprint release                  | Entire Team                     | Sprint 2 Release      | Clear record of changes per sprint available to PO            | Planned     |
 | Deploy frontend to Vercel (staging + production environments)                      | Entire Team            | Sprint 2              | Public URLs available and documented in wiki                  | Planned     |
 | Deploy backend to Railway/Render with staging & production                         | Entire Team             | Sprint 2              | Two running environments reflecting develop/main              | Planned     |
-| Create CI/CD pipelines (GitHub Actions) for build, lint, and tests                 | Entire Team | Sprint 2              | Pipeline running on each PR                                   | Planned     |
-| Connect commits to issues (#ID) and organise board with labels/milestones          | Entire Team                | Entire Sprint 2       | Project board becomes fully structured and traceable          | In progress |
-| Implement missing backend endpoints (login/register)    | Maria & Samuel             | Sprint 2              | Base CRUD available for upcoming US                           | In progress |
-| Connect frontend pages to backend endpoints for functional navigation flow         | Entire Team            | Sprint 2              | Flow fully working                | Planned     |
+| Create CI/CD pipelines (GitHub Actions) for build, lint, and tests                 | Entire Team | Sprint 2              | Pipeline running on each PR                                   | Completed    |
+| Connect commits to issues (#ID) and organise board with labels/milestones          | Entire Team                | Entire Sprint 2       | Project board becomes fully structured and traceable          | Completed |
+| Implement missing backend endpoints (login/register)    | Maria & Samuel             | Sprint 2              | Base CRUD available for upcoming US                           | Completed |
+| Connect frontend pages to backend endpoints for functional navigation flow         | Entire Team            | Sprint 2              | Flow fully working                | Completed     |
 
 
 These actions address the improvement points identified and reflect the team’s commitment to continuous, measurable progress.
