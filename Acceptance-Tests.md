@@ -332,6 +332,32 @@ Together, these tests provide a clear **traceability path** from _requirements â
 **Expected Result:** 
   * Comprehensive and clear scholarship information is displayed for the selected scholarship.
 
+## 17. ATC-24: View Reviews on Universities
+
+* **Title:** View Reviews on Universities
+* **Preconditions:** User is authenticated and on Universities page  
+
+**Steps:**  
+1. Click on a specific university  
+2. Scroll to review section
+
+**Expected Result:** 
+  * Reviews are displayed for the corrrect university.
+
+## 18. ATC-25: Add reviews on University
+
+* **Title:** Add reviews on University
+* **Preconditions:** User is authenticated and on Universities page 
+
+**Steps:**  
+1. Click on a specific university  
+2. Scroll to review section
+3. Write the review on the available field
+4. Select the number of starts to the review
+5. Click the "Post Review" button
+
+**Expected Result:** 
+  * Produced review can be seen in university page on the reviews section.
 
 # Administrator
 
