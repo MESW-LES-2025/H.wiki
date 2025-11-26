@@ -359,6 +359,29 @@ Together, these tests provide a clear **traceability path** from _requirements â
 **Expected Result:** 
   * Produced review can be seen in university page on the reviews section.
 
+## 19. ATC-26: View favorites section on user profile page
+
+* **Title:** View favorites section on user profile page
+* **Preconditions:** User is authenticated and on profile page 
+
+**Steps:**  
+1. Scroll down to the favorites section
+
+**Expected Result:** 
+  * Favorites are displayed in cronological descendent order.
+
+## 20. ATC-27: Add a course to favorites
+
+* **Title:** Add a course to favorites
+* **Preconditions:** User is authenticated and on course page
+
+**Steps:**  
+1. Get to a specific course page
+2. CLick on the outlined heart button
+
+**Expected Result:** 
+  * The heart gets fully red and the course is added to the favorites list.
+
 # Administrator
 
 **TODO**
