@@ -36,7 +36,7 @@
 
 | Identifier | Name | Priority | Description | Size | Issue Link |
 |------------|------|----------|-------------|------|------------|
-| US09 | View Profile | High | As an Authenticated User, I want to view my profile, so that I can review and manage my personal information. | 3 ||
+| US09 | View Profile | High | As an Authenticated User, I want to view my profile, so that I can review and manage my personal information. | 3 |[Issue #91](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140717773&issue=MESW-LES-2025%7CH%7C91)|
 | US10 | Edit Profile | High | As an Authenticated User, I want to edit my profile details, so that my profile can be kept up to date. | 3 ||
 | US11 | Log Out | High | As an Authenticated User, I want to log out of my account, so that I can safely exit the platform. | 1 ||
 | US12 | Delete Account | Low | As an Authenticated User, I want to delete my account, so that I remove my personal information from the system. | 1 ||
