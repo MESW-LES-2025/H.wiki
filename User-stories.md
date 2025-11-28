@@ -37,7 +37,7 @@
 | Identifier | Name | Priority | Description | Size | Issue Link |
 |------------|------|----------|-------------|------|------------|
 | US09 | View Profile | High | As an Authenticated User, I want to view my profile, so that I can review and manage my personal information. | 3 |[Issue #91](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140717773&issue=MESW-LES-2025%7CH%7C91)|
-| US10 | Edit Profile | High | As an Authenticated User, I want to edit my profile details, so that my profile can be kept up to date. | 3 ||
+| US10 | Edit Profile | High | As an Authenticated User, I want to edit my profile details, so that my profile can be kept up to date. | 3 |[Issue #92](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140726257&issue=MESW-LES-2025%7CH%7C92)|
 | US11 | Log Out | High | As an Authenticated User, I want to log out of my account, so that I can safely exit the platform. | 1 ||
 | US12 | Delete Account | Low | As an Authenticated User, I want to delete my account, so that I remove my personal information from the system. | 1 ||
 | US13 | View Courses Page | High | As an Authenticated User, I want to view the list of courses and filter them, so that I can easily find programs that match my specific criteria. | 6 | [Issue #69](https://github.com/orgs/MESW-LES-2025/projects/8/views/5?pane=issue&itemId=139834061&issue=MESW-LES-2025%7CH%7C69)|
@@ -46,7 +46,7 @@
 | US16 | View Course Details | High | As an Authenticated User, I want to view detailed information about a specific course, so that I can learn about curriculum, requirements, and costs before making a decision. | 3 ||
 | US17 | View University Details | High | As an Authenticated User, I want to view detailed information about a specific university, so that I can learn about its programs, location, facilities, and contact information. | 3 ||
 | US18 | View Scholarship Details | Medium | As an Authenticated User, I want to view detailed information about a specific scholarship, so that I can understand eligibility requirements, application deadlines, and award amounts. | 3 ||
-| US19 | Student Reviews | High | As an Authenticated User, I want to write and manage my reviews and read others reviews to know more opinions about courses and universities. | 6 ||
+| US19 | Student Reviews | High | As an Authenticated User, I want to write and manage my reviews and read others reviews to know more opinions about courses and universities. | 6 |[Issue #94](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140757553&issue=MESW-LES-2025%7CH%7C94)|
 | US20 | Favorites list | High | As an Authenticated User, I want to view, add and remove my favorite courses to always keep track of my choices and possibilities. | 3 ||
 | US21 | Recover password | Low | As an Authenticated User, I want to recover my password in case I ever lose it. | 3 ||
 
