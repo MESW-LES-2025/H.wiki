@@ -41,7 +41,7 @@
 | US11 | Log Out | High | As an Authenticated User, I want to log out of my account, so that I can safely exit the platform. | 1 ||
 | US12 | Delete Account | Low | As an Authenticated User, I want to delete my account, so that I remove my personal information from the system. | 1 ||
 | US13 | View Courses Page | High | As an Authenticated User, I want to view the list of courses and filter them, so that I can easily find programs that match my specific criteria. | 6 | [Issue #69](https://github.com/orgs/MESW-LES-2025/projects/8/views/5?pane=issue&itemId=139834061&issue=MESW-LES-2025%7CH%7C69)|
-| US14 | View Universities Page | High | As an Authenticated User, I want to view the list of universities and filter them, so that I can explore different institutions and find the best fit. | 6 ||
+| US14 | View Universities Page | High | As an Authenticated User, I want to view the list of universities and filter them, so that I can explore different institutions and find the best fit. | 6 |https://github.com/orgs/MESW-LES-2025/projects/8/views/5?pane=issue&itemId=140803130&issue=MESW-LES-2025%7CH%7C96|
 | US15 | View Scholarships Page | Medium | As an Authenticated User, I want to view the list of scholarships and filter them, so that I can discover funding opportunities that match my profile. | 6 ||
 | US16 | View Course Details | High | As an Authenticated User, I want to view detailed information about a specific course, so that I can learn about curriculum, requirements, and costs before making a decision. | 3 ||
 | US17 | View University Details | High | As an Authenticated User, I want to view detailed information about a specific university, so that I can learn about its programs, location, facilities, and contact information. | 3 ||
