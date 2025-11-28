@@ -47,7 +47,7 @@
 | US17 | View University Details | High | As an Authenticated User, I want to view detailed information about a specific university, so that I can learn about its programs, location, facilities, and contact information. | 3 ||
 | US18 | View Scholarship Details | Medium | As an Authenticated User, I want to view detailed information about a specific scholarship, so that I can understand eligibility requirements, application deadlines, and award amounts. | 3 ||
 | US19 | Student Reviews | High | As an Authenticated User, I want to write and manage my reviews and read others reviews to know more opinions about courses and universities. | 6 |[Issue #94](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140757553&issue=MESW-LES-2025%7CH%7C94)|
-| US20 | Favorites list | High | As an Authenticated User, I want to view, add and remove my favorite courses to always keep track of my choices and possibilities. | 3 ||
+| US20 | Favorites list | High | As an Authenticated User, I want to view, add and remove my favorite courses to always keep track of my choices and possibilities. | 3 |[Issue #95](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140762010&issue=MESW-LES-2025%7CH%7C95)|
 | US21 | Recover password | Low | As an Authenticated User, I want to recover my password in case I ever lose it. | 3 ||
 
 ### 2.4. Administrator
