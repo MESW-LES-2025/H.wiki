@@ -27,7 +27,7 @@
 | Identifier | Name | Priority | Description | Size | Issue Link |
 |------------|------|----------|-------------|------|------------|
 | US04 | View Landing Page | High | As a Guest, I want to access the landing page, so that I can explore the website before deciding to sign up. | 2 | |
-| US05 | Sign Up | High | As a Guest, I want to register myself into the system, so that I can authenticate into the system. | 2 ||
+| US05 | Sign Up | High | As a Guest, I want to register myself into the system, so that I can authenticate into the system. | 2 |[iSSUE #105](https://github.com/orgs/MESW-LES-2025/projects/8/views/3?filterQuery=&pane=issue&itemId=142040468&issue=MESW-LES-2025%7CH%7C105)|
 | US06 | Sign In | High | As a Guest, I want to authenticate myself into the system, so that I can access privileged content. | 2 |[Issue #104](https://github.com/orgs/MESW-LES-2025/projects/8/views/3?filterQuery=&pane=issue&itemId=142040024&issue=MESW-LES-2025%7CH%7C104)|
 | US07 | Recover Password | Medium | As a Guest, I want to recover my password so that I don't lose access to my account. | 2 | [Issue #23](https://github.com/orgs/MESW-LES-2025/projects/8/views/3?pane=issue&itemId=137964551&issue=MESW-LES-2025%7CH%7C23) |
 | US08 | Sign In using OAuth API | Low | As a Guest, I want to sign in using my Google or Facebook account, so that i can access the full experience without needing to create a new account from scratch. | 2 ||
