@@ -65,6 +65,7 @@
 
 ### 2.5. Premium User
 
-| Identifier | Name | Priority | Description | Size |
-|------------|------|----------|-------------|------|
-| PREM01 | Access Premium Features | Planned | As a Premium User, I want to access exclusive features, so that I gain extra value beyond standard access. | TBD |
+| Identifier | Name | Priority | Description | Size | Issue link |
+|------------|------|----------|-------------|------|------------|
+| PREM01 | Access Premium Features | Medium| As a Premium User, I want to access exclusive features, so that I gain extra value beyond standard access | TBD ||
+| PREM02 | Cancel Subscription |Medium | As a premium user, I want to cancel my subscription so that I don't pay for a service I don't use anymore | TBD | [Issue #42](https://github.com/orgs/MESW-LES-2025/projects/8/views/3?pane=issue&itemId=137965944&issue=MESW-LES-2025%7CH%7C42)|
