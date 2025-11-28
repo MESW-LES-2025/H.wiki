@@ -16,11 +16,11 @@
 
 ### 2.1. User
 
-| Identifier | Name | Priority | Description | Size |
-|------------|------|----------|-------------|------|
-| US01 | View About Us Page | Medium | As a User, I want to view the about page, so that I can learn about the creators of the website. | 1 |
-| US02 | Consult FAQs | Medium | As a User, I want to consult the FAQs section, so that I can find answers to my doubts. | 2 |
-| US03 | Cross-Device Access | High | As a User I want to be able to use the application in both my computer and phone browser. | 5 |
+| Identifier | Name | Priority | Description | Size | Issue Link |
+|------------|------|----------|-------------|------|------------|
+| US01 | View About Us Page | Medium | As a User, I want to view the about page, so that I can learn about the creators of the website. | 1 ||
+| US02 | Consult FAQs | Medium | As a User, I want to consult the FAQs section, so that I can find answers to my doubts. | 2 ||
+| US03 | Cross-Device Access | High | As a User I want to be able to use the application in both my computer and phone browser. | 5 ||
 
 ### 2.2. Unauthenticated User
 
@@ -51,14 +51,14 @@
 
 ### 2.4. Administrator
 
-| Identifier | Name | Priority | Description | Size |
-|------------|------|----------|-------------|------|
-| ADM01 | Manage Users | Medium | As an Admin, I want to view, deactivate, or delete user accounts, so that I can maintain security and compliance. | 2 |
-| ADM02 | Reset User Passwords | Medium | As an Admin, I want to reset passwords for users who have account access issues, so I can assist them quickly. | 1 |
-| ADM03 | Manage Universities | High | As an Admin, I want to add, edit, and delete universities, so that the platform accurately reflects all available institutions. | 3 |
-| ADM04 | Manage Courses | High | As an Admin, I want to add, edit, and delete courses, so that the platform accurately reflects all available programs. | 3 |
-| ADM05 | Manage Scholarships | High | As an Admin, I want to create, update, and remove scholarship offerings, so that funding opportunities are timely and relevant. | 2 |
-| ADM05 | View Analytics Dashboard | Medium | As an Admin, I want to view reports and analytics on platform usage, course popularity, and application trends, so that I can make informed decisions. | 3 |
+| Identifier | Name | Priority | Description | Size | Issue Link |
+|------------|------|----------|-------------|------|------------|
+| ADM01 | Manage Users | Medium | As an Admin, I want to view, deactivate, or delete user accounts, so that I can maintain security and compliance. | 2 ||
+| ADM02 | Reset User Passwords | Medium | As an Admin, I want to reset passwords for users who have account access issues, so I can assist them quickly. | 1 ||
+| ADM03 | Manage Universities | High | As an Admin, I want to add, edit, and delete universities, so that the platform accurately reflects all available institutions. | 3 ||
+| ADM04 | Manage Courses | High | As an Admin, I want to add, edit, and delete courses, so that the platform accurately reflects all available programs. | 3 ||
+| ADM05 | Manage Scholarships | High | As an Admin, I want to create, update, and remove scholarship offerings, so that funding opportunities are timely and relevant. | 2 ||
+| ADM05 | View Analytics Dashboard | Medium | As an Admin, I want to view reports and analytics on platform usage, course popularity, and application trends, so that I can make informed decisions. | 3 ||
 
 
 
