@@ -135,6 +135,12 @@ This ensures full **traceability** between design → requirements → implement
 ### **5. Iteration Progress**
 
 🔗 [Iteration Progress](./Iteration-Progress)  
+
+- **Iteration 1** - 24 Oct -> 7 Nov
+- **Iteration 2** - 7 Nov -> 14 Nov
+- **Iteration 3** - 21 Nov -> 5 Dec
+- **Iteration 4** - 5 Dec -> 19 Dec
+
 Documents the development process with:
 
 - Sprint goals
