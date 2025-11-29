@@ -226,3 +226,84 @@ These metrics will be monitored periodically to ensure alignment with product ex
 The vision described here represents more than a technical ambition; it expresses a commitment to clarity, trust, and empowerment within the educational sphere.  
 In an environment where choice can be overwhelming, the platform aspires to act as both a guide and an enabler, turning complexity into comprehension.  
 It may be argued that the true success of the product will not lie merely in adoption metrics, but in its capacity to help students make decisions that shape meaningful academic and professional futures.
+
+---
+
+# **13. Stakeholders**
+
+The success of Lernia depends on a diverse ecosystem of stakeholders who interact with the platform in different ways.  
+This section consolidates all relevant groups, extending beyond end users to include all parties who influence or benefit from the system.
+
+| Stakeholder                     | Role & Interest                                                                                        |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **Students**                    | Primary beneficiaries seeking structured, reliable information to make informed academic choices.      |
+| **Parents / Guardians**         | Support students during decision-making and rely on clarity regarding costs, conditions and mobility.  |
+| **Advisors / Teachers**         | Use the platform as a trusted reference when guiding students toward suitable programmes.              |
+| **Universities & Institutions** | Benefit from increased visibility, accurate programme representation and access to engaged candidates. |
+| **Administrators**              | Ensure content credibility, moderate reviews and maintain the integrity of the platform.               |
+| **Premium Users**               | Gain additional value through advanced recommendations, analytics and personalised insights.           |
+| **External Data Providers**     | Offer third-party data on scholarships, mobility, cost of living, or authentication (OAuth).           |
+| **Development Team**            | Responsible for building, maintaining and improving the platform.                                      |
+
+This stakeholder view ensures the product vision reflects the entire educational ecosystem, not only the end user.
+
+---
+
+# **14. Vision Questions**
+
+This section explicitly answers the core vision questions that guide the conceptual direction of the platform.
+
+### **Who are the target users?**
+
+Students, parents, guardians, advisors, and academic administrators.
+
+### **What problem are we solving?**
+
+The lack of a unified, transparent and comparable environment where students can evaluate academic options clearly and confidently.
+
+### **What value do we provide?**
+
+A centralised, personalised and transparent decision-support platform that replaces scattered sources with structured insights.
+
+### **What makes the product unique?**
+
+A combination of verified academic data, honest student reviews, personalised analytics, and cross-border comparability.
+
+### **How will we measure success?**
+
+Through adoption, engagement, retention, data freshness and premium conversion metrics (listed in Section 10).
+
+### **What will the product NOT do? (Out of Scope)**
+
+To avoid scope drift, Lernia will **not**:
+
+- Provide official admission eligibility decisions.
+    
+- Replace institutional application workflows.
+    
+- Guarantee scholarship approvals or financial aid.
+    
+- Offer professional counselling or career coaching.
+    
+- Automate communication between students and institutions.
+    
+
+Defining the non-goals maintains focus and prevents misalignment during development.
+
+---
+
+# **15. Persona Story: A Vision Grounded in Reality**
+
+To humanise the problem and contextualise the platform, the following narrative illustrates the real-life challenges Lernia aims to resolve.
+
+> **Inês**, a 17-year-old student from Braga, dreams of studying abroad but feels overwhelmed.  
+> She jumps between university websites, outdated blogs, unverified student opinions, and inconsistent programme pages.  
+> Costs are unclear, scholarships are scattered, and comparing cities feels impossible.
+> 
+> After discovering **Lernia**, Inês can finally see everything in one place:  
+> honest reviews, cost-of-living indicators, scholarship opportunities, and side-by-side programme comparisons.  
+> She saves favourites, filters by budget, evaluates mobility options and builds a shortlist she feels confident about.
+> 
+> For Inês, Lernia transforms uncertainty into clarity.
+
+This story reflects the experience of thousands of students and reinforces the platform’s mission: **bringing structure, transparency and confidence to academic exploration.**
