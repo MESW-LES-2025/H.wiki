@@ -210,6 +210,29 @@ The page conveys credibility and authenticity, highlighting the mission and huma
 
 ---
 
+## **4.8 User Profile Page**
+
+
+<img width="280" height="490" alt="Group 44 (1) (1)" src="https://github.com/user-attachments/assets/ad1940ba-9ac0-49a0-a9e1-9d8c03cc3199" />
+
+
+### **Key Characteristics**
+
+- Header section displaying the user’s profile picture, name and location in a visually prominent card.
+    
+- Dedicated area for personal information and account details.
+    
+- Tabbed navigation allowing users to switch between saved universities, courses, countries and other categories.
+    
+- Grid of saved items presented as consistent cards, each showing image, name, location and a favourite toggle.
+    
+- Clean, approachable layout designed to help users revisit and manage their preferred academic options efficiently.
+    
+
+The profile page provides a simple, organised space where users can keep track of favourites and relevant information, supporting long-term decision making throughout their exploration journey.
+
+---
+
 # **5. Navigation and Interaction Flow**
 
 The navigation structure ensures predictable and intuitive movement across pages, aligned with core user stories.
