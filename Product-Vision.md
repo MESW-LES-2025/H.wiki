@@ -219,17 +219,10 @@ These metrics will be monitored periodically to ensure alignment with product ex
 </p>
 
 
----
-
-## **12. Reflection**
-
-The vision described here represents more than a technical ambition; it expresses a commitment to clarity, trust, and empowerment within the educational sphere.  
-In an environment where choice can be overwhelming, the platform aspires to act as both a guide and an enabler, turning complexity into comprehension.  
-It may be argued that the true success of the product will not lie merely in adoption metrics, but in its capacity to help students make decisions that shape meaningful academic and professional futures.
 
 ---
 
-# **13. Stakeholders**
+## **12. Stakeholders**
 
 The success of Lernia depends on a diverse ecosystem of stakeholders who interact with the platform in different ways.  
 This section consolidates all relevant groups, extending beyond end users to include all parties who influence or benefit from the system.
@@ -249,7 +242,7 @@ This stakeholder view ensures the product vision reflects the entire educational
 
 ---
 
-# **14. Vision Questions**
+## **13. Vision Questions**
 
 This section explicitly answers the core vision questions that guide the conceptual direction of the platform.
 
@@ -292,7 +285,7 @@ Defining the non-goals maintains focus and prevents misalignment during developm
 
 ---
 
-# **15. Persona Story: A Vision Grounded in Reality**
+## **14. Persona Story: A Vision Grounded in Reality**
 
 To humanise the problem and contextualise the platform, the following narrative illustrates the real-life challenges Lernia aims to resolve.
 
@@ -307,3 +300,13 @@ To humanise the problem and contextualise the platform, the following narrative 
 > For Inês, Lernia transforms uncertainty into clarity.
 
 This story reflects the experience of thousands of students and reinforces the platform’s mission: **bringing structure, transparency and confidence to academic exploration.**
+
+--
+
+---
+
+## **15. Reflection**
+
+The vision described here represents more than a technical ambition; it expresses a commitment to clarity, trust, and empowerment within the educational sphere.  
+In an environment where choice can be overwhelming, the platform aspires to act as both a guide and an enabler, turning complexity into comprehension.  
+It may be argued that the true success of the product will not lie merely in adoption metrics, but in its capacity to help students make decisions that shape meaningful academic and professional futures.
