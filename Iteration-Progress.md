@@ -319,5 +319,105 @@ These actions address the improvement points identified and reflect the team’s
 ---
 
 
+# **3. Iteration 3**
+
+## **Start of Iteration 3**
+
+Sprint 3 marks a decisive phase in the evolution of **Lernia**, shifting the project from foundational functionality and early integration toward **feature completeness, final polishing, and product readiness**.  
+Building upon the work of Iterations 1 and 2, this sprint introduces advanced user capabilities, strengthens the connection between UI and backend logic, and consolidates the platform’s identity through visual and behavioural refinement.
+
+The start of this iteration reflects a mature development workflow where user stories, tasks, acceptance tests, and UI components are fully aligned, and traceability is embedded across all layers of the project.
+
+---
+
+## **Sprint Objectives**
+
+The team defined a clear set of goals for this sprint, focused on delivering **core user-facing functionality**, completing **pending backend features**, and preparing the platform for final evaluation.
+
+### **Primary Objectives**
+
+#### **1. Complete User-Centric Features**
+
+- User Profile finalisation (edit profile, delete account, view/save favourites)
+    
+- Reviews system (write, manage, and display reviews on university pages)
+    
+- OAuth login integration for seamless authentication
+    
+- Consistent navigation and interaction flows across all pages
+    
+
+#### **2. Finalise Search & Filtering Engine**
+
+- Complete backend filters (cost of living, language, country, mobility)
+    
+- Validate university and course filtering logic through acceptance tests
+    
+- Ensure dynamic, responsive updates on the Explore page
+    
+
+#### **3. Prepare Production Infrastructure**
+
+- Deploy frontend to **Vercel** with staging and production environments
+    
+- Deploy backend to **Railway/Render**
+    
+- Document deployment URLs in the wiki
+    
+- Finalise CI/CD integration with branch protection rules and automated tests
+    
+
+#### **4. Strengthen Documentation & Traceability**
+
+- Ensure all User Stories link to Acceptance Tests, Issues, PRs, and commits
+    
+- Improve wiki structure for final submission
+    
+- Add missing sections, diagrams, and mockup explanations
+    
+
+---
+
+## **Sprint 3 Backlog at Start**
+
+At the start of the iteration, the Sprint Backlog included a complete set of issues covering:
+
+- Reviews system (US19)
+    
+- Favorites system (US20)
+    
+- Profile management (US09–US12)
+    
+- Landing page, About page, and UI refinements (US01, US04)
+    
+- OAuth login (US08)
+    
+- Remaining filters (US25–US29)
+    
+- Deployment and CI/CD tasks
+    
+- Backend documentation and API structuring
+
+
+Two screenshots were captured to document the exact state of the Project Board at the start of the iteration.
+
+<div style="text-align: center; margin-top: 20px; margin-bottom: 20px;"> <img width="690" height="696" alt="Sprint 3 Start - Screenshot 1" src="https://github.com/user-attachments/assets/d5dbbb2b-d951-4589-8598-e944ea708cb7" /> </div> <div style="text-align: center; margin-top: 20px; margin-bottom: 20px;"> <img width="690" height="696" alt="Sprint 3 Start - Screenshot 2" src="https://github.com/user-attachments/assets/68aabcc0-038c-40f1-a9c8-b08a8c140400" /> </div>
+
+    
+
+A snapshot of the board showed:
+
+- All tasks placed in **To Do**
+    
+- Proper labels for User Stories, Tasks, and Priorities
+    
+- Assigned owners for nearly all issues
+    
+- Tasks broken down to avoid oversized items
+
+
+    
+
+This organisation reflects the team’s process maturity and readiness for fast yet controlled execution.
         
 
