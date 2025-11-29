@@ -1,113 +1,156 @@
 # **Welcome to the Lernia Project Wiki**
 
-Welcome to the official documentation space for **Lernia**, a platform developed for the **LES course**.  
-This wiki centralises all project knowledge, from the product vision and domain analysis to requirements, design decisions, and sprint evolution.
+Welcome to the official documentation space for **Lernia**, a higher-education decision-support platform developed for the **LES course**.  
+This wiki centralises all documentation, from the product concept to system implementation and sprint evolution.
 
-Our goal is to ensure that **any reader (professor, evaluator, or developer) can quickly understand the system**, its motivation, and how it evolved throughout the semester.
-
----
-
-# **About the Project – Lernia**
-
-**Lernia** is a digital platform that helps students **discover, compare, and select university courses and institutions** in a clear and structured way.  
-The system brings together academic information, filters, reviews, and personalised exploration tools so students can make confident, informed decisions.
-
-Lernia positions itself as a **modern decision-support platform**, combining reliable data with intuitive navigation.
+The objective is to ensure that **any evaluator, professor, or developer can quickly understand the system**, its motivation, and how it evolved throughout the semester.
 
 ---
 
-# **How to Use This Wiki**
+# **📌 What is Lernia?**
 
-This wiki is divided into structured sections, each focusing on a different aspect of the project:
+**Lernia** is a platform that helps students **discover, compare, and select universities and courses** using structured data, transparent reviews and intuitive navigation.
 
-- Start with the **Product Vision** to understand _why_ the platform exists.
-    
-- Move to the **Domain Analysis** to explore the conceptual foundations.
-    
-- Read the **User Stories** and **Acceptance Tests** to understand the requirements.
-    
-- Check the **System Design** to see architecture and UI.
-    
-- Follow the **Iteration Progress** to see how the project evolved over sprints.
-    
-
-All documents are interconnected and follow the evaluation criteria of the LES course.
+It consolidates dispersed information (programmes, cost of living, scholarships, mobility, reviews) into a **single, coherent, comparable interface**.
 
 ---
 
-# **Wiki Structure**
+# **📘 How to Navigate This Wiki**
 
-Below is an overview of all key documentation available:
+The wiki is organised to reflect the lifecycle of the project.  
+If you are reading it for the first time, follow this recommended flow:
 
-## **1. Product Vision**
+### **1. Start Here – Understanding the Concept**
 
-🔗 [**Product Vision**](./Product-Vision)  
-Describes the purpose of the platform, goals, target users, market opportunity, and success metrics.  
-Includes the full **Product Vision Board**.
+🔗 **Product Vision**  
+→ What the platform is, why it exists, who it targets and what goals it achieves.
+
+### **2. Understand the Problem Space**
+
+🔗 **Domain Analysis**  
+→ Context, actors, controlled vocabulary and domain model.
+
+### **3. Explore the Requirements**
+
+🔗 **User Stories**  
+→ Full requirements catalogue, with priorities and links to implementation.  
+🔗 **Acceptance Tests**  
+→ Validation for each story written in Given/When/Then format.
+
+### **4. See the System Structure**
+
+🔗 **System Design**  
+→ Architecture, technology choices, API structure, UI mockups, flows.
+
+🔗 **User Interface Design**  
+→ Visual identity, colour palette, and all Figma mockups mapped to User Stories.
+
+### **5. Track Project Execution**
+
+🔗 **Iteration Progress**  
+→ Sprint-by-sprint documentation: backlog snapshots, commits, demos, retrospectives and improvement plans.
 
 ---
 
-## **2. Domain Analysis**
+# **📂 Wiki Structure Overview**
 
-🔗 [**Domain Analysis**](./Domain-Analysis)  
-Covers the conceptual universe of the system, including:
+### **1. Product Vision**
+
+🔗 [Product Vision](./Product-Vision)  
+Defines the problem, value proposition, users, goals, business metrics and competitive landscape.  
+Includes the **Product Vision Board**.
+
+---
+
+### **2. Domain Analysis**
+
+🔗 [Domain Analysis](./Domain-Analysis)  
+Provides the conceptual foundations:
 
 - Domain context
     
-- Actors and interactions
+- Actors
     
-- Controlled vocabulary (glossary)
+- Glossary
     
-- Domain model diagrams
+- System boundaries
+    
+- Domain model diagram
     
 
 ---
 
-## **3. Requirements**
+### **3. Requirements**
 
-This section gathers all functional and non-functional specifications.
-
-- 🔗 [**User Stories**](./User-stories) — complete, structured, with priorities & acceptance criteria
+- 🔗 [User Stories](./User-stories)  
+    Complete list with priorities, sizes and issue links.  
+    _Referenced extensively throughout System Design._
     
-- 🔗 [**Acceptance Tests**](./Acceptance-Tests) — full catalogue of ATCs ensuring requirement validation    
+- 🔗 [Acceptance Tests](./Acceptance-Tests)  
+    Step-by-step validation for each major story.
+    
 
-Requirements describe _what_ the system must do from the perspective of each actor.
+Requirements describe **what the system must do** before implementation begins.
 
 ---
 
-## **4. System Design**
+### **4. System Design**
 
-🔗 [**System Design**](./System-Design)  
-Describes _how_ the system is structured and implemented, including:
+🔗 [System Design](./System-Design)  
+Describes **how the system works internally**, including:
 
 - Technology stack
     
-- Frontend and backend organisation
+- Backend and frontend architectures
     
-- High-level architecture
+- REST API structure
     
-- UI mockups
-        
+- Data model
+    
+- Navigation flows
+    
+- Component diagrams
+    
+- Sequence diagrams
+    
+
+🔗 User Interface Design  
+Describes:
+
+- Visual identity
+    
+- Colour palette
+    
+- Logo design
+    
+- UI patterns
+    
+- **All Figma mockups mapped to Related User Stories**
+    
+
+This ensures full **traceability** between design → requirements → implementation.
 
 ---
 
-## **5. Iteration Progress**
+### **5. Iteration Progress**
 
-🔗 [**Iteration Progress**](./Iteration-Progress)  
-Documents the evolution of the project sprint by sprint, including:
+🔗 [Iteration Progress](./Iteration-Progress)  
+Documents the development process with:
 
-- Backlog snapshots
+- Sprint goals
     
-- Achieved work
+- Planned vs delivered
     
-- Sprint review
+- Demo videos
     
-- Sprint retrospective
+- Issues completed
     
-- Improvements and action plans
+- Retrospective (Did Well / Challenges / To Improve)
+    
+- SMART improvement actions
     
 
-This section demonstrates the team’s process and continuous improvement over time.
+This provides transparency in team workflow and project evolution.
 
 ---
 
@@ -117,15 +160,6 @@ This section demonstrates the team’s process and continuous improvement over t
 |---|---|
 |Ana Carolina Coutinho|[https://github.com/acarolinacc](https://github.com/acarolinacc)|
 |Maria Vieira|[https://github.com/mariajvieira](https://github.com/mariajvieira)|
-|Samuel Oliveira|https://github.com/samuoliveira13|
-|Gessica Goulart|https://github.com/gessicagoulart|
-|Felipe Ferreira|https://github.com/fjacobf|
-
----
-
-# **Final Notes**
-
-This wiki is continuously updated as the project evolves.  
-It serves not only as documentation for the course but also as a reference for future development, maintenance, or presentation.
-
-If you're looking for a specific topic, follow the structure above or use the built-in GitHub search to navigate directly to the document you need.
+|Samuel Oliveira|[https://github.com/samuoliveira13](https://github.com/samuoliveira13)|
+|Gessica Goulart|[https://github.com/gessicagoulart](https://github.com/gessicagoulart)|
+|Felipe Ferreira|[https://github.com/fjacobf](https://github.com/fjacobf)|
