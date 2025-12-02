@@ -16,7 +16,7 @@ Together, these tests provide a clear traceability path from **requirements → 
 
 ---
 
-## 0. Coverage overview
+# 0. Coverage overview
 
 | ATC ID | User Story | Name | Actor |
 |--:|---|---|---|
@@ -64,274 +64,226 @@ Together, these tests provide a clear traceability path from **requirements → 
 
 ---
 
-## 1. Generic User (public information)
+# 1. Generic User (public information)
 
-### ATC-01 – View About Us Page (US01)
+## **ATC-01 – View About Us Page (US01)**
 
-### **User Story:** [US01 – View About Us Page](#atc-01--view-about-us-page) – As a user, I want to view an “About Us” page so that I can understand the mission and who is behind Lernia.
-
-**Actor:** Any user (authenticated or not)  
-**Goal:** Access information about Lernia’s mission, creators and contact references.
-
-#### Preconditions
-
-- P1: The Lernia web application is deployed and accessible at the configured base URL.
-    
-- P2: The user has a modern web browser with internet access.
-    
-- P3: The application header and/or footer contain a visible navigation link labelled **“About Us”**.
-    
-- P4: The About Us page content is configured in the system (text loaded correctly from backend).
-    
+**User Story:** [US01 – View About Us Page](https://github.com/orgs/MESW-LES-2025/projects/8/views/3?filterQuery=&pane=issue&itemId=142036887&issue=MESW-LES-2025%7CH%7C102)  
+**Actor:** Any user (authenticated or unauthenticated)  
+**Goal:** Access clear information about Lernia’s mission, creators and contact references.
 
 
-#### Steps
+### **Preconditions**
 
-1. Open the browser.
+**P1** A deployed and reachable instance of the Lernia web application exists at the base URL.  
+**P2** The user has a modern web browser with internet access.  
+**P3** The application header or footer contains an accessible navigation link labelled “About Us”.  
+**P4** The About Us page information is correctly stored and loaded from the backend.
+
+
+### **Steps**
+
+1. The user opens a web browser.
     
-2. In the address bar, enter the Lernia base URL and press **Enter**.
+2. The user enters the Lernia base URL in the browser’s address bar and confirms.
     
-3. Wait until the landing page finishes loading (header, main content and footer are fully visible).
+3. The landing page loads and all main components become visible (header, main content, footer).
     
-4. In the page header or footer, locate the navigation item labelled **“About Us”**.
+4. The user locates the “About Us” item in the header or footer navigation.
     
-5. Click the **“About Us”** link.
+5. The user clicks the “About Us” link.
     
 
-#### Expected Results
 
-- ER1: Landing page loads without errors.
-    
-- ER2: “About Us” link is visible and clickable.
-    
-- ER3: About Us page displays:
-    
-    - ER3.1: A mission/purpose summary
-        
-    - ER3.2: Team / organisation info
-        
-    - ER3.3: At least one contact or reference link
-        
+### **Expected Results**
+
+**ER1** The landing page renders successfully, without errors.  
+**ER2** The “About Us” link is visible, accessible and clickable.  
+**ER3** The About Us page displays the following information:  
+  **ER3.1** A summary of Lernia’s mission or purpose  
+  **ER3.2** Information about the team or organisation behind the platform  
+  **ER3.3** At least one valid contact or reference link
 
 
-#### Postconditions
+### **Postconditions**
 
-- PC1: No persistent data in the system is created, updated or deleted by this interaction.
-    
-- PC2: The user can navigate away from the About Us page using:
-    
-    - The main navigation menu, or
-        
-    - The browser’s Back button, without errors.
-        
+**PC1** No persistent data in the system is created, modified or deleted as a result of this interaction.  
+**PC2** The user can navigate away from the About Us page using the website’s main navigation or the browser’s Back button, without errors.
 
 
-#### BDD Scenario (ATC-01)
+### **BDD Scenario – ATC-01: View About Us Page (US01)**
 
-Scenario: View About Us Page (US01)
+```gherkin
+Scenario: Successful access to the About Us page
 
-Given the Lernia web application is available at the base URL
-  And the user has a web browser with internet access
-  And the About Us page content is configured in the system
+Given the Lernia web application is accessible at the base URL
+And the user has a web browser with internet access
+And the About Us content is configured and available in the system
 
-When the user opens the Lernia base URL in the browser
-  And the landing page finishes loading
-  And the user clicks on the "About Us" link in the header or footer
+When the user opens the Lernia base URL
+And the landing page finishes loading
+And the user clicks the "About Us" link in the header or footer
 
-Then the browser navigates to the About Us page
-  And the page shows a description of Lernia’s mission or purpose
-  And the page shows information about the team or organisation behind Lernia
-  And the page shows at least one contact or reference link
-  And no persistent data is changed in the system
-
-
+Then the system navigates to the About Us page
+And the page displays a description of Lernia’s mission or purpose
+And the page displays information about the team or organisation
+And the page displays at least one contact or reference link
+And no persistent data is changed in the system
+```
 
 ---
 
+## **ATC-02 – Consult FAQs (US02)**
 
-### ATC-02 – Consult FAQs (US02)
-
-### **User Story:** [US02 – Consult FAQs](#atc-02--consult-faqs) – As a user, I want to consult FAQs so that I can quickly understand how Lernia works.
-
-**Actor:** Any user (authenticated or not)  
-**Goal:** Access frequently asked questions with clear answers.
-
-#### Preconditions
-
-- P1: The user is already on any Lernia page (e.g. landing, login, explore, courses).
-    
-- P2: The current page header or footer contains a visible link labelled **“FAQ”**, **“FAQs”** or **“Help / FAQ”**.
-    
-- P3: The FAQ page is configured and reachable via that link.
-    
-- P4: At least one FAQ entry exists with a question and corresponding answer.
-    
-
-#### Steps
-
-1. On the currently open Lernia page, verify that the header and/or footer are visible.
-    
-2. Locate the navigation link or button labelled **“FAQ”**, **“FAQs”** or **“Help / FAQs”**.
-    
-3. Click the FAQ link.
-    
-4. Wait for the FAQ page to load completely.
-    
-5. Scroll through the list of questions and answers.
-    
+**User Story:** US02 – Consult FAQs  
+**Actor:** Any user (authenticated or unauthenticated)  
+**Goal:** Access frequently asked questions with clear and reliable answers.
 
 
-#### Expected Results
+### **Preconditions**
 
-- ER1: After step 3, the browser navigates to the **FAQ** page (URL includes `/faq`).
-    
-- ER2: After step 4:
-    
-    - ER2.1: A **list of FAQ entries** is displayed.
-        
-    - ER2.2: Each visible entry includes:
-        
-        - A clearly identifiable **question**.
-            
-        - A corresponding **answer**.
-            
-- ER3: After step 5:
-    
-    - ER3.1: All questions and answers are legible (font size, contrast, spacing adequate).
-        
-    - ER3.2: If the FAQ uses accordion-style components, expanding and collapsing questions works without layout glitches.
-        
+**P1** The user is currently on any Lernia page (such as the landing page, login page, explore page or course listings).  
+**P2** The header or footer of the current page includes a visible navigation link labelled “FAQ”, “FAQs” or “Help / FAQ”.  
+**P3** The FAQ page is configured in the system and accessible through that navigation link.  
+**P4** At least one FAQ entry exists, containing a question and its corresponding answer.
 
 
-#### Postconditions
+### **Steps**
 
-- PC1: No business data is modified by viewing the FAQ page.
+1. The user verifies that the header or footer of the current page is visible.
     
-- PC2: The user can:
+2. The user locates the navigation item labelled “FAQ”, “FAQs” or “Help / FAQs”.
     
-    - Navigate to other pages via menu links inside the FAQ content, such as **“Create account”** or **“Contact support”**, and
-        
-    - Use the browser’s Back button to return to the previous page without inconsistencies.
-        
-#### BDD Scenario (ATC-02)
+3. The user clicks the FAQ link.
+    
+4. The FAQ page loads fully in the browser.
+    
+5. The user scrolls through the list of frequently asked questions and their answers.
+    
 
-Scenario: Consult FAQs (US02)
+### **Expected Results**
+
+**ER1** After step 3, the browser successfully navigates to the FAQ page (URL includes “/faq”).
+
+**ER2** After step 4:  
+ **ER2.1** A list of FAQ entries is displayed.  
+ **ER2.2** Each entry includes a clearly identifiable question and a corresponding answer.
+
+**ER3** After step 5:  
+ **ER3.1** All questions and answers are legible, with adequate font size, contrast and spacing.  
+ **ER3.2** If the FAQ uses expand-and-collapse (accordion) components, these operate correctly without visual glitches.
+
+
+### **Postconditions**
+
+**PC1** No business data is created, updated or deleted by viewing the FAQ page.  
+**PC2** The user can navigate to other pages via the FAQ page links (for example “Create Account” or “Contact Support”), or use the browser’s Back button without inconsistencies.
+
+
+### **BDD Scenario – ATC-02: Consult FAQs (US02)**
+
+```gherkin
+Scenario: Successful consultation of FAQs
 
 Given the user is on any page of the Lernia website
-  And a "FAQ" or "Help / FAQs" link is visible
-  And the FAQ page contains at least one question and answer
+And a "FAQ" or "Help / FAQs" link is visible
+And the FAQ page contains at least one question and answer
 
 When the user clicks the "FAQ" link
-  And the FAQ page loads successfully
+And the FAQ page loads successfully
 
 Then the FAQ page is displayed
-  And the page shows a list of FAQ entries
-  And each entry shows a clear question and a corresponding answer
-  And the content is readable on desktop 
-  And no business data is changed
+And the page shows a list of FAQ entries
+And each entry displays a clear question and its corresponding answer
+And all content is readable on desktop
+And no business data is changed in the system
+```
 
 ---
 
-### ATC-03 – Cross-Device Access (US03)
+## **ATC-03 – Cross-Device Access (US03)**
 
-### **User Story:** [US03 – Cross-Device Access](#atc-03--cross-device-access) – As a user, I want Lernia to work on both desktop and mobile so that I can use it from different devices.
-
+**User Story:** US03 – Cross-Device Access  
 **Actor:** Any user with an account  
-**Goal:** Verify that Lernia behaves correctly and consistently across desktop and mobile.
+**Goal:** Verify that Lernia behaves correctly and consistently across desktop and mobile environments.
 
-#### Preconditions
+### **Preconditions**
 
-- P1: At least one valid user account exists with:
-    
-    - Email: `test.user@lernia.com`
-        
-    - Password: `ValidPass123!`
-        
-- P2: The login feature is operational.
-    
-- P3: The following pages are implemented and accessible:
-    
-    - Landing / Explore page
-        
-    - Courses page
-        
-    - Universities page
-        
-    - Profile page
-        
-- P4: The frontend is responsive.
-    
+**P1** A valid user account exists with the following credentials:  
+• Email: test.user@lernia.com  
+• Password: ValidPass123!
 
-#### Steps
+**P2** The login functionality is fully operational.
+
+**P3** The following pages are implemented and accessible:  
+• Landing / Explore page  
+• Courses page  
+• Universities page  
+• Profile page
+
+**P4** The frontend supports responsive behaviour, adapting to different screen sizes.
 
 
-1. On a desktop browser, open the Lernia base URL.
-    
-2. Click the **“Log in”** option in the header or landing page.
-    
-3. Enter email `test.user@lernia.com` and password `ValidPass123!`.
-    
-4. Click the **“Login”** button.
-    
-5. After login, navigate sequentially through:
-    
-    - 5.1: Landing/Explore page (if redirected there automatically, just confirm it is visible).
-        
-    - 5.2: **Courses** page via navigation menu.
-        
-    - 5.3: **Universities** page via navigation menu.
-        
-    - 5.4: **Profile** page via navigation menu.
-        
-6. On each of these pages, briefly interact with the UI:
-    
-    - Scroll the page.
-        
-    - Click a course/university card to open details (where applicable).
-        
-    - Return using navigation menu/back button.
-        
-7. Log out:
-    
-    - Use the **“Log out”** action in the header or profile menu.
-        
-    - Confirm redirection to landing or login page.
-        
+### **Steps**
 
-#### Expected Results
-            
-    - ER1: Pages load correctly on desktop.
+1. On a desktop browser, the user opens the Lernia base URL.
     
-    - ER2: Layout adjusts appropriately (no broken UI).
+2. The user selects the “Log in” option from the header or landing page.
     
-    - ER3: Data shown (profile, favorites) is consistent across devices.
+3. The user enters the credentials:  
+     • Email: test.user@lernia.com  
+     • Password: ValidPass123!
     
-    - ER4: Logout ends the session appropriately.
-         
-            
-
-#### Postconditions
-
-- PC1: At the end of the test, the user is logged in on the device chosen by the test strategy (or logged out on both, if the test includes final logout).
+4. The user clicks the “Login” button to authenticate.
     
-- PC2: No unexpected side effects (e.g. duplicated accounts, corrupted profile data, or inconsistent favorites) are observed due to device switching.
+5. After logging in, the user navigates sequentially through the following pages:  
+     **5.1** Landing / Explore page (confirm visibility if redirected automatically).  
+     **5.2** Courses page via the main navigation.  
+     **5.3** Universities page via the main navigation.  
+     **5.4** Profile page via the main navigation.
+    
+6. On each page, the user interacts briefly with the interface:  
+     • Scrolls through the content.  
+     • Opens a course or university card to view details (where applicable).  
+     • Returns using the navigation menu or browser Back button.
+    
+7. The user logs out using the “Log out” action available in the header or profile menu.
+    
+8. The user confirms successful redirection to the landing or login page.
     
 
-#### BDD Scenario (ATC-03)
 
-Scenario: Cross-Device Access (US03)
+### **Expected Results**
+
+**ER1** All pages visited load correctly on a desktop browser.  
+**ER2** The layout adjusts properly for desktop resolution, with no broken or overlapping interface elements.  
+**ER3** All user data displayed (such as profile information or favourites) remains consistent across devices.  
+**ER4** Logging out successfully terminates the session and redirects the user appropriately.
+
+
+### **Postconditions**
+
+**PC1** At the end of the test, the user is either logged in on the device that ends the session flow or logged out on all devices if the test includes explicit logout.  
+**PC2** No unexpected side effects occur, such as duplicated accounts, corrupted profile information or inconsistent favourites due to device switching.
+
+
+### **BDD Scenario – ATC-03: Cross-Device Access (US03)**
+
+```gherkin
+Scenario: Successful cross-device access and navigation
 
 Given an account exists with email "test.user@lernia.com" and password "ValidPass123!"
-  And the user has access to both a desktop browser
-  And the Lernia platform is available
+And the user has access to a desktop browser
+And the Lernia platform is available
 
 When the user logs in on the desktop browser using valid credentials
-  And navigates through Landing, Courses, Universities, and Profile pages
-  And logs out
+And the user navigates through the Landing, Courses, Universities and Profile pages
+And the user logs out
 
 Then all pages display correctly on desktop without layout issues
-  And navigation works without errors
-
+And navigation works without errors
+And the session ends successfully
+```
 
 ---
 
