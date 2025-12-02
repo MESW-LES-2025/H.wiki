@@ -1153,221 +1153,179 @@ And if no courses satisfy the filters, a "No courses match your criteria" messag
 ```
 
 ---
-
 ## **ATC-18 – View University List (US16)**
 
-### **User Story:** [US14 – View Universities Page](#atc-18--view-universities-page) – As an authenticated user, I want to view a list of universities so that I can explore where courses are offered.
-
+**User Story:** US16 – View Universities Page  
 **Actor:** Authenticated user  
-**Goal:** Access paginated list of universities.
+**Goal:** Access a paginated list of universities to explore available institutions.
 
----
 
-### Preconditions
+### **Preconditions**
 
-- P1: User is authenticated.
-    
-- P2: University list endpoint is populated (one or more universities exist).
-    
-- P3: Route `/universities` (or equivalent) is implemented.
-    
+**P1** The user is authenticated.  
+**P2** One or more universities exist in the system.  
+**P3** The route `/universities` (or equivalent) is implemented and restricted to authenticated users.
 
----
 
-### Steps
+### **Steps**
 
-1. From the main navigation (while logged in), click **“Universities”**.
+1. While logged in, the user selects **“Universities”** from the main navigation menu.
     
-2. Wait for the **University List** page to load.
+2. The user waits for the **University List** page to load.
     
-3. Scroll through the list.
+3. The user scrolls through the displayed list of universities.
     
-4. If pagination exists, go to page 2.
+4. If pagination is present, the user navigates to the next page.
     
 
----
 
-### Expected Results
+### **Expected Results**
 
-- **ER1:** University list page loads successfully.
-    
-- **ER2:** Each university entry shows:
-    
-    - University name
-        
-    - Country and city
-        
-    - Possibly a short description or type.
-        
-- **ER3:** If there are more than one page, pagination works properly.
-    
+**ER1** The University List page loads successfully without errors.  
+**ER2** Each university entry displays at minimum:  
+ • University name  
+ • Country and city  
+ • Optional descriptive information or classification  
+**ER3** Pagination works correctly when more than one page is available.
 
----
 
-### Postconditions
+### **Postconditions**
 
-- PC1: No data changes occur.
-    
+**PC1** No system data is changed.  
+**PC2** The user remains authenticated.
 
----
 
-### BDD Scenario – ATC-18
+### **BDD Scenario – ATC-18: View University List (US16)**
 
-`Scenario: ATC-18 – View University List (US16)   Given the user is authenticated     And there are universities stored in the system   When the user navigates to the Universities page   Then the system displays a paginated list of universities     And each university entry shows its name and location at minimum`
+```gherkin
+Scenario: View University List (US16)  
+
+Given the user is authenticated 
+And there are universities stored in the system 
+
+When the user navigates to the Universities page 
+
+Then the system displays a paginated list of universities 
+And each university entry shows its name and location at minimum
+```
 
 ---
 
 ## **ATC-19 – Search University Name (US17)**
 
-**User Story:**  
-US17 – As an authenticated user, I want to search universities by name so I can quickly find specific institutions.
+**User Story:** US17 – Search Universities by Name  
+**Actor:** Authenticated user  
+**Goal:** Filter universities by typing part or all of their name.
 
-**Actor:** Authenticated user
 
----
+### **Preconditions**
 
-### Preconditions
-
-- P1: User is authenticated.
-    
-- P2: There are multiple universities, e.g.:
-    
-    - `University of Porto`
-        
-    - `Lund University`
-        
-    - `Stockholm University`
-        
+**P1** The user is authenticated.  
+**P2** The system contains multiple universities, such as:  
+ • University of Porto  
+ • Lund University  
+ • Stockholm University
 
 ---
 
-### Test Data
+### **Steps**
 
-- Search text: `Lund`
+1. The user opens the **Universities** page.
     
+2. The user locates the **University search** text field.
+    
+3. The user types `Lund` into the field.
+    
+4. The user applies the filter (automatically or by clicking **“Apply Filters”**, depending on UI behavior).
+    
+
+
+### **Expected Results**
+
+**ER1** The list updates to show only universities whose names contain the string `Lund`.  
+**ER2** Universities that do not match the search are hidden.  
+**ER3** If no universities match the search, the page shows a **“No universities found”** message.
+
+
+### **Postconditions**
+
+**PC1** The search filter remains active until manually cleared.
+
+
+### **BDD Scenario – ATC-19: Search University Name (US17)**
+
+```gherkin
+Scenario: Search University Name (US17)  
+
+Given the user is authenticated And the Universities page is open 
+And there are universities with different names in the system 
+
+When the user types "Lund" into the university search field 
+And the search is applied 
+
+Then only universities whose name contains "Lund" are displayed 
+And if there are no matches, a "No universities found" message is shown
+```
 
 ---
 
-### Steps
+## **ATC-20 – Apply Filters to University List (US18)**
 
-1. Go to **Universities** page.
+**User Story:** US18 – Filter Universities  
+**Actor:** Authenticated user  
+**Goal:** Apply filters (country, area of study, etc.) to refine the university search.
+
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** The system contains universities from multiple countries and areas of study.  
+**P3** The **Universities** page includes a filter panel with options such as:  
+ • Country  
+ • Area of study  
+ • Other optional filters (e.g., cost of living, tags)
+
+
+### **Steps**
+
+1. The user navigates to the **Universities** page.
     
-2. Locate the **University search** text input.
+2. The user opens the **Filter** panel.
     
-3. Type `Lund` in the search field.
+3. The user sets:  
+     • Country → Sweden  
+     • Area of Study → Computer Science
     
-4. If required, click **“Apply Filters”** or wait for auto-update.
-    
-
----
-
-### Expected Results
-
-- **ER1:** University list updates to only show entries whose name contains `Lund`.
-    
-- **ER2:** Universities with names not matching the term are not shown.
-    
-- **ER3:** If no match is found, show a user-friendly **“No universities found”** message.
-    
-
----
-
-### Postconditions
-
-- PC1: Search filter remains active until cleared.
-    
-
----
-
-### BDD Scenario – ATC-19
-
-`Scenario: ATC-19 – Search University Name (US17)   Given the user is authenticated     And the Universities page is open     And there are universities with different names in the system   When the user types "Lund" into the university search field     And the search is applied   Then only universities whose name contains "Lund" are displayed     And if there are no matches, a "No universities found" message is shown`
-
----
-
-## **ATC-20 – Apply Filters To University List (US18)**
-
-**User Story:**  
-US18 – As an authenticated user, I want to apply filters to the university list so I can find institutions matching my preferences (country, area, etc.).
-
-**Actor:** Authenticated user
-
----
-
-### Preconditions
-
-- P1: User is authenticated.
-    
-- P2: University list has several entries with different:
-    
-    - Countries
-        
-    - Cities
-        
-    - Possibly areas of study or tags.
-        
-- P3: The **Universities** page includes a filter panel (e.g. country, area, cost of living, etc.).
+4. The user clicks **“Apply Filters”**.
     
 
----
 
-### Test Data (example)
+### **Expected Results**
 
-- Filter:
-    
-    - Country: `Sweden`
-        
-    - Area of study: `Computer Science`
-        
+**ER1** The list updates to show only universities located in Sweden (and optionally offering Computer Science if modeled in the data).  
+**ER2** Universities that do not meet the filter criteria are hidden.  
+**ER3** If no universities match, the system displays a **“No universities match your criteria”** message.
 
----
 
-### Steps
+### **Postconditions**
 
-1. Navigate to **Universities** page.
-    
-2. Open the **Filter** panel (if collapsed).
-    
-3. Set **Country** to `Sweden`.
-    
-4. Select **Area of Study** = `Computer Science` (if available).
-    
-5. Click **“Apply Filters”**.
-    
+**PC1** All selected filters remain active until cleared or until the user leaves the page.
 
----
 
-### Expected Results
+### **BDD Scenario – ATC-20: Apply Filters to University List (US18)**
 
-- **ER1:** University list updates to show only universities located in `Sweden` (and optionally offering CS if modelled that way).
-    
-- **ER2:** Universities not matching the filters disappear from the list.
-    
-- **ER3:** If no universities match the selected filters, the system shows a clear feedback message (e.g. “No universities match your criteria”).
-    
+```gherkin
+Scenario: Apply Filters To University List (US18)  
 
----
+Given the user is authenticated 
+And the Universities page is open 
+And universities from multiple countries and areas of study exist 
 
-### Postconditions
+When the user selects country "Sweden" 
+And the user selects area of study "Computer Science" 
+And the user applies the filters 
 
-- PC1: Filters remain active until the user resets or leaves the page.
-    
-
----
-
-### BDD Scenario – ATC-20
-
-Scenario: ATC-20 – Apply Filters To University List (US18)   
-
-Given the user is authenticated     
-And the Universities page is open     
-And universities from multiple countries and areas of study exist   
-
-When the user selects country "Sweden"     
-And the user selects area of study "Computer Science"     
-And the user applies the filters   
-
-Then the universities list only displays universities in Sweden that match the selected criteria     
+Then the universities list only displays universities in Sweden that match the selected criteria 
 And if no universities match, a "No universities match your criteria" message is shown
 
 ---
