@@ -289,1035 +289,868 @@ And the session ends successfully
 
 # Unauthenticated User
 
-# **ATC-04 – View Landing Page (US04)**
+## **ATC-04 – View Landing Page (US04)**
 
-### **User Story:** US04 – As an unauthenticated user, I want to view the landing/home page so that I understand what Lernia offers and how to proceed.
-
+**User Story:** US04 – View Landing Page  
 **Actor:** Unauthenticated user  
-**Goal:** Confirm that the public landing page loads and displays correct content for first-time or logged-out users.
+**Goal:** Confirm that the public landing page loads correctly and displays the appropriate content for first-time or logged-out users.
 
 ---
 
-## **Preconditions**
+### **Preconditions**
 
-- P1: The user is _not authenticated_ (no active session/token stored).
-    
-- P2: The Lernia base URL is reachable (no downtime, DNS issues, or maintenance mode).
-    
-- P3: Browser cache does not contain stale authenticated session (or force-clear session tokens).
-    
-- P4: Landing page content is deployed in frontend (high-level summary text + CTAs).
-    
+**P1** The user is not authenticated (no active session or stored token).  
+**P2** The Lernia base URL is reachable and the platform is not under maintenance.  
+**P3** The browser does not contain a stale authenticated session (or the session has been cleared).  
+**P4** Landing page content is correctly deployed in the frontend, including summary text and public CTAs.
 
----
 
-## **Steps**
+### **Steps**
 
-1. Open a browser window.
+1. The user opens a browser window.
     
-2. Enter the Lernia base URL (e.g. _[https://lernia.com](https://lernia.com)_) into the address bar.
+2. The user enters the Lernia base URL into the address bar.
     
-3. Press **Enter** to load the page.
+3. The user presses Enter to load the landing page.
     
-4. After the initial render, inspect the visible UI components:
+4. After initial rendering, the user examines visible UI components such as:  
+     • Header navigation  
+     • Summary or marketing section  
+     • Public CTAs like “Sign Up”, “Log In”, or “Explore Courses”
     
-    - Header navigation
-        
-    - Marketing summary section
-        
-    - Buttons or links such as **“Sign Up”**, **“Log In”**, **“Explore Courses”**
-        
-5. Scroll down the page to reveal any additional public information sections.
+5. The user scrolls down to view additional public information sections.
     
 
----
 
-## **Expected Results**
+### **Expected Results**
 
-- **ER1:** The landing page loads without error (no HTTP 4xx or 5xx, no blank screen).
-    
-- **ER2:** The page displays the following public content:
-    
-    - High-level explanation of Lernia (mission / what the platform does).
-        
-    - Visible CTAs (Sign Up, Log In, Explore).
-        
-- **ER3:** The page **does NOT** display:
-    
-    - Personalized widgets
-        
-    - Favorites section
-        
-    - Profile shortcuts
-        
-    - Any data requiring authentication
-        
-- **ER4:** Navigation links that require authentication redirect to the login page if clicked.
-    
+**ER1** The landing page loads successfully, without HTTP 4xx/5xx errors or blank screens.  
+**ER2** The page presents public information, including:  
+ • A high-level explanation of Lernia’s purpose  
+ • Visible CTAs such as Sign Up, Log In or Explore  
+**ER3** The page does _not_ display authenticated-only content such as:  
+ • Personalised widgets  
+ • Favourites  
+ • Profile shortcuts  
+**ER4** Any navigation element requiring authentication redirects the user to the login page when clicked.
 
----
 
-## **Postconditions**
+### **Postconditions**
 
-- PC1: User remains unauthenticated.
-    
-- PC2: No backend state or user information is modified.
-    
+**PC1** The user remains unauthenticated throughout the interaction.  
+**PC2** No backend state or user data is modified.
 
----
 
-## **BDD Scenario – ATC-04**
+### **BDD Scenario – ATC-04: View Landing Page (US04)**
 
-### Scenario: ATC-04 – View Landing Page (US04)
+```gherkin
+Scenario: View Landing Page as an unauthenticated user
 
 Given the user is not authenticated
-  And the Lernia base URL is available
+And the Lernia base URL is available
+
 When the user opens the Lernia home page in the browser
+
 Then the landing page loads successfully without errors
-  And the page displays a platform summary explaining Lernia’s purpose
-  And the page shows public CTAs such as "Sign Up", "Log In", and "Explore"
-  And no authenticated-only elements (such as Favorites or Profile) are visible
-  And the user remains unauthenticated
+And the page displays a summary explaining Lernia’s purpose
+And the page shows public CTAs such as "Sign Up", "Log In", and "Explore"
+And no authenticated-only elements are visible
+And the user remains unauthenticated
+```
+
 
 ---
 
-# **ATC-05 – Sign Up with valid data (US05 – happy path)**
+## **ATC-05 – Sign Up with Valid Data (US05 – Happy Path)**
 
-### **User Story:** [US05 – Sign Up with valid data](#atc-05--sign-up-with-valid-data) – As a new visitor, I want to sign up so I can access Lerner features.
-
+**User Story:** US05 – Sign Up  
 **Actor:** Unauthenticated user  
-**Goal:** Successfully create a new user account.
+**Goal:** Create a new user account using valid registration data.
+
+
+
+### **Preconditions**
+
+**P1** The email `ana.silva+new@lernia.com` does not exist in the system.  
+**P2** The registration endpoint is reachable and functional.  
+**P3** Password validation criteria are enforced on both frontend and backend.  
+**P4** The user’s browser supports form submission and navigation.
+
+
+### **Test Data**
+
+• **Name:** Ana Silva  
+• **Email:** ana.silva+new@lernia.com  
+• **Password:** ValidPass123!
+
+
+### **Steps**
+
+1. From the landing page, the user clicks “Sign Up” or “Create Account”.
+    
+2. The registration page loads fully.
+    
+3. The user fills in the registration form:  
+     • Name → “Ana Silva”  
+     • Email → “ana.silva+new@lernia.com”  
+     • Password → “ValidPass123!”
+    
+4. The user clicks the “Register” or “Create account” button.
+    
+5. The system processes the submission and returns a response.
+    
+
+
+### **Expected Results**
+
+**ER1** No validation errors appear; all fields pass frontend validation.  
+**ER2** The backend successfully creates a new user record with the provided email.  
+**ER3** After successful creation, the user experiences one of the following flows:  
+ • Automatically logged in and redirected to Explore or Profile  
+ • Redirected to the Login page with a success confirmation message  
+**ER4** A second attempt to create an account with the same email results in a duplicate-email validation error, not a new account.
+
+
+### **Postconditions**
+
+**PC1** A new account exists and is valid for subsequent login tests (e.g., ATC-07).  
+**PC2** Only one account exists for the email used; no duplicates are created.
+
+
+### **BDD Scenario – ATC-05: Sign Up with Valid Data (US05)**
+
+```gherkin
+Scenario: Sign Up with valid data (happy path)
+
+Given the user is not authenticated
+And the email "ana.silva+new@lernia.com" is not registered in the system
+
+When the user navigates to the Sign Up page
+And the user enters valid registration data
+And the user submits the registration form
+
+Then the system creates a new user account
+And no validation errors are shown
+And the user is either automatically logged in or redirected to the Login page with a success message
+```
 
 ---
 
-## **Preconditions**
 
-- P1: Email `ana.silva+new@lernia.com` does **not** exist in the system.
-    
-- P2: Registration endpoint is reachable and operational.
-    
-- P3: Password validation rules are clearly defined on frontend + backend.
-    
-- P4: Browser and device allow form submission and navigation.
-    
+## **ATC-06 – Sign Up with Existing Email (US05 – Error Path)**
 
----
-
-## **Test Data**
-
-- Name: **Ana Silva**
-    
-- Email: **ana.silva+new@lernia.com**
-    
-- Password: **ValidPass123!**
-    
-
----
-
-## **Steps**
-
-1. From the landing page, click the **“Sign Up”** or **“Create Account”** button.
-    
-2. Wait for the registration page to load.
-    
-3. Fill the form fields:
-    
-    - **Name** → "Ana Silva"
-        
-    - **Email** → "ana.silva+new@lernia.com"
-        
-    - **Password** → "ValidPass123!"
-        
-4. Click the **“Register” / “Create account”** button.
-    
-5. Await server response.
-    
-
----
-
-## **Expected Results**
-
-- **ER1:** No validation errors (all inputs pass frontend validations).
-    
-- **ER2:** Backend creates a **new user record** with the provided email.
-    
-- **ER3:** User receives one of the following:
-    
-    - Automatically authenticated → redirected to Explore/Profile
-        
-    - Redirected to Login with success message “Account created successfully”
-        
-- **ER4:** Repeating the same registration attempt triggers **duplicate email validation**, not a second account.
-    
-
----
-
-## **Postconditions**
-
-- PC1: New account exists and is usable for login (see ATC-07).
-    
-- PC2: No duplicate accounts exist for same email.
-    
-
----
-
-## **BDD Scenario – ATC-05**
-
-`Scenario: ATC-05 – Sign Up with valid data (US05 – happy path)   Given the user is not authenticated     And the email "ana.silva+new@lernia.com" is not registered in the system   When the user navigates to the Sign Up page     And the user enters valid registration data     And the user submits the registration form   Then the system creates a new user account     And no validation errors are shown     And the user is either automatically logged in or redirected to the Login page with a success message`
-
----
-
-# **ATC-06 – Sign Up with existing email (US05 – error path)**
-
-### **User Story:** [US05 – Sign Up with existing email](#atc-06--sign-up-with-existing-email) – prevent duplicate accounts.
-
+**User Story:** US05 – Sign Up with existing email  
 **Actor:** Unauthenticated user  
-**Goal:** Ensure duplicate registration is rejected.
+**Goal:** Reject duplicate account creation attempts using an already-registered email.
+
+### **Preconditions**
+
+**P1** A valid user account already exists with the email `existing.user@lernia.com`.  
+**P2** The Sign Up page is reachable and loads without errors.
+
+
+### **Steps**
+
+1. The user navigates to the Sign Up page.
+    
+2. The user fills the registration form using:  
+     • Name → any valid input  
+     • Email → `existing.user@lernia.com`  
+     • Password → any valid password
+    
+3. The user clicks the **“Register”** button.
+    
+
+
+
+### **Expected Results**
+
+**ER1** The registration attempt is rejected by the system.  
+**ER2** An error message is displayed, such as:  
+ • “Email already registered”  
+**ER3** No new account is created; database state remains unchanged.
+
+### **Postconditions**
+
+**PC1** The existing user account for `existing.user@lernia.com` remains unchanged and valid.
+
+
+
+### **BDD Scenario – ATC-06: Sign Up with Existing Email (US05 – Error Path)**
+
+```gherkin
+Scenario: Sign Up with an existing email (error path)  
+
+Given an account already exists with email "existing.user@lernia.com" 
+
+When the user attempts to register using that same email 
+
+Then the system rejects the registration And displays an error message indicating the email is already registered And no new account is created
+```
 
 ---
 
-## **Preconditions**
+## **ATC-07 – Sign In with Valid Credentials (US06 – Happy Path)**
 
-- P1: An account already exists with email `existing.user@lernia.com`.
-    
-- P2: Registration page loads normally.
-    
-
----
-
-## **Steps**
-
-1. Navigate to **Sign Up** page.
-    
-2. Fill form with:
-    
-    - Name → any valid string
-        
-    - Email → `existing.user@lernia.com`
-        
-    - Password → any valid password
-        
-3. Click **“Register”**.
-    
-
----
-
-## **Expected Results**
-
-- **ER1:** Registration is rejected.
-    
-- **ER2:** An error message is shown, e.g.:
-    
-    - “Email already registered”
-        
-- **ER3:** No new account is created (database count unchanged).
-    
-
----
-
-## **Postconditions**
-
-- PC1: The existing account stays unchanged and valid.
-    
-
----
-
-## **BDD Scenario – ATC-06**
-
-`Scenario: ATC-06 – Sign Up with existing email (US05 – error path)   Given an account already exists with email "existing.user@lernia.com"   When the user attempts to register using that same email   Then the system rejects the registration     And displays an error message indicating the email is already registered     And no new account is created`
-
----
-
-# **ATC-07 – Sign In with valid credentials**
-
-### **User Story:** [US06 – Sign In with valid credentials](#atc-07--sign-in-with-valid-credentials) – Log into Lernia.
-
-**Actor:** Unauthenticated user
-
----
-
-## **Preconditions**
-
-- P1: An account exists with:
-    
-    - Email: `login.user@lernia.com`
-        
-    - Password: `ValidPass123!`
-        
-- P2: Login endpoint is reachable.
-    
-
----
-
-## **Steps**
-
-1. Click **“Log In”** on landing page.
-    
-2. Enter credentials:
-    
-    - Email → `login.user@lernia.com`
-        
-    - Password → `ValidPass123!`
-        
-3. Click **“Login”**.
-    
-
----
-
-## **Expected Results**
-
-- **ER1:** Frontend shows no validation errors.
-    
-- **ER2:** Backend authenticates successfully.
-    
-- **ER3:** Session/token is created.
-    
-- **ER4:** User is redirected to an authenticated page (Explore, Courses, or Profile).
-    
-
----
-
-## **Postconditions**
-
-- User is authenticated and can visit protected routes.
-    
-
----
-
-## **BDD Scenario – ATC-07**
-
-`Scenario: ATC-07 – Sign In with valid credentials (US06 – happy path)   Given an account exists with email "login.user@lernia.com" and password "ValidPass123!"   When the user enters these credentials on the Login page     And the user submits the form   Then authentication succeeds     And a session or token is created     And the user is redirected to an authenticated area of the application`
-
----
-
-# **ATC-08 – Sign In with invalid password**
-
-### **User Story:** [US06 – Sign In with invalid password](#atc-08--sign-in-with-invalid-password) – Prevent unauthorized access.
-
+**User Story:** US06 – Sign In  
 **Actor:** Unauthenticated user  
-**Goal:** Verify invalid login is rejected.
+**Goal:** Successfully authenticate using valid login credentials.
+
+
+### **Preconditions**
+
+**P1** A valid user account exists with:  
+ • Email: `login.user@lernia.com`  
+ • Password: `ValidPass123!`  
+**P2** The login endpoint is reachable and functioning.
+
+
+### **Steps**
+
+1. On the landing page, the user selects **“Log In”**.
+    
+2. The login page loads successfully.
+    
+3. The user enters:  
+     • Email → `login.user@lernia.com`  
+     • Password → `ValidPass123!`
+    
+4. The user clicks **“Login”**.
+    
+5. The system processes the authentication request.
+    
+
+
+### **Expected Results**
+
+**ER1** No frontend validation errors appear.  
+**ER2** The backend verifies the credentials and authenticates the user.  
+**ER3** An authentication token or session is created.  
+**ER4** The user is redirected to an authenticated page (e.g., Explore, Courses, Profile).
+
+### **Postconditions**
+
+**PC1** The user is authenticated and can access protected routes throughout the application.
+
+### **BDD Scenario – ATC-07: Sign In with Valid Credentials (US06)**
+
+```gherkin
+Scenario: Sign In with valid credentials  
+
+Given an account exists with email "login.user@lernia.com" and password "ValidPass123!" 
+
+When the user enters these credentials on the Login page 
+And the user submits the form Then authentication succeeds 
+And a session or token is created And the user is redirected to an authenticated area of the application
+```
 
 ---
 
-## **Preconditions**
+## **ATC-08 – Sign In with Invalid Password (US06 – Error Path)**
 
-- P1: Same account as ATC-07 exists.
+**User Story:** US06 – Sign In with invalid password  
+**Actor:** Unauthenticated user  
+**Goal:** Ensure that invalid login attempts are rejected and no session is created.
+
+
+### **Preconditions**
+
+**P1** A valid account exists with the same credentials used in ATC-07 (correct email, correct password stored in system).
+
+
+### **Steps**
+
+1. The user opens the Login page.
     
+2. The user enters the following credentials:  
+     • Email → `login.user@lernia.com`  
+     • Password → `WrongPass999`
+    
+3. The user clicks **“Login”**.
+    
+
+
+### **Expected Results**
+
+**ER1** Authentication fails.  
+**ER2** An error message is displayed, such as:  
+ • “Invalid credentials”  
+**ER3** No session token or authenticated state is created.  
+**ER4** Protected pages remain inaccessible.
+
+
+### **Postconditions**
+
+**PC1** The user remains unauthenticated.  
+**PC2** The failed login attempt may be logged for security monitoring.
+
+
+### **BDD Scenario – ATC-08: Sign In with Invalid Password (US06)**
+
+```gherkin
+Scenario: Sign In with invalid password (error path)  
+
+Given an account exists with email "login.user@lernia.com" 
+
+When the user submits the password "WrongPass999" on the Login page 
+
+Then authentication fails And an "Invalid credentials" error is shown 
+And no session is created And the user remains unauthenticated
+```
 
 ---
 
-## **Steps**
+## **ATC-09 – Recover Password (US07)**
 
-1. Open **Login** page.
+**User Story:** US07 – Recover Password  
+**Actor:** Unauthenticated user  
+**Goal:** Allow a user who forgot their password to request a reset link via email.
+
+
+### **Preconditions**
+
+**P1** A valid account exists with the email `reset.user@lernia.com`.  
+**P2** The password recovery endpoint is configured and reachable.  
+**P3** The system’s email delivery service is active and functional.
+
+
+### **Steps**
+
+1. The user opens the Login page.
     
-2. Fill form:
+2. The user selects **“Forgot password?”**.
     
-    - Email → `login.user@lernia.com`
-        
-    - Password → `WrongPass999`
-        
-3. Click **“Login”**.
+3. The user enters the email `reset.user@lernia.com`.
     
+4. The user submits the recovery request.
+    
+
+
+### **Expected Results**
+
+**ER1** The system checks whether the provided email exists.  
+**ER2** A confirmation message is displayed, for example:  
+ • “If this email exists, a reset link was sent.”  
+**ER3** A reset email is sent to the user, containing:  
+ • A secure, unique token  
+ • A URL to the password reset page
+
+
+### **Postconditions**
+
+**PC1** The user may later follow the reset link to create a new password.  
+**PC2** No immediate authentication occurs as part of the recovery flow.
+
+
+### **BDD Scenario – ATC-09: Recover Password (US07)**
+
+```gherkin
+Scenario: Recover Password (US07)  
+
+Given an account exists with email "reset.user@lernia.com" 
+And the system has email delivery enabled When the user submits a password reset request for that email 
+
+Then the system displays a confirmation message 
+And a reset email containing a secure link is sent to the user`
+```
 
 ---
+## **ATC-10 – Sign In Using OAuth API (US08)**
 
-## **Expected Results**
+**User Story:** US08 – Sign In using OAuth  
+**Actor:** Unauthenticated user  
+**Goal:** Authenticate into Lernia using an external OAuth provider such as Google.
 
-- **ER1:** Authentication fails.
+
+### **Preconditions**
+
+**P1** Lernia is configured with at least one OAuth provider (e.g., Google).  
+**P2** The user possesses a valid Google account.  
+**P3** OAuth redirect URIs are correctly configured and active.
+
+
+### **Steps**
+
+1. The user opens the Login page.
     
-- **ER2:** Error message displayed:
+2. The user clicks **“Continue with Google”**.
     
-    - “Invalid credentials”
-        
-- **ER3:** No session token is created.
+3. In the Google OAuth window, the user enters valid Google credentials.
     
-- **ER4:** Protected pages remain inaccessible.
+4. The user accepts any permission prompts, if requested.
     
-
----
-
-## **Postconditions**
-
-- User stays unauthenticated.
-    
-- Failed attempt may be logged.
-    
-
----
-
-## **BDD Scenario – ATC-08**
-
-`Scenario: ATC-08 – Sign In with invalid password (US06 – error path)   Given an account exists with email "login.user@lernia.com"   When the user submits the password "WrongPass999" on the Login page   Then authentication fails     And an "Invalid credentials" error is shown     And no session is created     And the user remains unauthenticated`
-
----
-
-# **ATC-09 – Recover Password (US07)**
-
-### **User Story:** [US07 – Recover Password](#atc-09--recover-password) – As a user, I want to recover my password if I forget it.
-
-**Actor:** Unauthenticated user
-
----
-
-## **Preconditions**
-
-- P1: Account exists with email `reset.user@lernia.com`.
-    
-- P2: Password recovery endpoint is configured.
-    
-- P3: Email delivery system is active.
+5. The user waits to be redirected back to Lernia after successful OAuth authentication.
     
 
----
 
-## **Steps**
+### **Expected Results**
 
-1. Open **Login** page.
-    
-2. Click **“Forgot password?”**.
-    
-3. Enter email `reset.user@lernia.com`.
-    
-4. Submit recovery request.
-    
+**ER1** The OAuth flow completes successfully without errors.  
+**ER2** If this is the user's first OAuth-based login:  
+ • Lernia creates a linked user account **or** collects minimal onboarding information.  
+**ER3** The user becomes authenticated in Lernia.  
+**ER4** Any subsequent OAuth login should bypass registration and authenticate directly.
 
----
 
-## **Expected Results**
+### **Postconditions**
 
-- **ER1:** System verifies if email exists.
-    
-- **ER2:** Show a confirmation message:
-    
-    - “If this email exists, a reset link was sent.”
-        
-- **ER3:** A reset email is sent containing:
-    
-    - A secure, unique token
-        
-    - A URL to password reset page
-        
+**PC1** An OAuth-linked Lernia account exists for the user, either newly created or previously linked.
 
----
 
-## **Postconditions**
+### **BDD Scenario – ATC-10: Sign In Using OAuth API (US08)**
 
-- User can follow reset link later to create new password.
-    
+```gherkin
+Scenario: Sign In using OAuth API (US08)  
 
----
+Given the Lernia system is configured with Google OAuth 
+And the user has a valid Google account When the user selects "Continue with Google" on the Login page 
+And completes OAuth authentication on the Google page 
 
-## **BDD Scenario – ATC-09**
-
-`Scenario: ATC-09 – Recover Password (US07)   Given an account exists with email "reset.user@lernia.com"     And the system has email delivery enabled   When the user submits a password reset request for that email   Then the system displays a confirmation message     And a reset email containing a secure link is sent to the user`
-
----
-
-# **ATC-10 – Sign In using OAuth API (US08)**
-
-### **User Story:** [US08 – Sign In using OAuth](#atc-10--sign-in-using-oauth) – As a user, I want to sign in using a third-party provider.
-
-**Actor:** Unauthenticated user
-
----
-
-## **Preconditions**
-
-- P1: Lernia is configured with at least one OAuth provider (e.g. Google).
-    
-- P2: User has a valid Google account.
-    
-- P3: OAuth redirect URIs are correctly configured.
-    
-
----
-
-## **Steps**
-
-1. Open **Login** page.
-    
-2. Click **“Continue with Google”**.
-    
-3. In the Google window, authenticate with valid credentials.
-    
-4. Accept permissions if requested.
-    
-5. Wait to be redirected back to Lernia.
-    
-
----
-
-## **Expected Results**
-
-- **ER1:** OAuth flow completes with no errors.
-    
-- **ER2:** If first-time OAuth login:
-    
-    - Lernia creates a linked account **or** asks minimal onboarding questions.
-        
-- **ER3:** User becomes authenticated in Lernia.
-    
-- **ER4:** Next OAuth login should not require re-registration.
-    
-
----
-
-## **Postconditions**
-
-- OAuth-linked Lernia account exists.
-    
-
----
-
-## **BDD Scenario – ATC-10**
-
-`Scenario: ATC-10 – Sign In using OAuth API (US08)   Given the Lernia system is configured with Google OAuth     And the user has a valid Google account   When the user selects "Continue with Google" on the Login page     And completes OAuth authentication on the Google page   Then the OAuth flow completes successfully     And the user is redirected back to Lernia in an authenticated state     And if it is the first login, a linked Lernia account is created or onboarding is requested`
-
----
-
-# 🔐 Authenticated User – Acceptance Tests
+Then the OAuth flow completes successfully 
+And the user is redirected back to Lernia in an authenticated state 
+And if it is the first login, a linked Lernia account is created or onboarding is requested
+```
 
 ---
 
 ## **ATC-11 – View Profile (US09)**
 
-### **User Story:** [US09 – View Profile](#atc-11--view-profile) – As an authenticated user, I want to view my profile so I can review my personal information.
-
+**User Story:** US09 – View Profile  
 **Actor:** Authenticated user  
-**Goal:** See current personal information stored in the system.
+**Goal:** View the personal information stored in the user’s profile.
 
----
 
-### Preconditions
+### **Preconditions**
 
-- P1: User has a valid Lernia account.
-    
-- P2: User is successfully authenticated (valid session / token).
-    
-- P3: User has at least:
-    
-    - Name
-        
-    - Email
-        
-    - Possibly location, age, or other optional fields stored in the profile.
-        
-- P4: Profile page route is accessible only for authenticated users.
-    
+**P1** The user has a valid Lernia account.  
+**P2** The user is authenticated (active session or valid token).  
+**P3** The user has stored profile attributes such as:  
+ • Name  
+ • Email  
+ • Optional details (location, age, etc.)  
+**P4** The Profile page route is restricted to authenticated users only.
 
----
 
-### Steps
+### **Steps**
 
-1. Log into Lernia as a valid user (if not already logged in).
+1. The user logs in to Lernia (if not already authenticated).
     
-2. From the main navigation, click the **“Profile”** or **user avatar**.
+2. From the main navigation, the user selects **“Profile”** or clicks the **user avatar**.
     
-3. Wait for the **Profile** page to load.
+3. The Profile page loads.
     
 
----
+### **Expected Results**
 
-### Expected Results
+**ER1** The Profile page loads without errors (no 401/403/500).  
+**ER2** The page displays the user’s:  
+ • Full name  
+ • Email address  
+ • Any other stored profile fields  
+**ER3** All data displayed matches the information stored in the backend for this user.  
+**ER4** No information from other users is visible.
 
-- **ER1:** The Profile page loads without errors (no 401/403/500).
-    
-- **ER2:** The page displays:
-    
-    - User’s full name.
-        
-    - Email address.
-        
-    - Any other stored attributes such as location, age, gender, etc.
-        
-- **ER3:** Data shown matches what is stored in the backend for that user.
-    
-- **ER4:** No other user’s data is visible (only the authenticated user's info).
-    
 
----
+### **Postconditions**
 
-### Postconditions
+**PC1** No profile data is modified by viewing the page.  
+**PC2** The user remains authenticated.
 
-- PC1: No data is changed by just viewing the profile.
-    
-- PC2: User remains authenticated.
-    
 
----
+### **BDD Scenario – ATC-11: View Profile (US09)**
 
-### BDD Scenario – ATC-11
+```gherkin
+Scenario: View Profile (US09)  
 
-`Scenario: ATC-11 – View Profile (US09)   Given a user is authenticated in Lernia     And the user has profile information stored in the system   When the user navigates to the Profile page   Then the Profile page loads successfully     And the user’s own name, email, and other profile fields are displayed     And no data belonging to other users is shown`
+Given a user is authenticated in Lernia 
+And the user has profile information stored in the system 
+
+When the user navigates to the Profile page 
+
+Then the Profile page loads successfully 
+And the user’s own name, email, and other profile fields are displayed 
+And no data belonging to other users is shown
+```
 
 ---
 
 ## **ATC-12 – Edit Profile (US10)**
 
-### **User Story:** [US10 – Edit Profile](#atc-12--edit-profile) – As an authenticated user, I want to edit my profile so I can keep my information up to date.
-
+**User Story:** US10 – Edit Profile  
 **Actor:** Authenticated user  
-**Goal:** Modify profile fields and see changes reflected.
+**Goal:** Update profile information and confirm that the new values are saved and displayed correctly.
 
----
 
-### Preconditions
+### **Preconditions**
 
-- P1: User is authenticated.
-    
-- P2: User profile already exists.
-    
-- P3: Profile page has an **Edit** mode / form.
-    
-- P4: Backend endpoint to update profile is available.
-    
+**P1** The user is authenticated.  
+**P2** The user already has a profile with stored information.  
+**P3** The Profile page includes an **Edit** mode or editable form.  
+**P4** The backend endpoint responsible for updating the profile is operational.
 
----
+### **Steps**
 
-### Test Data (example)
-
-- Old data:
+1. The user logs in and opens the **Profile** page.
     
-    - Name: `Ana Silva`
-        
-    - Country: `Portugal`
-        
-- New data:
+2. The user clicks **“Edit Profile”**.
     
-    - Name: `Ana Maria Silva`
-        
-    - Country: `Sweden`
-        
-
----
-
-### Steps
-
-1. Log into Lernia and open the **Profile** page.
+3. In the edit form, the user updates:  
+     • Name → `Ana Maria Silva`  
+     • Country → `Sweden`
     
-2. Click **“Edit Profile”**.
+4. The user selects **“Save”** or **“Update”**.
     
-3. In the edit form:
-    
-    - Change **Name** to `Ana Maria Silva`.
-        
-    - Change **Country** (or location field) to `Sweden`.
-        
-4. Click **“Save”** or **“Update”**.
-    
-5. Wait for confirmation / page refresh.
+5. The user waits for confirmation or page refresh.
     
 
----
 
-### Expected Results
+### **Expected Results**
 
-- **ER1:** Form validations run and accept the new values.
-    
-- **ER2:** Backend updates the profile record for this user.
-    
-- **ER3:** The Profile page shows updated values:
-    
-    - Name: `Ana Maria Silva`
-        
-    - Country: `Sweden`
-        
-- **ER4:** Refreshing the page (or re-login) still shows the updated information.
-    
+**ER1** Form validation accepts the new values.  
+**ER2** The backend updates the user’s profile record.  
+**ER3** The Profile page displays the updated information:  
+ • Name: `Ana Maria Silva`  
+ • Country: `Sweden`  
+**ER4** Refreshing the page or re-logging in still shows the updated fields.
 
----
 
-### Postconditions
+### **Postconditions**
 
-- PC1: User’s profile is permanently updated.
-    
-- PC2: No other fields are unintentionally cleared or changed.
-    
+**PC1** The user’s profile is permanently updated in the system.  
+**PC2** No unintended fields are changed or cleared.
 
----
 
-### BDD Scenario – ATC-12
+### **BDD Scenario – ATC-12: Edit Profile (US10)**
 
-`Scenario: ATC-12 – Edit Profile (US10)   Given the user is authenticated     And the user’s current name is "Ana Silva" and country is "Portugal"   When the user opens the Profile page     And the user enters "Ana Maria Silva" as the new name     And the user changes the country to "Sweden"     And the user saves the profile   Then the system persists the updated profile information     And the Profile page displays "Ana Maria Silva" and "Sweden"     And subsequent visits to the Profile page show the updated data`
+```gherkin
+Scenario: Edit Profile (US10)  
+
+Given the user is authenticated 
+And the user’s current name is "Ana Silva" and country is "Portugal" 
+
+When the user opens the Profile page 
+And the user enters "Ana Maria Silva" as the new name 
+And the user changes the country to "Sweden" 
+And the user saves the profile Then the system persists the updated profile information And the Profile page displays "Ana Maria Silva" and "Sweden" 
+And subsequent visits to the Profile page show the updated data
+```
 
 ---
 
 ## **ATC-13 – Log Out (US11)**
 
-### **User Story:** [US11 – Log Out](#atc-13--log-out) – As an authenticated user, I want to log out so that I can end my session securely.
-
+**User Story:** US11 – Log Out  
 **Actor:** Authenticated user  
-**Goal:** Terminate the session and prevent further access without login.
+**Goal:** End the session securely and prevent further access to protected pages.
 
----
 
-### Preconditions
+### **Preconditions**
 
-- P1: User is authenticated.
+**P1** The user is authenticated.  
+**P2** A clear **Logout** option is visible in the UI (header, menu or profile dropdown).
+
+
+### **Steps**
+
+1. While logged in, the user opens any authenticated page (e.g., Explore or Profile).
     
-- P2: A **Logout** button / option exists in the UI.
+2. The user clicks the **“Log Out”** button.
     
-
----
-
-### Steps
-
-1. While logged in, open any authenticated page (e.g. Explore or Profile).
-    
-2. Click the **“Log Out”** button in the header/menu/profile dropdown.
-    
-3. Wait for navigation / response.
+3. The system processes the request and redirects the user.
     
 
----
+### **Expected Results**
 
-### Expected Results
+**ER1** The session or authentication token is removed on the frontend (cookies, local storage, etc.).  
+**ER2** Any backend session is terminated.  
+**ER3** The system redirects the user to either:  
+ • The landing page, or  
+ • The login page  
+**ER4** Attempts to access protected routes (e.g., `/profile`) redirect the user back to the login page.
 
-- **ER1:** Session / token is invalidated on frontend (cleared from local storage, cookies, etc.).
-    
-- **ER2:** Backend session (if any) is invalidated.
-    
-- **ER3:** User is redirected to:
-    
-    - Landing page, or
-        
-    - Login page.
-        
-- **ER4:** If the user tries to access a protected route again (e.g. `/profile`), they are redirected back to login.
-    
 
----
+### **Postconditions**
 
-### Postconditions
+**PC1** The user is no longer authenticated.  
+**PC2** Further authenticated actions require logging in again.
 
-- PC1: User is no longer authenticated.
-    
-- PC2: Further protected operations require a new login.
-    
 
----
+### **BDD Scenario – ATC-13: Log Out (US11)**
 
-### BDD Scenario – ATC-13
+```gherkin
+Scenario: Log Out (US11)  
 
-`Scenario: ATC-13 – Log Out (US11)   Given the user is authenticated in Lernia   When the user clicks the "Log Out" button   Then the system terminates the session or token     And the user is redirected to the public landing or login page     And any subsequent attempt to access protected pages requires authentication`
+Given the user is authenticated in Lernia 
+
+When the user clicks the "Log Out" button 
+
+Then the system terminates the session or token 
+And the user is redirected to the public landing or login page 
+And any subsequent attempt to access protected pages requires authentication
+```
 
 ---
 
 ## **ATC-14 – Delete Account (US12)**
 
-### **User Story:** [US12 – Delete Account](#atc-14--delete-account) – As an authenticated user, I want to delete my account so I can leave the platform and have my data removed or deactivated.
-
+**User Story:** US12 – Delete Account  
 **Actor:** Authenticated user  
-**Goal:** Permanently delete or deactivate account, depending on policy.
+**Goal:** Permanently remove or deactivate the user’s account in accordance with platform policy.
+
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** A **Delete Account** option exists within the Profile or Account Settings page.  
+**P3** The system has a defined deletion policy (e.g., hard delete or soft delete).
+
+
+### **Steps**
+
+1. The user logs in and opens the **Profile** or **Account Settings** page.
+    
+2. The user locates the **“Delete Account”** or **“Close account”** option.
+    
+3. The user clicks **“Delete Account”**.
+    
+4. In the confirmation dialog, the user confirms the action (e.g., clicking **“Yes, delete my account”** or re-entering password if required).
+    
+
+
+### **Expected Results**
+
+**ER1** The system deletes or deactivates the account according to policy.  
+**ER2** The current session is ended and the user is logged out.  
+**ER3** The user is redirected to a public page (e.g., landing) with a confirmation message, such as **“Your account has been deleted”**.  
+**ER4** Subsequent login attempts with the same credentials fail.
+
+
+### **Postconditions**
+
+**PC1** The user account is deleted or deactivated.  
+**PC2** The user cannot access any authenticated features.
+
+
+### **BDD Scenario – ATC-14: Delete Account (US12)**
+
+```gherkin
+Scenario: Delete Account (US12)  
+
+Given the user is authenticated 
+
+When the user navigates to the account settings 
+And the user requests account deletion 
+And the user confirms the deletion prompt 
+
+Then the system deletes or deactivates the user’s account according to policy 
+And the user is logged out 
+And future login attempts with the same credentials are rejected
+```
 
 ---
-
-### Preconditions
-
-- P1: User is authenticated.
-    
-- P2: There is a **Delete Account** option on profile / settings page.
-    
-- P3: The system has a clear policy (hard delete vs. soft delete).
-    
-
----
-
-### Steps
-
-1. Log into Lernia and open **Profile** or **Account Settings** page.
-    
-2. Locate the **“Delete Account”** or **“Close account”** option.
-    
-3. Click **“Delete Account”**.
-    
-4. In the confirmation dialog, confirm the deletion (e.g. click **“Yes, delete my account”** or retype password if required).
-    
-
----
-
-### Expected Results
-
-- **ER1:** The system confirms the deletion and removes/deactivates the user’s account according to policy.
-    
-- **ER2:** The current session is invalidated; user is immediately logged out.
-    
-- **ER3:** The user is redirected to a generic page (e.g. landing) with a message like “Your account has been deleted”.
-    
-- **ER4:** Subsequent attempts to log in with the same credentials fail (account no longer usable).
-    
-
----
-
-### Postconditions
-
-- PC1: User account is deleted/deactivated.
-    
-- PC2: User cannot access any authenticated functionality anymore.
-    
-
----
-
-### BDD Scenario – ATC-14
-
-`Scenario: ATC-14 – Delete Account (US12)   Given the user is authenticated   When the user navigates to the account settings     And the user requests account deletion     And the user confirms the deletion prompt   Then the system deletes or deactivates the user’s account according to policy     And the user is logged out     And future login attempts with the same credentials are rejected`
-
----
-
 ## **ATC-15 – View Course List (US13)**
 
-### **User Story:** [US13 – View Courses Page](#atc-15--view-courses-page) – As an authenticated user, I want to view a list of courses so I can see what learning opportunities are available.
-
+**User Story:** US13 – View Courses Page  
 **Actor:** Authenticated user  
-**Goal:** Access the paginated course catalogue.
+**Goal:** Access the full list of available courses, displayed in a paginated catalogue.
 
----
 
-### Preconditions
+### **Preconditions**
 
-- P1: User is authenticated.
-    
-- P2: There are one or more courses stored in the database.
-    
-- P3: The route `/courses` (or equivalent) is protected but accessible to logged-in users.
-    
-- P4: Pagination is implemented on the course list.
-    
+**P1** The user is authenticated.  
+**P2** One or more courses exist in the system database.  
+**P3** The route `/courses` (or equivalent) is restricted to authenticated users and loads properly.  
+**P4** Pagination is implemented in the course list.
 
----
+### **Steps**
 
-### Steps
-
-1. While logged in, open the main navigation menu.
+1. While logged in, the user opens the main navigation menu.
     
-2. Click **“Courses”** or equivalent menu option.
+2. The user selects **“Courses”**.
     
-3. Wait for the **Course List** page to load.
+3. The **Course List** page loads.
     
-4. Scroll through the list.
+4. The user scrolls through the list of courses.
     
-5. If pagination is present, navigate to the next page.
+5. If pagination is available, the user navigates to the next page.
     
 
----
+### **Expected Results**
 
-### Expected Results
+**ER1** The Course List page loads without errors.  
+**ER2** A list of courses is shown, each displaying at least:  
+ • Course name  
+ • University or provider  
+ • Basic metadata (type, cost or duration, location/remote, language)  
+**ER3** Pagination controls allow navigation through the complete catalogue.  
+**ER4** Unauthenticated users attempting to access the page are redirected to the login page.
 
-- **ER1:** The Course List page loads without errors.
-    
-- **ER2:** A list of courses is displayed, each showing at least:
-    
-    - Course name
-        
-    - University or provider
-        
-    - Basic metadata (type, cost or duration, location/remote, language)
-        
-- **ER3:** Pagination controls (e.g. “Next”, page numbers) allow the user to see all courses if there are more than one page.
-    
-- **ER4:** The page is not accessible for unauthenticated users (they should be redirected to login).
-    
 
----
+### **Postconditions**
 
-### Postconditions
+**PC1** No data is created, updated or deleted.  
+**PC2** The user remains authenticated.
 
-- PC1: No data is modified.
-    
-- PC2: User stays authenticated.
-    
 
----
+### **BDD Scenario – ATC-15: View Course List (US13)**
 
-### BDD Scenario – ATC-15
+```gherkin
+Scenario: View Course List (US13)  
 
-`Scenario: ATC-15 – View Course List (US13)   Given the user is authenticated     And there are courses available in the system   When the user navigates to the Courses page   Then the system displays a paginated list of courses     And each course entry shows key information such as name and provider     And unauthenticated users cannot access this page`
+Given the user is authenticated 
+And there are courses available in the system 
+
+When the user navigates to the Courses page 
+
+Then the system displays a paginated list of courses 
+And each course entry shows key information such as name and provider 
+And unauthenticated users cannot access this page
+```
 
 ---
 
 ## **ATC-16 – Search Course Name (US14)**
 
-### **User Story:** [US13 – Search Courses by name](#atc-16--search-courses-by-name) – As an authenticated user, I want to search courses by name so I can quickly find relevant options.
-
+**User Story:** US14 – Search Courses by Name  
 **Actor:** Authenticated user  
-**Goal:** Filter courses by a text search on the course name.
+**Goal:** Filter the course list by typing part or all of the course name.
+
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** The Course List page is functional (see ATC-15).  
+**P3** The system contains courses with different names, such as:  
+ • `Software Engineering`  
+ • `Data Science Basics`  
+ • `Introduction to Design`
+
+
+### **Steps**
+
+1. The user opens the **Courses** page while authenticated.
+    
+2. In the **Search by name** field, the user types `Software`.
+    
+3. The user triggers the search either automatically (on typing) or by clicking **“Apply Filters”**, depending on UI behavior.
+    
+
+
+### **Expected Results**
+
+**ER1** The list updates to show only courses whose names contain `Software` (case-insensitive).  
+**ER2** Courses that do not match the search string are hidden.  
+**ER3** If no course matches the search, the page shows a **“No results found”** message.
+
+
+### **Postconditions**
+
+**PC1** The entered filter remains applied until cleared or until the user leaves the page.
+
+
+### **BDD Scenario – ATC-16: Search Course Name (US14)**
+
+```gherkin
+Scenario: Search Course Name (US14)  
+
+Given the user is authenticated 
+And the Courses page is open 
+And there are courses with different names in the system 
+
+When the user types "Software" in the course name search field 
+And the user applies the filter Then the courses list is refreshed 
+And only courses whose name contains "Software" are displayed 
+And if no courses match, a "No results found" message is shown
+```
 
 ---
 
-### Preconditions
+## **ATC-17 – Apply Filters to Course List (US15)**
 
-- P1: User is authenticated.
-    
-- P2: Course List page is functional (see ATC-15).
-    
-- P3: There are courses with different names, for example:
-    
-    - `Software Engineering`
-        
-    - `Data Science Basics`
-        
-    - `Introduction to Design`
-        
-
----
-
-### Test Data
-
-- Search text: `Software`
-    
-
----
-
-### Steps
-
-1. Go to **Courses** page while logged in.
-    
-2. In the **Search by name** field, type `Software`.
-    
-3. Trigger the search either by:
-    
-    - Automatic update on typing, or
-        
-    - Clicking **“Apply Filters”** button if required.
-        
-
----
-
-### Expected Results
-
-- **ER1:** The course list updates to show only courses whose names contain `Software` (case-insensitive).
-    
-- **ER2:** Courses that do not match the search text are not displayed.
-    
-- **ER3:** If no course matches, a clear **“No results found”** message is displayed instead of an empty blank area.
-    
-
----
-
-### Postconditions
-
-- PC1: Filters remain applied until cleared or the user leaves the page.
-    
-
----
-
-### BDD Scenario – ATC-16
-
-`Scenario: ATC-16 – Search Course Name (US14)   Given the user is authenticated     And the Courses page is open     And there are courses with different names in the system   When the user types "Software" in the course name search field     And the user applies the filter   Then the courses list is refreshed     And only courses whose name contains "Software" are displayed     And if no courses match, a "No results found" message is shown`
-
----
-
-## **ATC-17 – Apply Filters To Course List (US15)**
-
-### **User Story:** [US13 – Filter Courses](#atc-17--filter-courses) – As an authenticated user, I want to apply filters to the course list so I can narrow down options based on my criteria.
-
+**User Story:** US15 – Filter Courses  
 **Actor:** Authenticated user  
-**Goal:** Filter courses by type, cost, duration, language, remote/onsite, etc.
+**Goal:** Apply one or multiple filters to narrow down the course list based on chosen criteria.
 
----
 
-### Preconditions
+### **Preconditions**
 
-- P1: User is authenticated.
+**P1** The user is authenticated.  
+**P2** The system contains multiple courses with diverse properties (type, language, cost, etc.).  
+**P3** The Courses page includes a **Filters panel** containing:  
+ • Course type  
+ • Remote only toggle  
+ • Max cost  
+ • Duration  
+ • Languages  
+ • Countries  
+ • Areas of study
+
+
+### **Test Data (example)**
+
+**Filters applied:**  
+• Type: `MASTER`  
+• Remote only: `true`  
+• Max cost: `2000`  
+• Duration: `24` months  
+• Language: `English`  
+• Country: `Sweden`
+
+
+### **Steps**
+
+1. The user opens the **Courses** page.
     
-- P2: There are multiple courses with different attributes (type, language, cost, etc.).
+2. The user opens the **Filters** panel.
     
-- P3: Courses page has a **filter panel** with:
+3. The user selects:  
+     • Type → MASTER  
+     • Enable **Remote only**  
+     • Set **Max cost** → 2000  
+     • Set **Duration** → 24 months  
+     • Language → English  
+     • Country → Sweden
     
-    - Course type (e.g. Bachelor, Master, Short Course)
-        
-    - Remote only toggle
-        
-    - Max cost
-        
-    - Duration
-        
-    - Languages
-        
-    - Countries
-        
-    - Areas of study
-        
-
----
-
-### Test Data (example)
-
-- Filter:
-    
-    - Course Types: `MASTER`
-        
-    - Only remote: `true`
-        
-    - Max cost: `2000`
-        
-    - Duration: `24` months
-        
-    - Language: `English`
-        
-    - Country: `Sweden`
-        
-
----
-
-### Steps
-
-1. Open **Courses** page.
-    
-2. Open the **Filters** panel.
-    
-3. Select:
-    
-    - Type: **MASTER**
-        
-    - Enable **Remote only**
-        
-    - Set **Max cost** to `2000`
-        
-    - Set **Duration** to `24` (months)
-        
-    - Select **English** in languages
-        
-    - Select **Sweden** in countries
-        
-4. Click **“Apply Filters”**.
+4. The user clicks **“Apply Filters”**.
     
 
----
 
-### Expected Results
+### **Expected Results**
 
-- **ER1:** Course list updates to show only the courses that match **all** selected filters.
-    
-- **ER2:** Each course displayed must satisfy:
-    
-    - Type = MASTER
-        
-    - Is Remote = true (or equivalent field)
-        
-    - Cost ≤ 2000
-        
-    - Duration ≤ or = 24 (depending on spec)
-        
-    - Language includes English
-        
-    - Country = Sweden
-        
-- **ER3:** If no course matches, a clear **“No courses match your criteria”** message is displayed.
-    
+**ER1** The course list updates to show only courses that meet **all** selected filters.  
+**ER2** Each displayed course satisfies:  
+ • Type = MASTER  
+ • Remote = true  
+ • Cost ≤ 2000  
+ • Duration ≤ or = 24  
+ • Language includes English  
+ • Country = Sweden  
+**ER3** If no course satisfies the combined filters, a **“No courses match your criteria”** message is displayed.
 
----
 
-### Postconditions
+### **Postconditions**
 
-- PC1: Filter values remain visible/applied until cleared or user navigates away.
-    
+**PC1** All filter selections remain applied and visible until cleared or until the user leaves the page.
 
----
 
-### BDD Scenario – ATC-17
+### **BDD Scenario – ATC-17: Apply Filters to Course List (US15)**
 
-`Scenario: ATC-17 – Apply Filters To Course List (US15)   Given the user is authenticated     And the Courses page is open     And multiple courses with different types, locations, costs, and languages exist   When the user selects course type "MASTER"     And the user enables the "Remote only" filter     And the user sets max cost to 2000     And the user sets duration to 24 months     And the user selects language "English" and country "Sweden"     And the user applies the filters   Then the courses list only displays courses that satisfy all selected criteria     And if no courses satisfy the filters, a "No courses match your criteria" message is shown`
+```gherkin
+Scenario: Apply Filters to Course List (US15)  
+
+Given the user is authenticated 
+And the Courses page is open 
+And multiple courses with different types, locations, costs, and languages exist 
+
+When the user selects course type "MASTER" 
+And the user enables the "Remote only" filter 
+And the user sets max cost to 2000 
+And the user sets duration to 24 months 
+And the user selects language "English" and country "Sweden" 
+And the user applies the filters 
+Then the courses list only displays courses that satisfy all selected criteria 
+And if no courses satisfy the filters, a "No courses match your criteria" message is shown
+```
 
 ---
 
