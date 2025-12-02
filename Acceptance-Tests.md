@@ -1327,6 +1327,7 @@ And the user applies the filters
 
 Then the universities list only displays universities in Sweden that match the selected criteria 
 And if no universities match, a "No universities match your criteria" message is shown
+```
 
 ---
 
