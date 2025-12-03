@@ -377,13 +377,6 @@ And the user remains unauthenticated
 **P4** The user’s browser supports form submission and navigation.
 
 
-### **Test Data**
-
-• **Name:** Ana Silva  
-• **Email:** ana.silva+new@lernia.com  
-• **Password:** ValidPass123!
-
-
 ### **Steps**
 
 1. From the landing page, the user clicks “Sign Up” or “Create Account”.
@@ -712,6 +705,8 @@ And if it is the first login, a linked Lernia account is created or onboarding i
 ```
 
 ---
+
+# 2. Authenticated User
 
 ## **ATC-11 – View Profile (US09)**
 
@@ -1086,16 +1081,6 @@ And if no courses match, a "No results found" message is shown
  • Areas of study
 
 
-### **Test Data (example)**
-
-**Filters applied:**  
-• Type: `MASTER`  
-• Remote only: `true`  
-• Max cost: `2000`  
-• Duration: `24` months  
-• Language: `English`  
-• Country: `Sweden`
-
 
 ### **Steps**
 
@@ -1331,987 +1316,795 @@ And if no universities match, a "No universities match your criteria" message is
 
 ---
 
-# **ATC-21 — View Scholarships Page (US15)**
+## **ATC-21 – View Scholarships Page (US15)**
 
-**User Story:**  
-US15 – As an authenticated user, I want to view a list of scholarships so I can understand financial support opportunities.
-
+**User Story:** US15 – View Scholarships Page  
 **Actor:** Authenticated user  
-**Goal:** Access a paginated list of scholarships.
+**Goal:** Access a paginated list of scholarships available on the platform.
 
----
 
 ### **Preconditions**
 
-- P1: User is authenticated.
-    
-- P2: Scholarship list exists with at least one scholarship.
-    
-- P3: `/scholarships` route (or similar) is implemented and protected.
-    
+**P1** The user is authenticated.  
+**P2** At least one scholarship exists in the system.  
+**P3** The `/scholarships` route (or equivalent) is implemented and protected for authenticated users.
 
----
 
 ### **Steps**
 
-1. Log into Lernia.
+1. The user logs into Lernia.
     
-2. Click **“Scholarships”** on the main menu.
+2. The user clicks **“Scholarships”** in the main navigation menu.
     
-3. Wait for the Scholarship List page to load.
+3. The Scholarships List page loads.
     
-4. Scroll through the list.
+4. The user scrolls through the list.
     
-5. Navigate pages (if pagination exists).
+5. If pagination exists, the user navigates to the next page.
     
 
----
 
 ### **Expected Results**
 
-- ER1: Scholarship list loads successfully (200 OK).
-    
-- ER2: Each entry shows key information such as:
-    
-    - Scholarship name
-        
-    - Sponsor/university
-        
-    - Basic description
-        
-    - Deadline and eligibility summary
-        
-- ER3: Pagination works correctly.
-    
-- ER4: If user is not authenticated, access should be denied/redirected.
-    
+**ER1** The Scholarship List page loads successfully (HTTP 200).  
+**ER2** Each scholarship entry displays:  
+ • Scholarship name  
+ • Sponsor or university  
+ • A short description  
+ • Deadline and eligibility summary  
+**ER3** Pagination works correctly if multiple pages exist.  
+**ER4** Unauthenticated users attempting access are redirected to the login page.
 
----
 
 ### **Postconditions**
 
-- PC1: No data changes occur.
-    
+**PC1** No system data is modified.
+
+
+### **BDD Scenario – ATC-21: View Scholarships Page (US15)**
+
+```gherkin
+Scenario: View Scholarships Page (US15)  
+
+Given the user is authenticated 
+And scholarships exist in the system 
+
+When the user navigates to the Scholarships page 
+
+Then the system displays a paginated list of scholarships 
+And each scholarship entry shows its name and key eligibility information
+```
 
 ---
 
-### **BDD Scenario – ATC-21**
+## **ATC-22 – Search Scholarships (US15)**
 
-`Scenario: ATC-21 – View Scholarships Page (US15)   Given the user is authenticated     And scholarships exist in the system   When the user navigates to the Scholarships page   Then the system displays a paginated list of scholarships     And each scholarship entry shows its name and key eligibility information`
-
----
-
----
-
-# **ATC-22 — Search Scholarships (US15)**
-
-**User Story:**  
-US15 – As an authenticated user, I want to search scholarships by name so I can quickly find relevant financial aid.
-
+**User Story:** US15 – Search Scholarships by Name  
 **Actor:** Authenticated user  
-**Goal:** Filter scholarships by name.
+**Goal:** Filter scholarships by typing part or all of the scholarship name.
 
----
 
 ### **Preconditions**
 
-- P1: User is authenticated.
-    
-- P2: Scholarships exist with names such as:
-    
-    - “Erasmus Mobility Grant”
-        
-    - “Merit Excellence Scholarship”
-        
-    - “Women in STEM Scholarship”
-        
+**P1** The user is authenticated.  
+**P2** Scholarships exist with different names, for example:  
+ • Erasmus Mobility Grant  
+ • Merit Excellence Scholarship  
+ • Women in STEM Scholarship
 
----
 
-### **Test Data**
-
-- Search text: `Erasmus`
-    
-
----
 
 ### **Steps**
 
-1. Open the **Scholarships** page.
+1. The user opens the **Scholarships** page.
     
-2. Locate the **search field**.
+2. The user locates the **search field**.
     
-3. Type `Erasmus`.
+3. The user types `Erasmus`.
     
-4. Apply the filter (or let auto-search run).
+4. The user applies the filter (or waits for auto-update).
     
 
----
 
 ### **Expected Results**
 
-- ER1: List updates to show only scholarships whose name contains `Erasmus`.
-    
-- ER2: Non-matching scholarships disappear from list.
-    
-- ER3: If zero results, display **“No scholarships found”** message.
-    
+**ER1** The list updates to display only scholarships whose name contains `Erasmus`.  
+**ER2** Scholarships that do not match the search are hidden.  
+**ER3** If no scholarships match, the page displays **“No scholarships found”**.
 
----
 
 ### **Postconditions**
 
-- PC1: Search filter stays active until cleared.
-    
+**PC1** The search filter remains active until cleared by the user.
+
+
+### **BDD Scenario – ATC-22: Search Scholarships (US15)**
+
+```gherkin
+Scenario: Search Scholarships (US15)  
+
+Given the user is authenticated 
+And multiple scholarships exist with different names 
+
+When the user types "Erasmus" in the scholarship search field 
+And the search is applied 
+
+Then only scholarships whose name contains "Erasmus" are displayed 
+And if none match, a "No scholarships found" message is shown
+```
 
 ---
 
-### **BDD Scenario – ATC-22**
+## **ATC-23 – Filter Scholarships (US15)**
 
-`Scenario: ATC-22 – Search Scholarships (US15)   Given the user is authenticated     And multiple scholarships exist with different names   When the user types "Erasmus" in the scholarship search field     And the search is applied   Then only scholarships whose name contains "Erasmus" are displayed     And if none match, a "No scholarships found" message is shown`
-
----
-
----
-
-# **ATC-23 — Filter Scholarships (US15)**
-
-**User Story:**  
-US15 – As an authenticated user, I want to apply filters to the scholarships list so I can find opportunities matching my criteria.
-
+**User Story:** US15 – Filter Scholarships  
 **Actor:** Authenticated user  
-**Goal:** Filter scholarships by eligibility, country, area, etc.
+**Goal:** Apply filters such as country, area of study or award amount to refine scholarship options.
 
----
-
-### **Preconditions**
-
-- P1: User is authenticated.
-    
-- P2: Scholarships exist with varying:
-    
-    - Countries
-        
-    - Areas of study
-        
-    - Award amounts
-        
-    - Deadlines
-        
-- P3: Filter panel exists on the scholarships page.
-    
-
----
-
-### **Test Data (example)**
-
-Filters:
-
-- Country = `Sweden`
-    
-- Area of study = `Engineering`
-    
-- Max award amount = `3000 €`
-    
-
----
-
-### **Steps**
-
-1. Open **Scholarships** page.
-    
-2. Expand the filter panel.
-    
-3. Select:
-    
-    - Country: Sweden
-        
-    - Area: Engineering
-        
-    - Max award: 3000
-        
-4. Click **Apply Filters**.
-    
-
----
-
-### **Expected Results**
-
-- ER1: Results update to only include scholarships matching **all** filters.
-    
-- ER2: Non-matching entries disappear.
-    
-- ER3: If no matches, system shows **“No scholarships match your criteria”**.
-    
-
----
-
-### **Postconditions**
-
-- PC1: Filters remain until removed.
-    
-
----
-
-### **BDD Scenario – ATC-23**
-
-`Scenario: ATC-23 – Filter Scholarships (US15)   Given the user is authenticated     And scholarships exist with different eligibility, countries, and award amounts   When the user applies filters for country "Sweden"     And the user selects area "Engineering"     And the user sets max award to 3000   Then only scholarships that match all selected criteria are displayed     And if none match, the system shows "No scholarships match your criteria"`
-
----
-
----
-
-# **ATC-24 — View Course Details (US16)**
-
-**User Story:**  
-US16 – As an authenticated user, I want to view full course details so I can decide whether the course interests me.
-
-**Actor:** Authenticated user
-
----
 
 ### **Preconditions**
 
-- P1: User is authenticated.
-    
-- P2: A list of courses exists (see ATC-15).
-    
-- P3: Each course has a details page with:
-    
-    - Name, description
-        
-    - University
-        
-    - Duration, cost, language
-        
-    - Curriculum
-        
-    - Application deadlines
-        
-
----
+**P1** The user is authenticated.  
+**P2** Scholarships exist with varied attributes (country, field, award amount, deadlines).  
+**P3** The Scholarships page contains a filter panel with options like:  
+ • Country  
+ • Area of study  
+ • Max award amount  
+ • Other relevant filters
 
 ### **Steps**
 
-1. Go to **Courses** page.
+1. The user opens the **Scholarships** page.
     
-2. Click on a specific course card (e.g., “Software Engineering Master”).
+2. The user expands the **Filter** panel.
+    
+3. The user sets:  
+     • Country → Sweden  
+     • Area → Engineering  
+     • Max award → 3000
+    
+4. The user clicks **“Apply Filters”**.
     
 
----
 
 ### **Expected Results**
 
-- ER1: Detailed Course page opens.
-    
-- ER2: Page displays full information:
-    
-    - Course title
-        
-    - Full description
-        
-    - University details
-        
-    - Start date, application deadline
-        
-    - Duration, credits, cost
-        
-    - Curriculum or modules
-        
-- ER3: Page loads without errors.
-    
+**ER1** The list updates to display only scholarships matching **all** selected filters.  
+**ER2** Non-matching scholarships disappear from the list.  
+**ER3** If no scholarship matches the criteria, the system displays **“No scholarships match your criteria”**.
 
----
 
 ### **Postconditions**
 
-- PC1: No data is changed.
-    
+**PC1** Filters remain active until the user removes them or leaves the page.
+
+
+### **BDD Scenario – ATC-23: Filter Scholarships (US15)**
+
+```gherkin
+Scenario: Filter Scholarships (US15)  
+
+Given the user is authenticated 
+And scholarships exist with different eligibility, countries, and award amounts 
+
+When the user applies filters for country "Sweden" 
+And the user selects area "Engineering" 
+And the user sets max award to 3000 
+
+Then only scholarships that match all selected criteria are displayed 
+And if none match, the system shows "No scholarships match your criteria"
+```
 
 ---
 
-### **BDD Scenario – ATC-24**
+## **ATC-24 – View Course Details (US16)**
 
-`Scenario: ATC-24 – View Course Details (US16)   Given the user is authenticated     And a course with detailed information exists   When the user clicks on that course in the Courses list   Then the Course Details page is displayed     And the page shows the course name, description, university, cost, duration, and curriculum`
-
----
-
----
-
-# **ATC-25 — View University Details (US17)**
-
-**User Story:**  
-US17 – As an authenticated user, I want to view details about a university to understand its programs, location, and reputation.
-
-**Actor:** Authenticated user
-
----
-
-### **Preconditions**
-
-- P1: User is authenticated.
-    
-- P2: University list exists (ATC-18).
-    
-- P3: University details page contains:
-    
-    - Name
-        
-    - Location
-        
-    - Description
-        
-    - Programs, facilities, contact info
-        
-    - Reviews section
-        
-
----
-
-### **Steps**
-
-1. Navigate to **Universities** page.
-    
-2. Click a specific university (e.g., “University of Porto”).
-    
-
----
-
-### **Expected Results**
-
-- ER1: University details page opens.
-    
-- ER2: Page displays:
-    
-    - University name
-        
-    - City, country
-        
-    - Overview text
-        
-    - List of programs or areas
-        
-    - Facilities and contact info
-        
-- ER3: Reviews section appears (if implemented).
-    
-
----
-
-### **Postconditions**
-
-- PC1: Nothing changes on backend.
-    
-
----
-
-### **BDD Scenario – ATC-25**
-
-`Scenario: ATC-25 – View University Details (US17)   Given the user is authenticated     And universities exist in the system   When the user clicks on a university in the list   Then the University Details page is shown     And the page displays the university name, location, description, and programs`
-
----
-
----
-
-# **ATC-26 — View Scholarship Details (US18)**
-
-**User Story:**  
-US18 – As an authenticated user, I want to view full scholarship details so I can assess eligibility and deadlines.
-
-**Actor:** Authenticated user
-
----
-
-### **Preconditions**
-
-- P1: User is authenticated.
-    
-- P2: Scholarships list exists (ATC-21).
-    
-- P3: Each scholarship has detailed fields such as:
-    
-    - Eligibility
-        
-    - Award amount
-        
-    - Deadlines
-        
-    - Application requirements
-        
-
----
-
-### **Steps**
-
-1. Navigate to the Scholarships List.
-    
-2. Click on a specific scholarship.
-    
-
----
-
-### **Expected Results**
-
-- ER1: Scholarship details page opens.
-    
-- ER2: It shows:
-    
-    - Title
-        
-    - Eligibility requirements
-        
-    - Award/Aid amount
-        
-    - Deadlines
-        
-    - Application instructions
-        
-- ER3: Layout loads correctly.
-    
-
----
-
-### **Postconditions**
-
-- PC1: No data changes.
-    
-
----
-
-### **BDD Scenario – ATC-26**
-
-`Scenario: ATC-26 – View Scholarship Details (US18)   Given the user is authenticated     And scholarships with detailed information exist   When the user selects a scholarship from the list   Then the Scholarship Details page is displayed     And the page shows eligibility, deadlines, award amount, and application steps`
-
----
-
----
-
-# **ATC-27 — View Reviews on Universities (US19)**
-
-**User Story:**  
-US19 – As an authenticated user, I want to view reviews for a university so I can understand others’ experiences.
-
-**Actor:** Authenticated user
-
----
-
-### **Preconditions**
-
-- P1: User is authenticated.
-    
-- P2: University details include reviews.
-    
-- P3: Reviews already exist for at least one university.
-    
-
----
-
-### **Steps**
-
-1. Navigate to **Universities** page.
-    
-2. Click on any university that has reviews.
-    
-3. Scroll to the **Reviews** section.
-    
-
----
-
-### **Expected Results**
-
-- ER1: Reviews section loads.
-    
-- ER2: Each review shows:
-    
-    - Reviewer name (or anonymised identifier)
-        
-    - Rating (stars)
-        
-    - Review text
-        
-    - Date of review
-        
-- ER3: Reviews correspond **only** to the selected university.
-    
-- ER4: If no reviews, message “No reviews yet” is shown.
-    
-
----
-
-### **Postconditions**
-
-- PC1: No backend changes occur.
-    
-
----
-
-### **BDD Scenario – ATC-27**
-
-`Scenario: ATC-27 – View Reviews on Universities (US19)   Given the user is authenticated     And at least one university has reviews in the system   When the user opens the details page of that university     And scrolls to the Reviews section   Then the system displays all reviews associated with that university     And each review shows rating, text, author, and date`
-
----
-
-# **ATC-28 — Add Review to a University (US19)**
-
-**User Story:**  
-US19 – As an authenticated user, I want to submit a review for a university so others can benefit from my experience.
-
+**User Story:** US16 – View Course Details  
 **Actor:** Authenticated user  
-**Goal:** Submit a written review + star rating for a selected university.
+**Goal:** View full course details to decide whether the course is of interest.
+
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** A list of courses exists in the system (see ATC-15).  
+**P3** Each course has an associated details page containing:  
+ • Name and description  
+ • University  
+ • Duration, cost and language  
+ • Curriculum or modules  
+ • Application dates and deadlines
+
+### **Steps**
+
+1. The user opens the **Courses** page.
+    
+2. The user clicks on a specific course card (for example, “Software Engineering Master”).
+    
+
+
+### **Expected Results**
+
+**ER1** The Course Details page opens.  
+**ER2** The page displays full information for the selected course, including:  
+ • Course title  
+ • Full description  
+ • University details  
+ • Start date and application deadline  
+ • Duration, credits and cost  
+ • Curriculum or modules  
+**ER3** The page loads without errors.
+
+
+### **Postconditions**
+
+**PC1** No data is created, updated or deleted.
+
+
+### **BDD Scenario – ATC-24: View Course Details (US16)**
+
+```gherkin
+Scenario: View Course Details (US16)  
+
+Given the user is authenticated 
+And a course with detailed information exists 
+
+When the user clicks on that course in the Courses list 
+
+Then the Course Details page is displayed 
+And the page shows the course name, description, university, cost, duration, and curriculum
+```
 
 ---
 
-## **Preconditions**
+## **ATC-25 – View University Details (US17)**
 
-- P1: User is authenticated.
-    
-- P2: University exists and is visible in the university list.
-    
-- P3: The university's detail page has a **“Reviews”** section with:
-    
-    - Review text box
-        
-    - Star rating selector
-        
-    - “Post Review” button
-        
-
----
-
-## **Test Data (example)**
-
-- Review text: `"Great facilities, very supportive professors!"`
-    
-- Rating: `5 stars`
-    
-
----
-
-## **Steps**
-
-1. Log into Lernia.
-    
-2. Navigate to **Universities** page.
-    
-3. Select a university (e.g., “University of Porto”).
-    
-4. Scroll to the **Reviews** section.
-    
-5. Enter the review text: `"Great facilities..."`
-    
-6. Select **5 stars**.
-    
-7. Click **“Post Review”**.
-    
-
----
-
-## **Expected Results**
-
-- ER1: Review submission is accepted (no validation errors).
-    
-- ER2: The review appears **immediately** in the review list.
-    
-- ER3: Displayed review shows:
-    
-    - User’s name (or anonymised ID)
-        
-    - Rating (stars)
-        
-    - Review text
-        
-    - Creation date
-        
-- ER4: Backend successfully stores the review under that university.
-    
-- ER5: If the review fails submission, an error message appears.
-    
-
----
-
-## **Postconditions**
-
-- PC1: New review stored in the system.
-    
-- PC2: Review is visible to all authenticated users.
-    
-
----
-
-## **BDD Scenario – ATC-28**
-
-`Scenario: ATC-28 – Add Review to a University (US19)   Given the user is authenticated     And the university details page shows a Reviews section   When the user writes a review and selects a star rating     And clicks the "Post Review" button   Then the system stores the review     And the review appears immediately in the list with author, rating, text, and date`
-
----
-
-# **ATC-29 — View Favorites Section in User Profile (US20)**
-
-**User Story:**  
-US20 – As an authenticated user, I want to view my list of favorite courses so I can easily revisit them.
-
+**User Story:** US17 – View University Details  
 **Actor:** Authenticated user  
-**Goal:** Display all courses added to favorites inside the profile page.
+**Goal:** View detailed information about a university to understand its programs, location and context.
+
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** A list of universities exists (see ATC-18).  
+**P3** Each university has a details page containing:  
+ • Name  
+ • Location (city and country)  
+ • Description or overview  
+ • Programs or areas of study  
+ • Facilities and contact information  
+ • Reviews section (if implemented)
+
+
+### **Steps**
+
+1. The user opens the **Universities** page.
+    
+2. The user clicks on a specific university (for example, “University of Porto”).
+    
+
+
+### **Expected Results**
+
+**ER1** The University Details page opens successfully.  
+**ER2** The page displays:  
+ • University name  
+ • City and country  
+ • Overview or description text  
+ • List of programs or areas offered  
+ • Facilities and contact information  
+**ER3** If implemented, a reviews section is shown.
+
+
+### **Postconditions**
+
+**PC1** No backend data is changed.
+
+
+### **BDD Scenario – ATC-25: View University Details (US17)**
+
+```gherkin
+Scenario: View University Details (US17)  
+
+Given the user is authenticated And universities exist in the system 
+
+When the user clicks on a university in the list 
+
+Then the University Details page is shown 
+And the page displays the university name, location, description, and programs
+```gherkin
 
 ---
 
-## **Preconditions**
+## **ATC-26 – View Scholarship Details (US18)**
 
-- P1: User is authenticated.
-    
-- P2: User already has **at least one course** marked as favorite.
-    
-- P3: Profile page contains a **Favorites section**.
-    
-- P4: Favorites are ordered by **most recently added first**.
-    
-
----
-
-## **Steps**
-
-1. Log into Lernia.
-    
-2. Navigate to the **Profile** page.
-    
-3. Scroll to the **Favorites** section.
-    
-
----
-
-## **Expected Results**
-
-- ER1: Favorites section loads with no errors.
-    
-- ER2: Each favorite course is displayed with:
-    
-    - Course title
-        
-    - University name
-        
-    - Thumbnail or short description
-        
-- ER3: Favorites appear in **descending chronological order**.
-    
-- ER4: If user has no favorites, system shows message:
-    
-    - “You have no saved courses yet.”
-        
-
----
-
-## **Postconditions**
-
-- PC1: Profile data remains unchanged.
-    
-- PC2: Favorites list is ready for interactions (open course, remove, etc.).
-    
-
----
-
-## **BDD Scenario – ATC-29**
-
-`Scenario: ATC-29 – View Favorites in Profile (US20)   Given the user is authenticated     And the user has at least one favorite course saved   When the user navigates to their Profile page     And scrolls to the Favorites section   Then the system displays all favorite courses     And the courses are ordered with the most recently added first`
-
----
-
-# **ATC-30 — Add Course to Favorites (US20)**
-
-**User Story:**  
-US20 – As an authenticated user, I want to add a course to favorites so I can find it later easily.
-
+**User Story:** US18 – View Scholarship Details  
 **Actor:** Authenticated user  
-**Goal:** Mark a course as a favorite.
+**Goal:** View full scholarship details to evaluate eligibility and deadlines.
+
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** A list of scholarships exists (see ATC-21).  
+**P3** Each scholarship has a details page with fields such as:  
+ • Eligibility requirements  
+ • Award amount  
+ • Deadlines  
+ • Application requirements and steps
+
+
+### **Steps**
+
+1. The user opens the **Scholarships** list page.
+    
+2. The user clicks on a specific scholarship entry.
+    
+
+
+### **Expected Results**
+
+**ER1** The Scholarship Details page opens.  
+**ER2** The page displays:  
+ • Scholarship title  
+ • Eligibility requirements  
+ • Award or aid amount  
+ • Application deadlines  
+ • Application instructions or steps  
+**ER3** The layout loads correctly, without visual or technical errors.
+
+
+### **Postconditions**
+
+**PC1** No system data is modified.
+
+
+### **BDD Scenario – ATC-26: View Scholarship Details (US18)**
+
+```gherkin
+Scenario: View Scholarship Details (US18)  
+
+Given the user is authenticated 
+And scholarships with detailed information exist 
+
+When the user selects a scholarship from the list 
+
+Then the Scholarship Details page is displayed 
+And the page shows eligibility, deadlines, award amount, and application steps
+```
 
 ---
 
-## **Preconditions**
+## **ATC-27 – View Reviews on Universities (US19)**
 
-- P1: User is authenticated.
+**User Story:** US19 – View Reviews for Universities  
+**Actor:** Authenticated user  
+**Goal:** Read reviews written by other users to understand their experiences with a university.
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** At least one university in the system has reviews.  
+**P3** University details pages include a **Reviews** section.
+
+
+### **Steps**
+
+1. The user navigates to the **Universities** page.
     
-- P2: User is on a course detail page (e.g., “Data Science MSc”).
+2. The user selects a university that contains reviews.
     
-- P3: Course supports the **favorites** feature.
+3. The user scrolls to the **Reviews** section.
     
-- P4: The course has a **heart/like** button in its UI:
-    
-    - Outlined heart = not in favorites
-        
-    - Filled red heart = added to favorites
-        
+
+
+### **Expected Results**
+
+**ER1** The Reviews section loads correctly.  
+**ER2** Each review shows:  
+ • Reviewer name or anonymised ID  
+ • Star rating  
+ • Review text  
+ • Date of review  
+**ER3** Only reviews that belong to the selected university are displayed.  
+**ER4** If no reviews exist, the system displays **“No reviews yet”**.
+
+
+### **Postconditions**
+
+**PC1** No backend data is modified.
+
+
+### **BDD Scenario – ATC-27: View Reviews on Universities (US19)**
+
+```gherkin
+Scenario: View Reviews on Universities (US19)  
+
+Given the user is authenticated 
+And at least one university has reviews in the system 
+
+When the user opens the details page of that university 
+And scrolls to the Reviews section 
+
+Then the system displays all reviews associated with that university 
+And each review shows rating, text, author, and date
+```
 
 ---
 
-## **Steps**
+## **ATC-28 – Add Review to a University (US19)**
 
-1. Log into Lernia.
+**User Story:** US19 – Add Review to University  
+**Actor:** Authenticated user  
+**Goal:** Submit a star rating and review text for a selected university.
+
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** The selected university exists in the system.  
+**P3** The university details page contains a **Reviews** section with:  
+ • Text box for review  
+ • Star rating selector  
+ • “Post Review” button
+
+
+
+### **Steps**
+
+1. The user logs into Lernia.
     
-2. Open any course page from the Courses list.
+2. The user navigates to the **Universities** page.
     
-3. Locate the **outlined heart icon**.
+3. The user selects a university (e.g., “University of Porto”).
     
-4. Click the heart icon.
+4. The user scrolls to the **Reviews** section.
     
+5. The user writes the review text.
+    
+6. The user selects **5 stars**.
+    
+7. The user clicks **“Post Review”**.
+    
+
+
+### **Expected Results**
+
+**ER1** The system accepts the review submission (no validation errors).  
+**ER2** The newly submitted review appears **immediately** in the reviews list.  
+**ER3** The review displays:  
+ • Author name or anonymised ID  
+ • Star rating  
+ • Review text  
+ • Submission date  
+**ER4** The backend stores the review successfully.  
+**ER5** If submission fails, the user sees an appropriate error message.
+
+
+### **Postconditions**
+
+**PC1** The new review is stored persistently.  
+**PC2** The review becomes visible to all authenticated users.
+
+
+### **BDD Scenario – ATC-28: Add Review to a University (US19)**
+
+```gherkin
+Scenario: Add Review to a University (US19)  
+
+Given the user is authenticated 
+And the university details page shows a Reviews section When the user writes a review and selects a star rating 
+And clicks the "Post Review" button 
+
+Then the system stores the review 
+And the review appears immediately in the list with author, rating, text, and date
+```
 
 ---
 
-## **Expected Results**
+## **ATC-29 – View Favorites Section in User Profile (US20)**
 
-- ER1: The outlined heart icon becomes **filled red** instantly.
+**User Story:** US20 – View Favorites  
+**Actor:** Authenticated user  
+**Goal:** View all previously saved favorite courses inside the Profile page.
+
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** The user has at least one saved favorite course.  
+**P3** The Profile page contains a **Favorites** section.  
+**P4** Favorites are displayed in **reverse chronological order** (newest first).
+
+
+### **Steps**
+
+1. The user logs into Lernia.
     
-- ER2: A success message may appear:
+2. The user opens the **Profile** page.
     
-    - “Course added to your favorites.”
-        
-- ER3: Course is added to the user’s favorites in the backend.
+3. The user scrolls to the **Favorites** section.
     
-- ER4: Returning to the profile favorites section shows the newly added course in **first position**.
-    
-- ER5: Clicking again should remove it (toggle behaviour), but toggling is tested separately.
-    
+
+
+### **Expected Results**
+
+**ER1** The Favorites section loads correctly.  
+**ER2** Each favorite course displays at minimum:  
+ • Course title  
+ • University name  
+ • Thumbnail or short description  
+**ER3** Courses are shown with **most recently added first**.  
+**ER4** If the user has no favorites, the system displays:  
+ • “You have no saved courses yet.”
+
+
+### **Postconditions**
+
+**PC1** No profile data is changed.  
+**PC2** Favorites list remains available for further actions (open course, remove, etc.).
+
+
+### **BDD Scenario – ATC-29: View Favorites in Profile (US20)**
+
+```gherkin
+Scenario: View Favorites in Profile (US20)  
+
+Given the user is authenticated 
+And the user has at least one favorite course saved 
+
+When the user navigates to their Profile page 
+And scrolls to the Favorites section 
+
+Then the system displays all favorite courses 
+And the courses are ordered with the most recently added first
+```
+
 
 ---
 
-## **Postconditions**
+## **ATC-30 – Add Course to Favorites (US20)**
 
-- PC1: The course is now stored in the user’s favorites list.
+**User Story:** US20 – Add Course to Favorites  
+**Actor:** Authenticated user  
+**Goal:** Add a selected course to the user’s favorites list.
+
+### **Preconditions**
+
+**P1** The user is authenticated.  
+**P2** The user is viewing a valid course details page (e.g., _Data Science MSc_).  
+**P3** The course supports the **Favorites** feature.  
+**P4** The UI displays a heart icon representing favorite status:  
+ • Outlined heart → course is **not** in favorites  
+ • Filled heart → course **is** in favorites
+
+
+### **Steps**
+
+1. The user logs into Lernia.
+    
+2. The user opens any course details page.
+    
+3. The user locates the **outlined heart icon**.
+    
+4. The user clicks the heart icon.
     
 
+
+### **Expected Results**
+
+**ER1** The outlined heart becomes a **filled red heart** immediately.  
+**ER2** A success message may appear, such as: “Course added to your favorites.”  
+**ER3** The course is added to the user’s favorites in the backend.  
+**ER4** The course appears as the **first item** in the Favorites section of the Profile page.  
+**ER5** The button supports toggle behaviour, but removal is tested separately.
+
+
+### **Postconditions**
+
+**PC1** The course is stored in the user’s list of favorites.
+
+
+### **BDD Scenario – ATC-30: Add Course to Favorites (US20)**
+
+```gherkin
+Scenario: Add Course to Favorites (US20)  
+
+Given the user is authenticated 
+And the user is viewing a course details page 
+
+When the user clicks the outlined heart icon 
+
+Then the icon becomes filled 
+And the course is added to the user's favorites list 
+And the course appears first in the Favorites section of the Profile page
+```
+
 ---
 
-## **BDD Scenario – ATC-30**
+# 3. Admin
 
-`Scenario: ATC-30 – Add Course to Favorites (US20)   Given the user is authenticated     And the user is viewing a course details page   When the user clicks the outlined heart icon   Then the icon becomes filled     And the course is added to the user's favorites list     And the course appears first in the Favorites section of the Profile page`
+## **ATC-31 – Manage Users (ADM01)**
 
----
-
-# 👤 Admin Acceptance Tests
-
-## ATC-31 – Manage Users (ADM01)
-
-**User Story:**  
-ADM01 – As an Admin, I want to manage users (list, search, block/unblock, delete) so I can ensure safe and correct platform usage.
-
+**User Story:** ADM01 – Manage Users  
 **Actor:** Admin  
-**Goal:** View and manage the list of users (status, basic info, actions).
+**Goal:** View, search, block/unblock and delete user accounts.
+
+
+### **Preconditions**
+
+**P1** An Admin account exists and is authenticated.  
+**P2** At least one regular user exists in the system.  
+**P3** The Admin panel includes a **Users Management** section with:  
+ • Users list/table  
+ • Search and filter inputs  
+ • Actions: **Block**, **Unblock**, **Delete**
+
+
+### **Steps**
+
+1. The admin logs into Lernia.
+    
+2. The admin navigates to **Admin → Users Management**.
+    
+3. The list of users loads.
+    
+4. The admin searches for a specific user (e.g., `student.demo@lernia.com`).
+    
+5. The admin selects that user and clicks **“Block”**.
+    
+6. The admin confirms the block action.
+    
+7. The admin refreshes the list to verify status.
+    
+8. The admin clicks **“Unblock”** for the same user and confirms.
+    
+9. Optionally, the admin deletes a test user by selecting **“Delete”** and confirming.
+    
+
+
+### **Expected Results**
+
+**ER1** The users list shows:  
+ • Name  
+ • Email  
+ • Role (USER / ADMIN)  
+ • Status (ACTIVE / BLOCKED)  
+**ER2** Search filters the list accurately.  
+**ER3** After clicking **Block**:  
+ • Status updates to **BLOCKED**  
+ • Blocked user cannot log in  
+**ER4** After clicking **Unblock**:  
+ • Status returns to **ACTIVE**  
+ • User can log in again  
+**ER5** After deletion:  
+ • User disappears from the list  
+ • User cannot authenticate anymore
+
+
+### **Postconditions**
+
+**PC1** User records reflect all performed actions.  
+**PC2** Admin audit logs (if implemented) record the actions.
+
+
+### **BDD Scenario – ATC-31: Manage Users (ADM01)**
+
+```gherkin
+Scenario: Manage Users (ADM01)  
+
+Given an admin is authenticated 
+
+And there are existing user accounts in the system 
+
+When the admin searches for a specific user 
+And blocks that user 
+
+Then the user status becomes BLOCKED 
+And the user can no longer log in  
+
+When the admin unblocks the same user 
+
+Then the user status becomes ACTIVE again  
+
+When the admin deletes a test user 
+
+Then that user no longer appears in the users list 
+And that user cannot authenticate anymore
+```
 
 ---
 
-### Preconditions
+## **ATC-32 – Reset User Password (ADM02)**
 
-- P1: An **Admin** account exists and is authenticated.
-    
-- P2: There is at least one **regular user** in the system.
-    
-- P3: Admin has access to an **“Admin / Users Management”** page or section containing:
-    
-    - Users table or list
-        
-    - Search/filter inputs (e.g. by name, email, role, status)
-        
-    - Actions like **Block / Unblock** and **Delete user**
-        
-
----
-
-### Steps
-
-1. Log into Lernia as an **Admin**.
-    
-2. Navigate to the **Admin → Users Management** page.
-    
-3. Observe the list of users displayed.
-    
-4. Use the search bar to search for a specific user by email or name (e.g. `student.demo@lernia.com`).
-    
-5. Select a user and click **“Block”**.
-    
-6. Confirm the block action in the confirmation dialog.
-    
-7. Refresh or revisit the users page.
-    
-8. Select the same user and click **“Unblock”**.
-    
-9. Confirm the unblock action.
-    
-10. Optionally, select a test user and click **“Delete”**, then confirm.
-    
-
----
-
-### Expected Results
-
-- ER1: Users list loads with:
-    
-    - Name
-        
-    - Email
-        
-    - Role (e.g. USER, ADMIN)
-        
-    - Status (e.g. ACTIVE, BLOCKED)
-        
-- ER2: Search filters the list correctly by the given criteria.
-    
-- ER3: After clicking **“Block”**:
-    
-    - The user’s status changes to **BLOCKED**.
-        
-    - Blocked user can no longer log in (if they try).
-        
-- ER4: After clicking **“Unblock”**:
-    
-    - Status returns to **ACTIVE**.
-        
-    - User can log in again.
-        
-- ER5: After deleting a test user:
-    
-    - That user no longer appears in the users list.
-        
-    - Further attempts to log in with that user fail.
-        
-
----
-
-### Postconditions
-
-- PC1: User records reflect any performed actions (blocked, unblocked, deleted).
-    
-- PC2: Admin audit logs (if implemented) obtain entries for each action.
-    
-
----
-
-### BDD Scenario – ATC-31
-
-`Scenario: ATC-31 – Admin manages users (ADM01)   Given an admin is authenticated     And there are existing user accounts in the system   When the admin searches for a specific user     And blocks that user   Then the user status becomes BLOCKED     And the user can no longer log in    When the admin unblocks the same user   Then the user status becomes ACTIVE again    When the admin deletes a test user   Then that user no longer appears in the users list     And that user cannot authenticate anymore`
-
----
-
-## ATC-32 – Reset User Password (ADM02)
-
-**User Story:**  
-ADM02 – As an Admin, I want to reset a user’s password so I can help them regain access if they are unable to log in.
-
+**User Story:** ADM02 – Reset User Password  
 **Actor:** Admin  
-**Goal:** Trigger a password reset or directly set a temporary password for a user.
+**Goal:** Trigger a password reset procedure or assign a temporary password to a user.
+
+
+### **Preconditions**
+
+**P1** The admin is authenticated.  
+**P2** A user exists with a valid email.  
+**P3** The Admin interface includes a **Reset Password** action.  
+**P4** Email sending is enabled **or** a temporary password mechanism exists.
+
+
+### **Steps**
+
+1. The admin logs into Lernia.
+    
+2. The admin navigates to **Admin → Users Management**.
+    
+3. The admin searches for `forgot.user@lernia.com`.
+    
+4. The admin selects **“Reset password”** or **“Send reset link”**.
+    
+5. The admin confirms the action.
+    
+6. The system:  
+     • Sends a reset link via email  
+     **OR**  
+     • Generates a temporary password and shows it to the admin
+    
+
+
+### **Expected Results**
+
+**ER1** The system accepts the reset request without error.  
+**ER2** A reset token or temporary password is generated.  
+**ER3** If email-based:  
+ • The user receives a secure reset link  
+**ER4** If temporary password-based:  
+ • The admin is shown a generated password  
+ • Instructions indicate the user must reset it after logging in  
+**ER5** The user’s old password becomes invalid.
+
+
+### **Postconditions**
+
+**PC1** The user's credentials are updated appropriately.  
+**PC2** User can regain access through the reset flow.
+
+
+### **BDD Scenario – ATC-32: Reset User Password (ADM02)**
+
+```gherkin
+Scenario: Reset User Password (ADM02)  
+
+Given an admin is authenticated 
+And a user with email "forgot.user@lernia.com" exists 
+
+When the admin triggers a "Reset password" action for that user 
+
+Then the system generates a reset token or temporary password 
+And a reset email is sent or a temporary password is shown to the admin 
+And the user's old password can no longer be used to log in
+```
 
 ---
 
-### Preconditions
 
-- P1: Admin is authenticated.
-    
-- P2: At least one user account exists with a valid email.
-    
-- P3: Admin UI provides:
-    
-    - A way to locate a specific user
-        
-    - An action **“Reset password”** (or equivalent)
-        
-- P4: Email sending is configured, or password reset token mechanism exists.
-    
+## **ATC-33 – Manage Universities (ADM03)**
 
----
-
-### Test Data (example)
-
-- Target user email: `forgot.user@lernia.com`
-    
-
----
-
-### Steps
-
-1. Log into Lernia as **Admin**.
-    
-2. Navigate to **Admin → Users Management**.
-    
-3. Search for `forgot.user@lernia.com`.
-    
-4. Click on **“Reset password”** / **“Send reset link”** for that user.
-    
-5. Confirm the reset action.
-    
-6. Check the expected behaviour:
-    
-    - EITHER:
-        
-        - User receives email with reset link (if testing with real email/dev mailbox),
-            
-    - OR:
-        
-        - A temporary password is generated and shown to the admin.
-            
-
----
-
-### Expected Results
-
-- ER1: System accepts the reset request without errors.
-    
-- ER2: A reset token OR new temporary password is generated.
-    
-- ER3: If email-based:
-    
-    - A reset email is sent to `forgot.user@lernia.com` containing a secure link.
-        
-- ER4: If temp password-based:
-    
-    - Admin sees a temporary password in the UI with a message like  
-        “Share this temporary password with the user so they can log in and update their password.”
-        
-- ER5: Old password is invalidated after reset (user must use the new link/temp password).
-    
-
----
-
-### Postconditions
-
-- PC1: User’s credential state is updated to reflect reset.
-    
-- PC2: User can regain access by following the reset flow.
-    
-
----
-
-### BDD Scenario – ATC-32
-
-`Scenario: ATC-32 – Admin resets a user's password (ADM02)   Given an admin is authenticated     And a user with email "forgot.user@lernia.com" exists   When the admin triggers a "Reset password" action for that user   Then the system generates a reset token or temporary password     And a reset email is sent or a temporary password is shown to the admin     And the user's old password can no longer be used to log in`
-
----
-
-## ATC-33 – Manage Universities (ADM03)
-
-**User Story:**  
-ADM03 – As an Admin, I want to manage universities (create, update, deactivate) so I can keep the information accurate and up to date.
-
+**User Story:** ADM03 – Manage Universities  
 **Actor:** Admin  
-**Goal:** Create, edit and deactivate universities visible in search and filters.
+**Goal:** Create, edit and deactivate universities so the platform maintains accurate and up-to-date information.
 
----
 
-### Preconditions
+### **Preconditions**
 
-- P1: Admin is authenticated.
-    
-- P2: Admin has access to **Admin → Universities Management**.
-    
-- P3: Universities table/page shows:
-    
-    - Name
-        
-    - Country / City
-        
-    - Status (ACTIVE / INACTIVE)
-        
-    - Actions (Edit, Deactivate, Create New)
-        
+**P1** The admin is authenticated.  
+**P2** The admin has access to **Admin → Universities Management**.  
+**P3** The Universities Management page displays:  
+ • University name  
+ • Country / City  
+ • Status (ACTIVE / INACTIVE)  
+ • Actions (Edit, Deactivate, Create New)
 
----
 
-### Steps
+### **Steps**
 
 1. Log in as Admin.
     
@@ -2319,16 +2112,12 @@ ADM03 – As an Admin, I want to manage universities (create, update, deactivate
     
 3. Click **“Create new university”**.
     
-4. Fill in fields:
+4. Fill the form with:  
+     • Name → `Test International University`  
+     • City → `Test City`  
+     • Country → `Testland`  
+     • Description → `Demo university for testing.`
     
-    - Name: `Test International University`
-        
-    - City: `Test City`
-        
-    - Country: `Testland`
-        
-    - Description: `Demo university for testing.`
-        
 5. Save the new university.
     
 6. Return to the list and search for `Test International University`.
@@ -2337,219 +2126,157 @@ ADM03 – As an Admin, I want to manage universities (create, update, deactivate
     
 8. Save changes.
     
-9. Click **“Deactivate”** (or “Archive”) for that university.
+9. Click **“Deactivate”** (or "Archive") for that university.
     
-10. Try to find it from the public **Universities** page (user side).
+10. Attempt to find the university from the public **Universities** page as a regular user.
     
+
+
+### **Expected Results**
+
+**ER1** The new university appears in the Admin list.  
+**ER2** Editing reflects updated fields in both the Admin view and the public view.  
+**ER3** After deactivation:  
+ • University status becomes **INACTIVE**  
+ • University no longer appears in public results or filters  
+**ER4** If reactivation exists and is used:  
+ • University becomes visible again publicly.
+
+
+### **Postconditions**
+
+**PC1** The test university exists in the database, likely in INACTIVE state.  
+**PC2** Public pages respect ACTIVE/INACTIVE status rules.
+
+
+### **BDD Scenario – ATC-33: Manage Universities (ADM03)**
+
+```gherkin
+Scenario: Manage Universities (ADM03)  
+
+Given an admin is authenticated 
+And the admin is on the Universities Management page 
+
+When the admin creates a new university with valid data 
+
+Then the new university appears in the admin universities list  
+
+When the admin edits that university's details 
+
+Then the updated data is visible in both admin and public views  
+
+When the admin deactivates that university 
+
+Then the university status becomes INACTIVE 
+And the university no longer appears in public university searches
+```
 
 ---
 
-### Expected Results
+## **ATC-34 – Manage Courses (ADM04)**
 
-- ER1: New university is created and visible in the Admin list.
-    
-- ER2: Editing updates the fields correctly:
-    
-    - Updated description appears in admin and public view.
-        
-- ER3: After deactivation:
-    
-    - Status in admin list becomes **INACTIVE**.
-        
-    - University no longer appears in public filters/search results for regular users.
-        
-- ER4: If reactivation is supported and used (optional):
-    
-    - University becomes visible again to users.
-        
-
----
-
-### Postconditions
-
-- PC1: Test university exists in the database, possibly in INACTIVE state after the scenario.
-    
-- PC2: Public pages respect the ACTIVE/INACTIVE status.
-    
-
----
-
-### BDD Scenario – ATC-33
-
-`Scenario: ATC-33 – Admin manages universities (ADM03)   Given an admin is authenticated     And the admin is on the Universities Management page   When the admin creates a new university with valid data   Then the new university appears in the admin universities list    When the admin edits that university's details   Then the updated data is visible in both admin and public views    When the admin deactivates that university   Then the university status becomes INACTIVE     And the university no longer appears in public university searches`
-
----
-
-## ATC-34 – Manage Courses (ADM04)
-
-**User Story:**  
-ADM04 – As an Admin, I want to manage courses (create, update, configure filters and metadata) so that the catalogue remains correct and searchable.
-
+**User Story:** ADM04 – Manage Courses  
 **Actor:** Admin  
-**Goal:** Create, edit and manage course metadata linked to universities.
+**Goal:** Create, edit and maintain course metadata associated with universities.
 
----
 
-### Preconditions
+### **Preconditions**
 
-- P1: Admin is authenticated.
-    
-- P2: At least one **university** already exists to attach courses to.
-    
-- P3: Admin can access **Admin → Courses Management**.
-    
-- P4: UI supports:
-    
-    - Creating a course
-        
-    - Editing course details
-        
-    - Defining attributes like cost, duration, language, course type, remote/presential
-        
+**P1** The admin is authenticated.  
+**P2** At least one university exists to associate a course with.  
+**P3** The admin can access **Admin → Courses Management**.  
+**P4** The UI supports:  
+ • Creating courses  
+ • Editing course details  
+ • Setting cost, duration, language, course type, remote/presential options
 
----
 
-### Test Data (example)
-
-- Course name: `MSc in Applied Data Science`
-    
-- University: `Test International University`
-    
-- Type: `MASTER`
-    
-- Cost: `8000`
-    
-- Duration: `24 months`
-    
-- Language: `English`
-    
-- Remote: `true`
-    
-
----
-
-### Steps
+### **Steps**
 
 1. Log in as Admin.
     
-2. Go to **Admin → Courses**.
+2. Navigate to **Admin → Courses**.
     
 3. Click **“Create new course”**.
     
-4. Fill all mandatory fields with the test data above.
+4. Fill in all mandatory fields.
     
-5. Select `Test International University` as the associated university.
+5. Associate the course with `Test International University`.
     
 6. Save the course.
     
-7. Search for `MSc in Applied Data Science` in the admin courses list.
+7. Search for `MSc in Applied Data Science` in the Admin list.
     
-8. Open the course and update:
+8. Open the course and update:  
+     • Cost → `9000`  
+     • Duration → `18 months`
     
-    - Cost to `9000`
-        
-    - Duration to `18 months`
-        
 9. Save changes.
     
-10. As a regular authenticated user (or using another browser), go to **Courses** page and search for that course by name and filters (e.g. language = English, type = Master).
+10. As a regular authenticated user (or another browser), open the **Courses** page and verify that the course is searchable by name and filters (type = Master, language = English, etc.).
     
+
+### **Expected Results**
+
+**ER1** The course appears in the Admin list and is correctly linked to the selected university.  
+**ER2** Updated fields are reflected both in Admin view and in public course details.  
+**ER3** The course is discoverable via:  
+ • Name search  
+ • Filters such as type, language, cost, remote  
+ • University association  
+**ER4** If a course is deactivated (optional action):  
+ • It remains visible to Admin  
+ • It disappears from the public course catalogue
+
+
+### **Postconditions**
+
+**PC1** The course is persisted in the database and linked to a valid university.  
+**PC2** Changes affect user-side search, filtering, and details pages.
+
+
+### **BDD Scenario – ATC-34: Manage Courses (ADM04)**
+
+```gherkin
+Scenario: Manage Courses (ADM04)  
+
+Given an admin is authenticated 
+And at least one university exists 
+
+When the admin creates a new course with valid data 
+
+Then the course appears in the admin course list 
+And it is associated with the selected university  
+
+When the admin updates the course cost and duration 
+
+Then the new values are visible in the course details 
+And the course can be found using the appropriate filters in the public Courses page
+```
 
 ---
 
-### Expected Results
+## **ATC-35 – Manage Scholarships (ADM05)**
 
-- ER1: New course appears in the admin list and is correctly linked to the specified university.
-    
-- ER2: Edited fields (cost, duration) are updated and reflected in:
-    
-    - Admin view
-        
-    - Public **Courses** page and filters
-        
-- ER3: Course is searchable by:
-    
-    - Name
-        
-    - Type (Master)
-        
-    - Language (English)
-        
-    - University
-        
-- ER4: If a course is “deactivated” or “hidden” (optional action) it should:
-    
-    - Remain visible in Admin
-        
-    - Disappear from public catalogue.
-        
-
----
-
-### Postconditions
-
-- PC1: Course is persisted and linked to a valid university.
-    
-- PC2: Any changes influence the behaviour of user-side filters and details.
-    
-
----
-
-### BDD Scenario – ATC-34
-
-`Scenario: ATC-34 – Admin manages courses (ADM04)   Given an admin is authenticated     And at least one university exists   When the admin creates a new course with valid data   Then the course appears in the admin course list     And it is associated with the selected university    When the admin updates the course cost and duration   Then the new values are visible in the course details     And the course can be found using the appropriate filters in the public Courses page`
-
----
-
-## ATC-35 – Manage Scholarships (ADM05)
-
-**User Story:**  
-ADM05 – As an Admin, I want to manage scholarships so I can help users find financial support opportunities.
-
+**User Story:** ADM05 – Manage Scholarships  
 **Actor:** Admin  
-**Goal:** Create, edit and manage scholarships, including eligibility and deadlines.
+**Goal:** Create, edit and maintain scholarships, including eligibility and deadlines.
 
----
 
-### Preconditions
+### **Preconditions**
 
-- P1: Admin is authenticated.
-    
-- P2: Admin can access **Admin → Scholarships Management**.
-    
-- P3: Scholarships entity has fields such as:
-    
-    - Name
-        
-    - Sponsor / Provider
-        
-    - Eligible countries/programmes
-        
-    - Amount / type
-        
-    - Application deadline
-        
-    - Link or contact
-        
+**P1** The admin is authenticated.  
+**P2** The admin can access **Admin → Scholarships Management**.  
+**P3** Scholarships include structured fields such as:  
+ • Name  
+ • Provider  
+ • Eligible countries or programmes  
+ • Amount or funding type  
+ • Application deadline  
+ • External link or contact info
 
----
 
-### Test Data (example)
-
-- Name: `Global STEM Excellence Scholarship`
-    
-- Provider: `Lernia Foundation`
-    
-- Eligible countries: `Portugal, Spain, Sweden`
-    
-- Amount: `Full tuition`
-    
-- Deadline: `2026-01-31`
-    
-
----
-
-### Steps
+### **Steps**
 
 1. Log in as Admin.
     
@@ -2557,394 +2284,312 @@ ADM05 – As an Admin, I want to manage scholarships so I can help users find fi
     
 3. Click **“Create new scholarship”**.
     
-4. Fill in the fields using the test data above.
+4. Fill in all fields.
     
-5. Save the scholarship.
+5. Save.
     
-6. Search for `Global STEM Excellence Scholarship` in the admin scholarships list.
+6. Search for `Global STEM Excellence Scholarship` in the Admin list.
     
-7. Open the scholarship and modify the deadline to `2026-03-31`.
+7. Open it and update the deadline to `2026-03-31`.
     
-8. Save the changes.
+8. Save changes.
     
-9. As an authenticated user, open **Scholarships** page and search/filter to find this record.
+9. As an authenticated user, open the **Scholarships** page and verify the scholarship appears and can be found using filters.
     
+
+
+### **Expected Results**
+
+**ER1** The scholarship appears in the Admin list after creation.  
+**ER2** Edited fields (e.g., deadline) update correctly in both Admin and public details.  
+**ER3** The scholarship appears in the public Scholarships page and can be filtered appropriately (country, area, deadline, etc.).  
+**ER4** If a scholarship is deactivated/archived (optional):  
+ • It remains visible to Admin  
+ • It disappears from the public catalogue
+
+
+### **Postconditions**
+
+**PC1** Scholarship data is stored and available for filtering and display on the user side.  
+**PC2** Admin maintains a correct and searchable list of scholarship opportunities.
+
+
+### **BDD Scenario – ATC-35: Manage Scholarships (ADM05)**
+
+```gherkin
+Scenario: Manage Scholarships (ADM05)  
+
+Given an admin is authenticated 
+And the admin is on the Scholarships Management page 
+
+When the admin creates a new scholarship with valid data 
+
+Then the scholarship appears in the admin scholarships list  
+
+When the admin updates the scholarship deadline 
+
+Then the new deadline is visible in the scholarship details 
+And the scholarship can be found in the public Scholarships page using the appropriate filters
+```
 
 ---
 
-### Expected Results
+## **ATC-36 – View Analytics Dashboard (ADM06)**
 
-- ER1: New scholarship appears in the admin list after creation.
-    
-- ER2: Edited fields (deadline etc.) are updated and shown correctly in:
-    
-    - Admin details
-        
-    - Public scholarship details page
-        
-- ER3: The new scholarship is:
-    
-    - Visible in the scholarships listing
-        
-    - Filterable by criteria like country, study area, and deadlines (as implemented).
-        
-- ER4: If scholarship is deactivated/archived:
-    
-    - It must not appear in the public list but remains visible to Admin.
-        
-
----
-
-### Postconditions
-
-- PC1: Scholarship data is stored and used in the search and filter logic for users.
-    
-- PC2: Admin can maintain an up-to-date catalogue of opportunities.
-    
-
----
-
-### BDD Scenario – ATC-35
-
-`Scenario: ATC-35 – Admin manages scholarships (ADM05)   Given an admin is authenticated     And the admin is on the Scholarships Management page   When the admin creates a new scholarship with valid data   Then the scholarship appears in the admin scholarships list    When the admin updates the scholarship deadline   Then the new deadline is visible in the scholarship details     And the scholarship can be found in the public Scholarships page using the appropriate filters`
-
----
-
-## ATC-36 – View Analytics Dashboard (ADM06*)
-
-**User Story:**  
-ADM06 – As an Admin, I want to view an analytics dashboard so I can monitor platform usage and key KPIs (users, favorites, reviews, etc.).
-
+**User Story:** ADM06 – As an Admin, I want to view an analytics dashboard so I can monitor platform usage and key KPIs (users, favourites, reviews, etc.).  
 **Actor:** Admin  
-**Goal:** Get an overview of platform metrics via a dashboard.
+**Goal:** Obtain an overview of platform metrics via a dashboard.
+
+
+### **Preconditions**
+
+**P1** The admin is authenticated.  
+**P2** The Analytics Dashboard feature is implemented and reachable via **Admin → Analytics** (or similar).  
+**P3** The system contains usage data, such as:  
+ • Registered users  
+ • Courses and universities  
+ • Favourites, reviews or login activity
+
+
+### **Steps**
+
+1. The admin logs into Lernia.
+    
+2. The admin navigates to **Admin → Analytics**.
+    
+3. The admin waits for the dashboard to load.
+    
+4. The admin reviews the key metrics widgets, such as:  
+     • Total registered users  
+     • Number of active users (recent logins)  
+     • Number of courses, universities and scholarships  
+     • Number of reviews and favourites
+    
+5. If available, the admin interacts with filters:  
+     • Changes date range (e.g., last 7 days, last 30 days)  
+     • Filters by country or study area, if supported
+    
+
+
+### **Expected Results**
+
+**ER1** The analytics dashboard loads without errors.  
+**ER2** The default view presents aggregated statistics (totals) for the platform.  
+**ER3** Adjusting filters (date range, category, etc.) updates charts and KPIs accordingly.  
+**ER4** Data is internally consistent, for example:  
+ • Total users shown match the count in Users Management  
+ • Course counts match those in Courses Management  
+**ER5** If no data exists for a given metric, the dashboard shows zero values or “No data” instead of errors.
+
+
+### **Postconditions**
+
+**PC1** No data is changed by viewing analytics.  
+**PC2** The admin obtains a clear and reliable overview of platform usage.
+
+
+### **BDD Scenario – ATC-36: View Analytics Dashboard (ADM06)**
+
+```gherkin
+Scenario: Admin views analytics dashboard (ADM06)  
+
+Given an admin is authenticated And there is existing usage data in the system 
+
+When the admin opens the Analytics Dashboard page 
+
+Then the dashboard displays key metrics such as total users, courses, and scholarships  
+
+When the admin changes the date range or other filters 
+
+Then the charts and KPIs update accordingly 
+And the values are consistent with the underlying data in the system
+```
 
 ---
 
-### Preconditions
+# 4. Premium User
 
-- P1: Admin is authenticated.
-    
-- P2: Analytics Dashboard feature is implemented and reachable via **Admin → Analytics** or similar.
-    
-- P3: The system has at least some usage data:
-    
-    - Registered users
-        
-    - Courses and universities
-        
-    - Some favorites, reviews, or logins
-        
+## **ATC-37 – Access Premium Features (PREM01)**
 
----
-
-### Steps
-
-1. Log in as Admin.
-    
-2. Navigate to **Admin → Analytics**.
-    
-3. Wait for the dashboard to load.
-    
-4. Observe the key metrics widgets, such as:
-    
-    - Total number of registered users.
-        
-    - Number of active users (recent logins).
-        
-    - Number of courses, universities, scholarships.
-        
-    - Number of reviews and favorites.
-        
-5. Interact with filters if available:
-    
-    - Change date range (e.g. last 7 days, last 30 days).
-        
-    - Filter by country or study area if supported.
-        
-
----
-
-### Expected Results
-
-- ER1: Analytics dashboard loads without errors.
-    
-- ER2: Default view shows aggregated statistics (e.g. totals) for the whole system.
-    
-- ER3: Changing any filter (date range, category) updates charts and numbers accordingly.
-    
-- ER4: Data is internally consistent:
-    
-    - Total users in analytics matches the count in the Users Management page.
-        
-    - Course counts match those in Courses Management.
-        
-- ER5: If no data exists for some metric, dashboard displays:
-    
-    - Zero values or “No data” messages instead of errors.
-        
-
----
-
-### Postconditions
-
-- PC1: No data is modified by simply viewing analytics.
-    
-- PC2: Admin gains a clear and reliable overview of platform usage.
-    
-
----
-
-### BDD Scenario – ATC-36
-
-`Scenario: ATC-36 – Admin views analytics dashboard (ADM06)   Given an admin is authenticated     And there is existing usage data in the system   When the admin opens the Analytics Dashboard page   Then the dashboard displays key metrics such as total users, courses, and scholarships    When the admin changes the date range or other filters   Then the charts and KPIs update accordingly     And the values are consistent with the underlying data in the system`
-
----
-
-## 💎 Premium User Acceptance Tests
-
-### ATC-37 – Access Premium Features (PREM01)
-
-**User Story:**  
-PREM01 – As a **Premium user**, I want to access premium-only features so that I can get extra value (advanced filters, personalised recommendations, priority support, etc.).
-
+**User Story:** PREM01 – As a Premium user, I want to access premium-only features so that I can get extra value (advanced filters, personalised recommendations, priority support, etc.).  
 **Actor:** Premium user  
-**Goal:** Confirm that premium features are available only to users with an active premium subscription.
+**Goal:** Ensure premium features are accessible only to users with an active premium subscription.
 
----
 
-#### Preconditions
+### **Preconditions**
 
-- P1: A **premium subscription** model is active in the platform.
-    
-- P2: A test user exists with:
-    
-    - Account: `premium.user@lernia.com`
-        
-    - Role/flag: `isPremium = true` or `plan = PREMIUM`
-        
-- P3: There are **visible premium features**, for example:
-    
-    - Advanced course filters (e.g. “only top-ranked universities”, “ROI ranking”, “scholarship match”)
-        
-    - Personalized recommendations section (“Recommended for you”)
-        
-    - Priority support chat or a “Premium Support” contact option
-        
-- P4: There is at least one **non-premium** user to contrast behaviour (e.g. `basic.user@lernia.com`).
-    
+**P1** A premium subscription model is active in the platform.  
+**P2** A test user exists with:  
+ • Account: `premium.user@lernia.com`  
+ • Status: `isPremium = true` or `plan = PREMIUM`  
+**P3** The system exposes visible premium features, for example:  
+ • Advanced course filters (top-ranked universities, ROI ranking, scholarship match)  
+ • Personalised recommendations (“Recommended for you”)  
+ • Premium support area or “Premium Support” contact option  
+**P4** At least one non-premium user exists (e.g., `basic.user@lernia.com`) for comparison.
 
----
 
-#### Steps
+### **Steps**
 
 1. Log out of any existing session.
     
-2. Log in as the **premium user**:
+2. Log in as the **premium user**:  
+     • Email: `premium.user@lernia.com`  
+     • Password: valid premium password
     
-    - Email: `premium.user@lernia.com`
-        
-    - Password: valid premium password.
-        
 3. Navigate to the main **Explore/Courses** page.
     
-4. Locate the **premium-only elements**, for example:
+4. Locate premium-only elements such as:  
+     • Advanced filters section  
+     • Premium badges or labels
     
-    - “Advanced filters” section.
-        
-    - Badge or label indicating “Premium”.
-        
-5. Use at least one premium feature, for example:
+5. Use at least one premium feature, for example:  
+     • Apply an advanced filter like “Scholarships matched to my profile”  
+     • View a personalised recommendations list
     
-    - Apply an advanced filter like “Scholarships matched to my profile”.
-        
-    - View a personalised recommendation list.
-        
-6. Navigate to another premium area, such as:
+6. Navigate to another premium area, such as a **Premium Dashboard** or **Premium Support**.
     
-    - “Premium Dashboard”
-        
-    - “Premium Support”
-        
 7. Log out.
     
 8. Log in as a **non-premium** user: `basic.user@lernia.com`.
     
-9. Navigate to the same areas (Explore/Courses, support).
+9. Navigate to the same pages (Explore/Courses, support).
     
-10. Check whether the premium features are:
+10. Verify whether premium features are hidden or disabled with an “Upgrade to Premium” prompt.
     
-    - Hidden, or
-        
-    - Disabled with an “Upgrade to Premium” message.
-        
+
+
+### **Expected Results**
+
+**ER1** When logged in as a premium user, premium UI elements are visible (advanced filters, premium sections, badges).  
+**ER2** Premium functionality works correctly and returns valid results (refined listings, recommendations, etc.).  
+**ER3** When logged in as a non-premium user:  
+ • Premium-only features are not usable  
+ • They are either hidden or shown with an “Upgrade to Premium” call-to-action  
+**ER4** Backend access control is enforced:  
+ • Premium-only API endpoints return an error (e.g., 403 Forbidden) for non-premium users.
+
+
+### **Postconditions**
+
+**PC1** Premium user retains their premium status.  
+**PC2** No data is corrupted; only access control is exercised.  
+**PC3** The difference between premium and non-premium experience is clear.
+
+
+### **BDD Scenario – ATC-37: Access Premium Features (PREM01)**
+
+```gherkin
+Scenario: Premium user accesses premium-only features (PREM01)  
+
+Given a user with an active premium subscription exists 
+And the user is authenticated as "premium.user@lernia.com" 
+
+When the user navigates to the Courses or Explore page 
+
+Then premium-only UI elements such as advanced filters or recommendations are visible 
+And the user can use these premium features successfully  
+
+When the user logs out 
+And logs in as a non-premium user "basic.user@lernia.com" 
+And navigates to the same pages 
+
+Then premium-only features are not usable 
+And the user either does not see them or sees an "Upgrade to Premium" prompt
+```
 
 ---
 
-#### Expected Results
+## **ATC-38 – Cancel Premium Subscription (PREM02)**
 
-- ER1: When logged in as **premium user**:
-    
-    - Premium UI elements are **visible** (e.g., advanced filters, badges, premium sections).
-        
-- ER2: Using premium functionality:
-    
-    - Works without error.
-        
-    - Returns valid results (e.g. refined course listings, personalised recommendations).
-        
-- ER3: When logged in as **non-premium user**:
-    
-    - Premium-only features are **not directly usable**:
-        
-        - Either not visible at all, **or**
-            
-        - Shown but disabled, with an “Upgrade” CTA.
-            
-- ER4: Access control is enforced on the backend:
-    
-    - If a non-premium user attempts to call a premium-only API, the response is an error (e.g. 403 Forbidden or equivalent business error).
-        
-
----
-
-#### Postconditions
-
-- PC1: The premium user’s subscription status remains unchanged (still premium).
-    
-- PC2: No data is corrupted; only feature access is checked.
-    
-- PC3: The behaviour clearly differentiates **premium vs non-premium** experience.
-    
-
----
-
-#### BDD Scenario – ATC-37
-
-`Scenario: ATC-37 – Premium user accesses premium-only features (PREM01)   Given a user with an active premium subscription exists     And the user is authenticated as "premium.user@lernia.com"   When the user navigates to the Courses or Explore page   Then premium-only UI elements such as advanced filters or recommendations are visible     And the user can use these premium features successfully    When the user logs out     And logs in as a non-premium user "basic.user@lernia.com"     And navigates to the same pages   Then premium-only features are not usable     And the user either does not see them or sees an "Upgrade to Premium" prompt`
-
----
-
-### ATC-38 – Cancel Premium Subscription (PREM02)
-
-**User Story:**  
-PREM02 – As a **Premium user**, I want to cancel my premium subscription so that I can go back to the free plan without unexpected charges.
-
+**User Story:** PREM02 – As a Premium user, I want to cancel my premium subscription so that I can return to the free plan without unexpected charges.  
 **Actor:** Premium user  
-**Goal:** Allow a premium user to cancel their subscription and revert to the standard experience, while keeping their account.
+**Goal:** Allow a premium user to cancel their subscription, keep their account and lose only premium benefits.
 
----
 
-#### Preconditions
+### **Preconditions**
 
-- P1: A **premium user** exists and is currently on an active subscription:
-    
-    - User: `premium.user@lernia.com`
-        
-    - Status: `isPremium = true`, or `plan = PREMIUM`, with valid billing state.
-        
-- P2: There is a **“Billing / Subscription / Account”** page reachable from profile or settings.
-    
-- P3: That page has a visible option:
-    
-    - **“Cancel Premium”** / **“Downgrade to Free”** / **“End subscription”**
-        
-- P4: The backend supports:
-    
-    - Marking the subscription as cancelled.
-        
-    - Optionally scheduling the cancellation at end of billing period.
-        
+**P1** A premium user exists with an active subscription:  
+ • User: `premium.user@lernia.com`  
+ • Status: `isPremium = true` or `plan = PREMIUM` with valid billing state  
+**P2** There is a **Billing / Subscription / Account** page accessible from profile or settings.  
+**P3** That page provides a visible option such as:  
+ • “Cancel Premium” / “Downgrade to Free” / “End subscription”  
+**P4** Backend supports:  
+ • Marking the subscription as cancelled  
+ • Optionally scheduling cancellation at the end of the billing period
 
----
 
-#### Steps
+### **Steps**
 
-1. Log in as **premium.user@lernia.com**.
+1. Log in as `premium.user@lernia.com`.
     
 2. Navigate to **Profile → Account / Subscription / Billing**.
     
-3. Confirm that the current plan is shown as **“Premium”** (or equivalent).
+3. Confirm that the current plan is shown as **Premium**.
     
-4. Click on **“Cancel Premium”** / **“Manage subscription”**.
+4. Click **“Cancel Premium”** or **“Manage subscription”**.
     
-5. If a confirmation dialog or extra step appears:
+5. If a confirmation dialog appears:  
+     • Read the explanation (loss of premium features, effective date)  
+     • Confirm cancellation
     
-    - Read the message about consequences (loss of premium features, date of effect).
-        
-    - Confirm cancellation.
-        
-6. Observe the subscription status update on the same page:
+6. Observe the subscription status update:  
+     • Either immediately downgraded to Free, or  
+     • Marked as “Scheduled to cancel at [date]”
     
-    - Immediately downgraded to “Free”, **or**
-        
-    - Marked as “Scheduled to cancel at [date]”.
-        
 7. Log out.
     
-8. Log in again as the same user.
+8. Log in again as the same user after the cancellation is effective (immediate or after date).
     
-9. Navigate to pages where premium features existed:
+9. Navigate to pages that previously contained premium-only features (advanced filters, premium dashboard, support).
     
-    - Explore/Courses advanced filters.
-        
-    - Premium dashboard or premium support.
-        
-10. Check whether premium features are still accessible.
+10. Verify that premium features are no longer available.
     
 
----
 
-#### Expected Results
+### **Expected Results**
 
-- ER1: Before cancellation:
-    
-    - Subscription section clearly indicates **Premium** status.
-        
-- ER2: After confirming cancellation:
-    
-    - The system updates the plan to:
-        
-        - Either **FREE/Standard** immediately, or
-            
-        - “Premium until [end date], cancellation scheduled”.
-            
-- ER3: Premium-only features behave according to current status:
-    
-    - If cancellation is immediate:
-        
-        - Premium features are no longer available.
-            
-        - “Upgrade to Premium” messages appear where relevant.
-            
-    - If cancellation is scheduled:
-        
-        - Premium remains active until the given date.
-            
-- ER4: No account deletion occurs:
-    
-    - User can still log in as a free user.
-        
-- ER5: Billing/invoices (if integrated) reflect the non-renewal of Premium.
-    
+**ER1** Before cancellation, the subscription is clearly indicated as **Premium**.  
+**ER2** After confirming cancellation, the system updates the plan to:  
+ • Free/Standard, or  
+ • “Premium until [end date], cancellation scheduled”  
+**ER3** Premium-only features behave according to the new status:  
+ • If cancellation is immediate, premium features are removed and “Upgrade to Premium” prompts appear  
+ • If scheduled, premium remains active until the specified date  
+**ER4** The user account is not deleted and remains usable as a free account.  
+**ER5** Billing or invoices (if integrated) reflect that Premium will not renew.
 
----
 
-#### Postconditions
+### **Postconditions**
 
-- PC1: User remains a valid **non-premium** account after cancellation (once effective).
-    
-- PC2: Subscription renewal is disabled.
-    
-- PC3: Access control aligns with the new plan:
-    
-    - No backend API for premium features can be used by this user once premium is inactive.
-        
+**PC1** The user remains a valid non-premium user after cancellation becomes effective.  
+**PC2** Subscription renewal is disabled.  
+**PC3** Backend access to premium-only APIs is blocked once the subscription is inactive.
 
----
 
-#### BDD Scenario – ATC-38
+### **BDD Scenario – ATC-38: Cancel Premium Subscription (PREM02)**
 
-`Scenario: ATC-38 – Premium user cancels premium subscription (PREM02)   Given a user "premium.user@lernia.com" has an active premium subscription     And the user is authenticated   When the user navigates to the Subscription or Billing page     And clicks on "Cancel Premium"     And confirms the cancellation   Then the user's subscription status is updated to either Free or "cancellation scheduled"     And future renewals are disabled    When the user logs in again after the cancellation is effective     And navigates to pages with premium-only features   Then the user can no longer access premium features     And sees the standard free user experience with the option to upgrade again`
+```gherkin
+Scenario: Premium user cancels premium subscription (PREM02)  
+
+Given a user "premium.user@lernia.com" has an active premium subscription 
+And the user is authenticated 
+
+When the user navigates to the Subscription or Billing page 
+And clicks on "Cancel Premium" 
+And confirms the cancellation 
+
+Then the user's subscription status is updated to either Free or "cancellation scheduled" 
+
+And future renewals are disabled  
+
+When the user logs in again after the cancellation is effective 
+And navigates to pages with premium-only features 
+
+Then the user can no longer access premium features 
+And sees the standard free user experience with the option to upgrade again
+```
 
 ---
 
