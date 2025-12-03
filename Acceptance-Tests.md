@@ -1613,7 +1613,7 @@ When the user clicks on a university in the list
 
 Then the University Details page is shown 
 And the page displays the university name, location, description, and programs
-```gherkin
+```
 
 ---
 
