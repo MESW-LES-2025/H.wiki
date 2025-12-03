@@ -1004,7 +1004,7 @@ And unauthenticated users cannot access this page
 
 ---
 
-## **ATC-16 – Search Course Name (US14)**
+## **ATC-16 – Search Course Name (US13)**
 
 **User Story:** US14 – Search Courses by Name  
 **Actor:** Authenticated user  
@@ -1060,7 +1060,7 @@ And if no courses match, a "No results found" message is shown
 
 ---
 
-## **ATC-17 – Apply Filters to Course List (US15)**
+## **ATC-17 – Apply Filters to Course List (US13)**
 
 **User Story:** US15 – Filter Courses  
 **Actor:** Authenticated user  
@@ -1138,7 +1138,7 @@ And if no courses satisfy the filters, a "No courses match your criteria" messag
 ```
 
 ---
-## **ATC-18 – View University List (US16)**
+## **ATC-18 – View University List (US14)**
 
 **User Story:** US16 – View Universities Page  
 **Actor:** Authenticated user  
@@ -1196,7 +1196,7 @@ And each university entry shows its name and location at minimum
 
 ---
 
-## **ATC-19 – Search University Name (US17)**
+## **ATC-19 – Search University Name (US14)**
 
 **User Story:** US17 – Search Universities by Name  
 **Actor:** Authenticated user  
@@ -1254,7 +1254,7 @@ And if there are no matches, a "No universities found" message is shown
 
 ---
 
-## **ATC-20 – Apply Filters to University List (US18)**
+## **ATC-20 – Apply Filters to University List (US14)**
 
 **User Story:** US18 – Filter Universities  
 **Actor:** Authenticated user  
