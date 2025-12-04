@@ -44,7 +44,7 @@
 | US15 | View Scholarships Page | Medium | As an Authenticated User, I want to view the list of scholarships and filter them, so that I can discover funding opportunities that match my profile. | 6 |[Issue #28](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=137964651&issue=MESW-LES-2025%7CH%7C28)|
 | US16 | View Course Details | High | As an Authenticated User, I want to view detailed information about a specific course, so that I can learn about curriculum, requirements, and costs before making a decision. | 3 |[Ussue #122](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?filterQuery=&pane=issue&itemId=143194860&issue=MESW-LES-2025%7CH%7C122)|
 | US17 | View University Details | High | As an Authenticated User, I want to view detailed information about a specific university, so that I can learn about its programs, location, facilities, and contact information. | 3 |[Issue #121](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?filterQuery=&pane=issue&itemId=143189932&issue=MESW-LES-2025%7CH%7C121)|
-| US18 | View Scholarship Details | Medium | As an Authenticated User, I want to view detailed information about a specific scholarship, so that I can understand eligibility requirements, application deadlines, and award amounts. | 3 ||
+| US18 | View Scholarship Details | Medium | As an Authenticated User, I want to view detailed information about a specific scholarship, so that I can understand eligibility requirements, application deadlines, and award amounts. | 3 | [Issue #28](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=137964651&issue=MESW-LES-2025%7CH%7C28) |
 | US19 | Student Reviews | High | As an Authenticated User, I want to write and manage my reviews and read others reviews to know more opinions about courses and universities. | 6 |[Issue #94](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140757553&issue=MESW-LES-2025%7CH%7C94)|
 | US20 | Favorites list | High | As an Authenticated User, I want to view, add and remove my favorite courses to always keep track of my choices and possibilities. | 3 |[Issue #95](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140762010&issue=MESW-LES-2025%7CH%7C95)|
 
@@ -52,14 +52,13 @@
 
 | Identifier | Name | Priority | Description | Size | Issue Link |
 |------------|------|----------|-------------|------|------------|
-| ADM01 | Manage Users | Medium | As an Admin, I want to view, deactivate, or delete user accounts, so that I can maintain security and compliance. | 2 ||
-| ADM02 | Reset User Passwords | Medium | As an Admin, I want to reset passwords for users who have account access issues, so I can assist them quickly. | 1 ||
-| ADM03 | Manage Universities | High | As an Admin, I want to add, edit, and delete universities, so that the platform accurately reflects all available institutions. | 3 ||
-| ADM04 | Manage Courses | High | As an Admin, I want to add, edit, and delete courses, so that the platform accurately reflects all available programs. | 3 ||
-| ADM05 | Manage Scholarships | High | As an Admin, I want to create, update, and remove scholarship offerings, so that funding opportunities are timely and relevant. | 2 ||
-| ADM05 | View Analytics Dashboard | Medium | As an Admin, I want to view reports and analytics on platform usage, course popularity, and application trends, so that I can make informed decisions. | 3 ||
-
-
+| ADM01 | Manage Users | Medium | As an Admin, I want to view, deactivate, or delete user accounts, so that I can maintain security and compliance. | 2 | [Issue #126](https://github.com/MESW-LES-2025/H/issues/126) |
+| ADM02 | Reset User Passwords | Medium | As an Admin, I want to reset passwords for users who have account access issues, so I can assist them quickly. | 1 | [Issue #127](https://github.com/MESW-LES-2025/H/issues/127) |
+| ADM03 | Manage Universities | High | As an Admin, I want to add, edit, and delete universities, so that the platform accurately reflects all available institutions. | 3 |  [Issue #38](https://github.com/MESW-LES-2025/H/issues/38) |
+| ADM04 | Manage Courses | High | As an Admin, I want to add, edit, and delete courses, so that the platform accurately reflects all available programs. | 3 |  [Issue #38](https://github.com/MESW-LES-2025/H/issues/38) |
+| ADM05 | Manage Scholarships | High | As an Admin, I want to create, update, and remove scholarship offerings, so that funding opportunities are timely and relevant. | 2 |  [Issue #38](https://github.com/MESW-LES-2025/H/issues/38) |
+| ADM05 | View Analytics Dashboard | Medium | As an Admin, I want to view reports and analytics on platform usage, course popularity, and application trends, so that I can make informed decisions. | 3 | [Issue #128](https://github.com/MESW-LES-2025/H/issues/128) |
+| ADM06 | Moderate Reviews | Medium | As an Admin, I want to moderate reviews and remove inappropriate content, so that the platform maintains a respectful and trustworthy environment. | 2 | [Issue #39](https://github.com/MESW-LES-2025/H/issues/39) |
 
 ### 2.5. Premium User
 
