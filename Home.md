@@ -138,13 +138,13 @@ This ensures full **traceability** between design → requirements → implement
 
 ### **Sprint Timeline**
 
-- 🔗 **[Iteration 1](https://github.com/MESW-LES-2025/H/wiki/Iteration-1)** — _24 Oct → 7 Nov_
+- 🔗 **[Iteration 1](./Iteration-1)** — _24 Oct → 7 Nov_
     
-- 🔗 **[Iteration 2](./Iteration-1)** — _7 Nov → 14 Nov_
+- 🔗 **[Iteration 2](./Iteration-2)** — _7 Nov → 14 Nov_
     
-- 🔗 **[Iteration 3](./Iteration-1)** — _21 Nov → 5 Dec_
+- 🔗 **[Iteration 3](./Iteration-3)** — _21 Nov → 5 Dec_
     
-- 🔗 **[Iteration 4](./Iteration-1)** — _5 Dec → 19 Dec_
+- 🔗 **[Iteration 4](./Iteration-4)** — _5 Dec → 19 Dec_
     
 
 ### **What This Section Covers**
