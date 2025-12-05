@@ -134,29 +134,45 @@ This ensures full **traceability** between design → requirements → implement
 
 ### **5. Iteration Progress**
 
-🔗 [Iteration Progress](./Iteration-Progress)  
+🔗 **Iteration Progress Overview**  
 
-- **Iteration 1** - 24 Oct -> 7 Nov
-- **Iteration 2** - 7 Nov -> 14 Nov
-- **Iteration 3** - 21 Nov -> 5 Dec
-- **Iteration 4** - 5 Dec -> 19 Dec
+### **Sprint Timeline**
 
-Documents the development process with:
-
-- Sprint goals
+- 🔗 **[Iteration 1](https://github.com/MESW-LES-2025/H/wiki/Iteration-1)** — _24 Oct → 7 Nov_
     
-- Planned vs delivered
+- 🔗 **[Iteration 2](./Iteration-1)** — _7 Nov → 14 Nov_
     
-- Demo videos
+- 🔗 **[Iteration 3](./Iteration-1)** — _21 Nov → 5 Dec_
     
-- Issues completed
-    
-- Retrospective (Did Well / Challenges / To Improve)
-    
-- SMART improvement actions
+- 🔗 **[Iteration 4](./Iteration-1)** — _5 Dec → 19 Dec_
     
 
-This provides transparency in team workflow and project evolution.
+### **What This Section Covers**
+
+Each iteration page documents:
+
+- **Sprint goals**
+    
+- **Planned vs. delivered work**
+    
+- **Demo videos and feature showcases**
+    
+- **Completed issues and traceability links**
+    
+- **Retrospective analysis**
+    
+    - What went well
+        
+    - Challenges
+        
+    - Improvements
+        
+- **SMART improvement plan for the next iteration**
+    
+
+### **Purpose**
+
+This structure provides a clear, chronological view of the development process, ensuring transparency, traceability, and alignment with standard engineering practices for iterative development.
 
 ---
 
