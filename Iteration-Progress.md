@@ -323,7 +323,6 @@ These actions address the improvement points identified and reflect the team’s
 
 ## **Start of Iteration 3**
 
-Sprint 3 marks a decisive phase in the evolution of **Lernia**, shifting the project from foundational functionality and early integration toward **feature completeness, final polishing, and product readiness**.  
 Building upon the work of Iterations 1 and 2, this sprint introduces advanced user capabilities, strengthens the connection between UI and backend logic, and consolidates the platform’s identity through visual and behavioural refinement.
 
 The start of this iteration reflects a mature development workflow where user stories, tasks, acceptance tests, and UI components are fully aligned, and traceability is embedded across all layers of the project.
@@ -356,7 +355,7 @@ The team defined a clear set of goals for this sprint, focused on delivering **c
 - Ensure dynamic, responsive updates on the Explore page
     
 
-#### **3. Prepare Production Infrastructure**
+#### **3. Prepare Production Infrastructure** - to-do
 
 - Deploy frontend to **Vercel** with staging and production environments
     
@@ -420,4 +419,147 @@ A snapshot of the board showed:
 
 This organisation reflects the team’s process maturity and readiness for fast yet controlled execution.
         
+---
 
+## **Closing Iteration 3**
+
+### **Sprint Review**
+
+Iteration 3 brought Lernia to a product ready state, closing the main functional gaps and stabilising the platform from both a technical and user experience perspective.
+
+In this sprint, the team:
+
+- Completed the **end to end account lifecycle** (register, login, profile, delete account, logout)
+    
+- Implemented and connected **favourites** and **reviews** on both backend and frontend
+    
+- Finalised **search and filtering** for universities and courses
+        
+- Increased **test coverage** in the Auth module, particularly across services and controllers
+    
+TO-DO COLOCAR VÍDEO DO SITE!!!!!!!!!!!!!!!!!!
+
+The Sprint Review included a live walkthrough of the main user journeys, from exploring institutions and filtering results to saving favourites, managing reviews and updating the user profile.
+
+### **Deliverables Presented**
+
+At the end of Iteration 3, the team presented:
+
+- A feature complete Lernia platform with:
+    
+    - Authentication flows (registration, login with username or email, OAuth login, logout)
+        
+    - Profile page with view, edit and delete account
+        
+    - Favourites for universities and courses
+        
+    - Reviews attached to universities and courses
+        
+    - Explore and search views with advanced filtering
+        
+- Updated **documentation and wiki**, aligning user stories, acceptance tests, issues and implementation
+    
+- Updated **CI/CD setup**, running builds and tests on pull requests
+
+
+## **Developed Features Summary**
+
+# **Frontend Implementations**
+
+|Feature Area|Implementations|
+|---|---|
+|**Profile Management**|- Completed the full Profile page  <br>- Users can view their own information  <br>- Edit profile details (name, location, job title, profile picture, etc.)  <br>- Delete account with full backend integration  <br>- Profile icon always reflects the authenticated user and routes correctly|
+|**Favourites System**|- UI actions to add universities and courses to favourites  <br>- Ability to remove favourites  <br>- Dedicated favourites section inside the Profile page  <br>- Clear visual states for favourited items|
+|**Reviews System**|- Create reviews for universities and courses  <br>- Display reviews on the corresponding detail pages  <br>- Allow users to manage their own reviews when authorised  <br>- Forms include validation and user-friendly error messages|
+|**Search & Filtering**|- Finalised Explore/Search pages with working filters  <br>- Filters supported: country, language, cost of living, mobility, scholarship, course type  <br>- Dynamic updates based on backend responses  <br>- Improved loading feedback, empty states, and error handling|
+|**Global UX & Navigation**|- Refined routing and overall navigation flow  <br>- UI adapts based on authentication state  <br>- Styling and layout polished for consistency with Figma design|
+
+---
+
+# **Backend Implementations**
+
+|Feature Area|Implementations|
+|---|---|
+|**User Profile & Account Lifecycle**|- Completed all logic in `UserProfileService` and `UserProfileController`  <br>- Retrieve profile by ID or username  <br>- Retrieve authenticated user profile via security context  <br>- Update profile using `UserProfileRequest` and `UserProfileResponse` DTOs  <br>- Added **delete account** functionality in `AuthService` and `AuthController`|
+|**Favourites Module**|- Implemented `FavoritesService` and `FavoritesController`  <br>- Add/remove favourite universities and courses  <br>- Retrieve favourites for a specific user  <br>- Includes entity and user validation before performing updates|
+|**Reviews Module**|- Consolidated behaviour across `ReviewService` and `ReviewController`  <br>- Add reviews and course reviews  <br>- Update and delete reviews with permission checks  <br>- List reviews per university or course  <br>- Eligibility rules to ensure users can only review valid entities  <br>- Consistent mapping between entities and DTOs|
+|**Search & Filter Backend**|- Completed university and course filtering logic  <br>- Implemented using specification classes and service-layer coordination  <br>- Filters supported: cost of living, scholarships, country, mobility, language, areas of study, duration, course type  <br>- Tested manually and via automated flows to ensure stable API behaviour|
+|**Security & Configuration**|- Refined `SecurityConfig` to secure favourites, reviews, and profile endpoints  <br>- Added proper CORS configuration for deployed frontend environments  <br>- Maintained consistent handling of security context and session-based authentication|
+
+
+#### **Coverage overview (service + controller)**
+
+Considering only **services** and **controllers** inside the `auth` module:
+
+|Element|Instructions (missed / total)|Coverage|Branches (missed / total)|Coverage|
+|---|---|---|---|---|
+
+
+
+## **Planned vs Delivered Work**
+
+<img width="1003" height="873" alt="image" src="https://github.com/user-attachments/assets/7baa42e1-a316-4830-b78b-aff8d722042a" />
+
+<img width="1006" height="874" alt="image" src="https://github.com/user-attachments/assets/306a39ed-459d-4273-a6fc-5cee94023816" />
+
+<img width="1009" height="433" alt="image" src="https://github.com/user-attachments/assets/9c3b3823-61ca-4c7a-be39-08c4a796375a" />
+
+
+By the end of Iteration 3:
+
+- **Completed**
+    
+    - Profile flows: view, edit and delete account
+        
+    - Favourites for universities and courses on both backend and frontend
+        
+    - Reviews creation, listing and basic management
+        
+    - Backend filters and frontend integration on Explore
+                
+    - Extended testing and coverage analysis
+        
+
+
+# **Sprint Retrospective - Iteration 3**
+
+### **Did Well**
+
+- Delivered a **feature complete platform**, covering the main user journeys defined in the product vision.
+        
+- Improved **test coverage** on the Auth module, especially in core services and controllers.
+    
+- Added **traceability**, linking user stories, acceptance tests, issues and pull requests.
+    
+- Kept the project board structured and up to date, simplifying sprint tracking and communication.
+    
+
+---
+
+### **Do Differently**
+    
+- Explicitly reserve time for **non functional aspects** like performance, accessibility and usability in each sprint.
+    
+- Reduce context switching by grouping work by domain area so that each developer can drive a feature end to end.
+    
+
+---
+
+### **Challenges**
+
+- Balancing new features, bug fixing and tests within a limited timeframe.
+            
+
+---
+
+# **Improvement Plan After Iteration 3**
+
+Even though Iteration 3 closes the formal scope of the project, the team identified concrete actions that would further strengthen Lernia if development continued.
+
+|Action|Responsible|Timeline|Success Metric|Status|
+|---|---|---|---|---|
+|Increase coverage of Unit Tests|Entire Team|Future work|Unit tests cover add, remove and error paths, coverage above 80 percent|Future|
+|Add tests for complex review flows and eligibility rules|Entire Team|Future work|All main paths in `ReviewService` and `ReviewController` exercised|Future|
+|Extend acceptance tests for filters, favourites and reviews|Entire Team|Future work|Automated tests cover typical user journeys end to end|Future|
+|Improve accessibility and responsiveness of main screens|Entire Team|Future work|Basic accessibility checks pass and layouts adapt to small screens|Future|
+|Expand architecture documentation and rationale in the wiki|Entire Team|Future work|Architecture section includes diagrams, decisions and trade offs|Future|
