@@ -56,8 +56,18 @@ The team delivered a coherent authentication flow, a structured UI skeleton, and
 [https://github.com/user-attachments/assets/3ef2bada-4201-428c-a064-792fe7e7e6c3](https://github.com/user-attachments/assets/3ef2bada-4201-428c-a064-792fe7e7e6c3)
 
 ---
+## **5. Planned vs Delivered Work**
 
-## **5. Completed Features**
+The planned scope for Iteration 1 was fully achieved.  
+All items defined in the Sprint Backlog were completed within the iteration, with no rollover into the next sprint.
+
+![Sprint Comparison](https://github.com/user-attachments/assets/04516cad-1220-4701-bb5c-6cc22074bc78)
+
+This alignment between planning and delivery confirms that the sprint was accurately estimated and executed with consistent pace and coordination.
+
+---
+
+## **6. Completed Features**
 
 ### **Frontend**
 
@@ -81,7 +91,7 @@ All tasks planned for the sprint were delivered.
 
 ---
 
-## **6. Retrospective**
+## **7. Retrospective**
 
 ### **What Went Well**
 
@@ -108,7 +118,7 @@ All tasks planned for the sprint were delivered.
 
 ---
 
-## **7. Improvement Plan for Iteration 2 (SMART)**
+## **8. Improvement Plan for Iteration 2 (SMART)**
 
 |Action|Owner|Deadline|Metric|
 |---|---|---|---|
@@ -122,7 +132,7 @@ All tasks planned for the sprint were delivered.
 
 ---
 
-## **8. Conclusion**
+## **9. Conclusion**
 
 Iteration 1 delivered a robust technical foundation, clear development workflows, and a functioning authentication pipeline.  
 The team enters Iteration 2 with a stable base, improved processes, and a clear focus on expanding functionality.
