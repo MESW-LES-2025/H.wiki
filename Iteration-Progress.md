@@ -487,12 +487,52 @@ At the end of Iteration 3, the team presented:
 |**Security & Configuration**|- Refined `SecurityConfig` to secure favourites, reviews, and profile endpoints  <br>- Added proper CORS configuration for deployed frontend environments  <br>- Maintained consistent handling of security context and session-based authentication|
 
 
-#### **Coverage overview (service + controller)**
+#### **Coverage overview**
 
-Considering only **services** and **controllers** inside the `auth` module:
+The tables below provide an overview of unit test coverage for the **Auth module**, focusing exclusively on the components that contain application logic: **controllers** and **services**.  
+All values are taken directly from JaCoCo reports.
 
-|Element|Instructions (missed / total)|Coverage|Branches (missed / total)|Coverage|
-|---|---|---|---|---|
+
+**1. High-Level Summary**
+
+|Layer|Total Instructions|Missed|Coverage|
+|---|---|---|---|
+|**Controllers**|447|7|**98%**|
+|**Services**|1,407|37|**97%**|
+
+
+**2. Controller Coverage Breakdown**
+
+|Controller|Instructions|Missed|Coverage|Branch Coverage|Notes|
+|---|---|---|---|---|---|
+|**AreaOfStudyController**|4|0|**100%**|n/a|Fully covered|
+|**AuthController**|65|5|**92%**|100%|Some branches not evaluated|
+|**CoursesController**|24|0|**100%**|n/a|Fully covered|
+|**FavoritesController**|40|0|**100%**|n/a|Fully covered|
+|**ReviewController**|262|2|**99%**|90%|Two missed branches|
+|**UniversityController**|26|0|**100%**|100%|Fully covered|
+|**UserProfileController**|19|0|**100%**|n/a|Fully covered|
+
+✔ **98% coverage** across all controllers
+
+
+ **3. Service Coverage Breakdown**
+
+|Service|Instructions|Missed|Coverage|Branch Coverage|Notes|
+|---|---|---|---|---|---|
+|**AreaOfStudyService**|17|0|**100%**|n/a|Fully covered|
+|**AuthService**|245|4|**98%**|88%|Minor missing paths|
+|**CourseService**|114|1|**100%**|100%|Fully covered|
+|**FavoritesService**|204|0|**100%**|100%|Fully covered|
+|**ReviewService**|439|0|**100%**|100%|Fully covered|
+|**UniversityService**|211|0|**100%**|100%|Fully covered|
+|**UserProfileService**|340|33|**80%**|71%|Missing validation & exception branches|
+
+
+✔ **97% coverage** across all services
+
+
+
 
 
 
