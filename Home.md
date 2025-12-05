@@ -114,7 +114,7 @@ Describes **how the system works internally**, including:
 - Sequence diagrams
     
 
-🔗 User Interface Design  
+🔗 [User Interface Design](./User-Interface-Design)
 Describes:
 
 - Visual identity
