@@ -121,7 +121,10 @@ During this sprint, the team:
     
 
 **Demo video:**  
-_To be added to the wiki after final recording._
+
+https://github.com/user-attachments/assets/7796de85-0591-4b85-9feb-1997673d1255
+
+
 
 The Sprint Review included a live walkthrough of typical workflows: searching and filtering institutions, saving favourites, managing reviews, and updating or deleting the user profile.
 
