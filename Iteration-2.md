@@ -1,117 +1,130 @@
+# **Iteration 2 Report**
 
-# **2. Iteration 2**
-
-## **Start of Iteration 2**
+## **1. Start of Iteration 2**
 
 <img width="537" height="821" alt="Iteration 2 Start" src="https://github.com/user-attachments/assets/caf3a0d2-149f-44a0-b9b0-536e6f54010b" />
 
+Iteration 2 shifted the team’s focus from foundational setup to **feature expansion, user interface refinement, and deeper backend–frontend integration**.  
+The iteration introduced essential functionality such as search, filters, and automated pipelines, while improving structural consistency across the project.
 
-The team’s focus shifted from system setup to expanding functionality, refining the user interface, and improving the connection between frontend and backend components.
+### **1.1 Sprint Goals**
 
-### **Main Goals for the Sprint**
+The sprint objectives were defined to support the transition from baseline functionality to a more interactive and data-driven platform:
 
-- Enhance navigation and consistency across frontend pages
+- Strengthen navigation consistency and refine visual–functional alignment in the frontend.
     
-- Increase backend reliability and data retrieval capabilities
+- Increase backend reliability and extend data retrieval capabilities.
     
-- Implement new features planned in the Product Backlog
+- Deliver new user-facing features from the Product Backlog.
     
-- Strengthen alignment between visual design and functional behavior
+- Prepare the system for upcoming search, filtering, and information-rich workflows.
     
-- Prepare the platform for search, filters, and more complex logic in future sprints
 
+---
 
-# **Closing Iteration 2**
+# **2. Closing Iteration 2**
 
+## **2.1 Sprint Review**
 
-### **Sprint Review**
+Iteration 2 delivered substantive improvements across both technical and functional dimensions.  
+Key outcomes included enhanced database organisation, CI/CD automation, expanded testing, and new user-facing features such as search and filtering.  
+While most tasks were completed successfully, some backend filtering components remained in progress.
 
-In this sprint, the team improved the overall organization of the project, including the database structure, added the CI/CD pipeline, and enhanced testing with both unit and acceptance tests. We also implemented new features such as a search page and filters, ensuring quality and stability across the board.
+### **2.2 Deliverables**
 
-### **Deliverables Presented**
+- Written summary of results and deviations
     
-- A written summary of results and deviations
+- Planned vs. completed comparison
     
-- A comparison between **planned vs completed** tasks
+- Updated project board snapshots showing progression across the sprint
     
-- Board snapshots illustrating the progression from start to finish
-
-
-## **Developed Features Summary**
-
-By the end of Iteration 2, the team made meaningful progress in both frontend and backend domains.
 
 ---
 
-### **Frontend Implementations**
+# **3. Developed Features Summary**
 
-- Implemented a search page to improve user navigation.
-- Added filtering functionality to allow users to refine search results for courses and universities.
-- Improved the test coverage with acceptance tests running in Firefox.
-- Connected frontend to backend via RESTful APIs, enabling dynamic data exchange and interaction between user interface and server logic.
+Iteration 2 resulted in meaningful advancements in functionality, reliability, and maintainability.
 
-### **Backend Implementations**
+## **3.1 Frontend Implementations**
 
-- Enhanced the database structure for better organization and performance.
-- Established a CI/CD pipeline incorporating Maven builds and automated testing.
-- Developed unit tests to validate integration and system behavior.
+- Introduction of a **Search page**, enabling structured navigation across universities and courses.
+    
+- Filtering mechanisms allowing users to refine search results.
+    
+- Expanded acceptance test coverage, running in Firefox to ensure cross-browser reliability.
+    
+- Full integration with backend REST APIs, enabling dynamic retrieval and display of data.
+    
 
----
+## **3.2 Backend Implementations**
 
-## **Planned vs Delivered Work**
-
-<img width="546" height="833" alt="image" src="https://github.com/user-attachments/assets/7045721d-b24e-4173-8f4b-f3f32284f064" />
-
-The comparison demonstrates that the team didn't met all planned objectives of the sprint, having some items regarding the backend implementation of the filter in the "In Progress" column.
-
----
-
-
----
-
-# **Sprint Retrospective — Iteration 2**
-
-The team conducted a structured Sprint Retrospective aimed at identifying strengths, weaknesses, and improvement opportunities.  
+- Improved database schema for clarity, normalisation, and long-term scalability.
+    
+- CI/CD pipeline configured with Maven builds and automated unit and acceptance tests.
+    
+- Additional unit tests to validate interactions and improve confidence in service logic.
+    
 
 ---
 
-## **Did Well**
+# **4. Planned vs. Delivered Work**
 
-- **CI/CD pipeline was set up and running**, automating unit and acceptance tests that improved code quality.﻿
+<img width="546" height="833" alt="Sprint Comparison" src="https://github.com/user-attachments/assets/7045721d-b24e-4173-8f4b-f3f32284f064" />
 
-- **Backend and frontend integration**, enabling seamless interaction between user interface and server.﻿
+Most planned items for this iteration were delivered.  
+The only incomplete work concerns the backend implementation of the filtering functionality, which remained in the **In Progress** column at the end of the sprint.
 
-- **Improved database structure**, laying a solid foundation for future development.﻿
-
-- **Enhanced project documentation** for issues, user stories, and the wiki to improve clarity, consistency, and accessibility.
----
-
-## **Do Differently**
-
-- Improve development pace to avoid missing sprint plans and last-minute work, allowing more time for testing and refinement.
-
-- Plan tasks more effectively by breaking down features into smaller, manageable units to ensure steady progress.
+This deviation highlights the increasing complexity of backend data retrieval logic and the need for improved task decomposition in upcoming iterations.
 
 ---
 
-## **Challenges**
+# **5. Sprint Retrospective**
 
-- Pipeline errors due to network restrictions and firewall settings from FEUP﻿, which blocked some automated CI/CD checks from completing successfully.
-- Coordinating remote collaboration and task division﻿ under time constraints challenged workflow efficiency and communication fluidity.        
+The retrospective focused on evaluating process efficiency, technical improvements, and collaboration challenges.
+
+## **5.1 What Went Well**
+
+- **CI/CD pipeline operational**, automating builds and tests and elevating code quality across the repository.
+    
+- **Seamless backend–frontend integration**, enabling dynamic, data-driven views.
+    
+- **Database restructuring**, establishing a more coherent and scalable model.
+    
+- **Enhanced documentation**, improving traceability and consistency across user stories, issues, and wiki content.
+    
+
+## **5.2 What Could Be Improved**
+
+- Improve development pacing to avoid end-of-sprint congestion and ensure adequate time for testing.
+    
+- Break down complex features into **smaller, manageable tasks** to reduce uncertainty and accelerate progress.
+    
+
+## **5.3 Challenges**
+
+- CI/CD failures caused by FEUP network constraints and firewall restrictions, which temporarily blocked automated checks.
+    
+- Coordination difficulties in remote collaboration, particularly under tight deadlines.
+    
 
 ---
 
-# **Improvement Plan for Sprint 3**
+# **6. Improvement Plan for Sprint 3 (SMART Actions)**
 
-The following improvement plan was produced based on the Sprint 2 retrospective, the teachers' evaluation criteria, and the team’s internal feedback.  
-Each action follows the **SMART** methodology (Specific, Measurable, Achievable, Relevant, Time-bound) and includes explicit ownership, deadlines, and measurable success indicators.
+The following improvement plan addresses gaps identified in the retrospective and aligns with the MESW/LES assessment criteria.
 
-| Action                                                                             | Responsible              | Deadline              | Success Metric                                                | Status      |
-| ---------------------------------------------------------------------------------- | ------------------------ | --------------------- | ------------------------------------------------------------- | ----------- |
-| Finish Filters Implementation on backend                 | Gessica           | Sprint 3  | Filter functionality fully implemented, tested, and documented, with successful API responses validating the filter behavior| Planned
-Deploy frontend to Vercel (staging + production environments) |	Entire Team|	Sprint 3 | Public URLs available and documented in wiki	|Planned
-Deploy backend to Railway/Render with staging & production|	Entire Team	|Sprint 3	|Two running environments reflecting develop/main|	Planned
+|Action|Responsible|Deadline|Success Metric|Status|
+|---|---|---|---|---|
+|Complete backend filter implementation|Gessica|Sprint 3|Filter API operational, tested, and documented|Planned|
+|Deploy frontend to Vercel (staging + production)|Entire Team|Sprint 3|Public URLs documented and accessible|Planned|
+|Deploy backend to Railway/Render with staging and production|Entire Team|Sprint 3|Two stable environments mirroring develop/main|Planned|
 
-These actions address the improvement points identified and reflect the team’s commitment to continuous, measurable progress.
+These actions reinforce the team’s commitment to iterative improvement, deployment readiness, and increasing system maturity.
 
 ---
+
+# **7. Conclusion**
+
+Iteration 2 strengthened Lernia’s functional depth and technical robustness.  
+The team delivered significant enhancements in architecture, automation, UI functionality, and documentation.  
+Despite minor deviations, the sprint demonstrated consistent progress and established a strong foundation for the more complex functionality planned for Iteration 3.
