@@ -554,7 +554,10 @@ By the end of Iteration 3:
 
 # **Improvement Plan After Iteration 3**
 
+
 |Action|Responsible|Timeline|Success Metric|Status|
 |---|---|---|---|---|
-|Increase coverage of Unit Tests|Entire Team|Future work|Unit tests cover add, remove and error paths, coverage above 80 percent|Future|
-| Expand Acceptance Test Suite | Entire Team | Future Work | All Acceptance Tests (ATCs) automated in CI, covering critical flows: authentication, profile, favourites, reviews, filters | Future |
+|Increase Unit Test Coverage|Entire Team|Future Work|Unit tests cover add/remove/error paths; backend service & controller coverage above 80 percent|Future|
+|Expand Acceptance Test Suite|Entire Team|Future Work|All Acceptance Tests (ATCs) automated in CI, covering authentication, profile, favourites, reviews, and filters|Future|
+|**End All Remaining Issues from Iteration 3**|Entire Team|Start of Next Iteration|All open issues fully implemented, reviewed, tested, and merged into `main`|Pending|
+
