@@ -1,0 +1,197 @@
+
+
+# **1. Iteration 1**
+
+## **Start of Iteration 1**
+
+Iteration 1 marked the official start of the development phase for **Lernia**, establishing the technical foundations upon which the platform would grow.  
+The Sprint Backlog consisted of a well-defined set of essential tasks spanning both the frontend and backend, aimed at creating a cohesive, functional, and scalable baseline.
+
+### **Scope of the Sprint**
+
+The work planned for this iteration covered four main areas:
+
+#### **Frontend Foundations**
+
+- Development of initial core screens (Login, Registration, University, Course, and Profile pages)
+    
+- Setup of Angular project structure, routing, and styling conventions
+    
+- Establishment of the component hierarchy and initial UI navigation flow
+    
+
+#### **Backend Foundations**
+
+- Setup of the Spring Boot project and environment
+    
+- Implementation of User Registration and Login endpoints
+    
+- Creation of the database schema and persistence layer
+    
+- Definition of DTO structures and API response conventions
+    
+
+#### **Cross-cutting Setup**
+
+- Initial domain modelling
+    
+- Folder structure alignment between frontend and backend
+    
+- Shared development conventions (naming, formatting, commit rules)
+    
+
+Two items in the backlog had no assignee due to permission limitations when adding **Gessica** as a collaborator.
+
+---
+
+### **Initial Sprint Backlog Visualization**
+
+![Sprint Backlog Start](https://github.com/user-attachments/assets/2306fa0d-308e-48e1-8632-670b6f9a54d3)
+
+At the beginning of the sprint, all tasks were located in the **To Do** column.  
+No work had started yet, as the team first aligned on architecture, role distribution, and workflows to ensure a strong and synchronized start.
+
+This structured preparation allowed the team to approach implementation with clarity, reducing the likelihood of refactoring later in the project.
+
+---
+
+## **Closing Iteration 1**
+
+### **Sprint Review**
+
+The Sprint Review showcased a significant amount of progress for a first iteration.  
+The team delivered a stable and coherent version of the platform’s foundations, successfully implementing all core features planned for the sprint.
+
+### **Deliverables Presented**
+
+- A complete **demo video** summarizing the work completed
+    
+- A written summary of results and deviations
+    
+- A comparison between **planned vs completed** tasks
+    
+- Board snapshots illustrating the progression from start to finish
+    
+
+---
+
+### **Video Demonstration**
+
+A short recorded demonstration was created to present the main features implemented during the sprint:
+
+[https://github.com/user-attachments/assets/3ef2bada-4201-428c-a064-792fe7e7e6c3](https://github.com/user-attachments/assets/3ef2bada-4201-428c-a064-792fe7e7e6c3)
+
+---
+
+## **Developed Features Summary**
+
+By the end of Iteration 1, the project reached a fully functional baseline enabling the team to move confidently into more complex features in the next sprint.
+
+---
+
+### **Frontend Implementations**
+
+- Fully implemented **Login** and **Registration** pages using Angular
+    
+- Added **Reactive Form Validation** supporting email or username login
+    
+- Implemented UX enhancements such as:
+    
+    - Password visibility toggle
+        
+    - Guest mode
+        
+    - Smooth view transitions between login screens
+        
+- Created placeholders for **University** and **Course** pages
+    
+- Set up global routing, layout, and UI organization
+    
+- Applied consistent styling aligned with the Figma design system
+    
+
+### **Backend Implementations**
+
+- Established a clean Spring Boot project structure
+    
+- Created **User Registration** and **Login** backend
+        
+- Defined initial entities and configured the database persistence layer
+    
+- Created consistent DTOs to standardize communication with the frontend
+        
+
+---
+
+## **Planned vs Delivered Work**
+
+<img width="890" height="996" alt="Sprint Comparison" src="https://github.com/user-attachments/assets/04516cad-1220-4701-bb5c-6cc22074bc78" />
+
+The comparison demonstrates that the team met all planned objectives of the sprint, completing all items initially defined in the Sprint Backlog.
+
+---
+
+# **Sprint Retrospective — Iteration 1**
+
+The team conducted a structured Sprint Retrospective aimed at identifying strengths, weaknesses, and improvement opportunities.  
+
+---
+
+## **Did Well**
+
+- **Strong collaboration and clear communication**, enabling smooth coordination between backend and frontend efforts.
+    
+- **Effective task prioritization**, ensuring that high-impact features such as authentication and core navigation were implemented early.
+    
+- **Stable development pace** with tasks evenly distributed across the sprint, avoiding last-minute rushes.
+
+
+---
+
+## **Do Differently**
+
+- Improve technical preparation before starting development by aligning earlier on the database schema, entity relationships, API structure, and naming conventions.
+This will reduce mid-sprint rework and ensure a smoother development flow.
+        
+
+---
+
+## **Challenges**
+
+- Designing a **flexible and scalable** data model for institutions, courses, and users.
+    
+- Setting up the backend environment and ensuring database connectivity across the team.
+        
+
+---
+
+# **Improvement Plan for Sprint 2**
+
+The following improvement plan was produced based on the Sprint 1 retrospective, the teachers' evaluation criteria, and the team’s internal feedback.  
+Each action follows the **SMART** methodology (Specific, Measurable, Achievable, Relevant, Time-bound) and includes explicit ownership, deadlines, and measurable success indicators.
+
+| Action                                                                             | Responsible              | Deadline              | Success Metric                                                | Status      |
+| ---------------------------------------------------------------------------------- | ------------------------ | --------------------- | ------------------------------------------------------------- | ----------- |
+| Finalize the complete database schema before development starts                    | Samuel            | First days of Sprint 2 | Backend starts without needing mid-sprint schema fixes        | Completed |
+| Assign **all** issues immediately during sprint planning to avoid unowned work     | Entire Team                | Sprint 2 Planning     | 100% backlog items assigned                                   | Completed   |
+| Introduce two weekly alignment check-ins (15 minutes) for blockers & progress      | Entire Team              | Weekly                | Fewer unplanned delays; reduced cross-team blockers           | Completed   |
+| Begin implementing automated API unit tests (auth module first)                    | Entire Team             | End of Sprint 2       | ≥ 3 automated tests created and running in CI                 | Completed    |
+| Improve task breakdown to avoid oversized items (tasks ≤ 1 day each)               | Entire Team              | Sprint 2 Planning     | 90% of tasks completed within one working day                 | Completed |
+| Improve wiki structure and content clarity (Product Vision, US, Acceptance Tests)  | Ana Carolina           | Entire Sprint 2       | Wiki fully updated, consistent, and matches project status    | Completed     |
+| Add acceptance criteria (Given/When/Then) to **all** User Stories                  | Ana Carolina              | Sprint 2              | 100% of US follow standard format                             | Completed |
+| Attach UI mockups to each User Story                                               | Ana Carolina            | Mid-Sprint 2          | All US contain at least 1 visual reference                    | Completed     |
+| Link every User Story → Acceptance Test → Implementation                           | Entire Team              | End of Sprint 2       | Each US cross-referenced with tests and PRs                   | Completed     |
+| Start creating unit tests (backend + frontend)                                     | Entire Team | Sprint 2              | At least 5 unit tests created                                 | Compleetd     |
+| Set up formal product releases with GitHub tags (v0.1, v0.2...)                    | Entire Team                | End of Sprint 2       | First tagged release created                                  | Planned     |
+| Add changelogs and “What’s New” summaries for each sprint release                  | Entire Team                     | Sprint 2 Release      | Clear record of changes per sprint available to PO            | Planned     |
+| Deploy frontend to Vercel (staging + production environments)                      | Entire Team            | Sprint 2              | Public URLs available and documented in wiki                  | Planned     |
+| Deploy backend to Railway/Render with staging & production                         | Entire Team             | Sprint 2              | Two running environments reflecting develop/main              | Planned     |
+| Create CI/CD pipelines (GitHub Actions) for build, lint, and tests                 | Entire Team | Sprint 2              | Pipeline running on each PR                                   | Completed    |
+| Connect commits to issues (#ID) and organise board with labels/milestones          | Entire Team                | Entire Sprint 2       | Project board becomes fully structured and traceable          | Completed |
+| Implement missing backend endpoints (login/register)    | Maria & Samuel             | Sprint 2              | Base CRUD available for upcoming US                           | Completed |
+| Connect frontend pages to backend endpoints for functional navigation flow         | Entire Team            | Sprint 2              | Flow fully working                | Completed     |
+
+
+These actions address the improvement points identified and reflect the team’s commitment to continuous, measurable progress.
+
+---
