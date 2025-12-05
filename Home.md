@@ -132,9 +132,7 @@ This ensures full **traceability** between design → requirements → implement
 
 ---
 
-### **5. Iteration Progress**
-
-🔗 **Iteration Progress Overview**  
+### **5. Iteration Progress Overview**
 
 ### **Sprint Timeline**
 
