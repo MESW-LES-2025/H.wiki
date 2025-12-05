@@ -554,12 +554,7 @@ By the end of Iteration 3:
 
 # **Improvement Plan After Iteration 3**
 
-Even though Iteration 3 closes the formal scope of the project, the team identified concrete actions that would further strengthen Lernia if development continued.
-
 |Action|Responsible|Timeline|Success Metric|Status|
 |---|---|---|---|---|
 |Increase coverage of Unit Tests|Entire Team|Future work|Unit tests cover add, remove and error paths, coverage above 80 percent|Future|
-|Add tests for complex review flows and eligibility rules|Entire Team|Future work|All main paths in `ReviewService` and `ReviewController` exercised|Future|
-|Extend acceptance tests for filters, favourites and reviews|Entire Team|Future work|Automated tests cover typical user journeys end to end|Future|
-|Improve accessibility and responsiveness of main screens|Entire Team|Future work|Basic accessibility checks pass and layouts adapt to small screens|Future|
-|Expand architecture documentation and rationale in the wiki|Entire Team|Future work|Architecture section includes diagrams, decisions and trade offs|Future|
+| Expand Acceptance Test Suite | Entire Team | Future Work | All Acceptance Tests (ATCs) automated in CI, covering critical flows: authentication, profile, favourites, reviews, filters | Future |
