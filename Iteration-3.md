@@ -151,7 +151,15 @@ The Sprint Review included a live walkthrough of typical workflows: searching an
 
 ## 5. Developed Features Summary
 
-### 5.1 Frontend Implementations
+### 5.1 Code Deployment
+
+Both frontend and backend were deployed using Vercel for the Frontend and Render for the Backend. There are 2 separate environments (production and development) which are linked to main and lernia-dev. Both the environments Auto-Deploy upon PRs made and after the Pipelines run sucessfully
+
+The production environment can be accessed here [Lernia-Production](https://lernia-bopg968gw-samuel-oliveiras-projects-38bf8cc6.vercel.app)
+
+The development environment can be accessed here [Lernia-Development](https://lernia-p6m30q9n4-samuel-oliveiras-projects-38bf8cc6.vercel.app)
+
+### 5.2 Frontend Implementations
 
 |Feature Area|Implementations|
 |---|---|
@@ -163,7 +171,7 @@ The Sprint Review included a live walkthrough of typical workflows: searching an
 
 ---
 
-### 5.2 Backend Implementations
+### 5.3 Backend Implementations
 
 |Feature Area|Implementations|
 |---|---|
