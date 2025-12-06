@@ -19,7 +19,7 @@
 | Identifier | Name | Priority | Description | Size | Issue Link |
 |------------|------|----------|-------------|------|------------|
 | US01 | View About Us Page | Medium | As a User, I want to view the about page, so that I can learn about the creators of the website. | 1 |[Issue #102](https://github.com/orgs/MESW-LES-2025/projects/8/views/3?filterQuery=&pane=issue&itemId=142036887&issue=MESW-LES-2025%7CH%7C102)|
-| US02 | Consult FAQs | Medium | As a User, I want to consult the FAQs section, so that I can find answers to my doubts. | 2 ||
+| US02 | Consult FAQs | Medium | As a User, I want to consult the FAQs section, so that I can find answers to my doubts. | 2 |[Issue #129](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?filterQuery=iterations%3A%40current&pane=issue&itemId=143292101&issue=MESW-LES-2025%7CH%7C129)|
 
 ### 2.2. Unauthenticated User
 
