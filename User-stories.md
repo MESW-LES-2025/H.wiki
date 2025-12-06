@@ -65,5 +65,6 @@
 
 | Identifier | Name | Priority | Description | Size | Issue link |
 |------------|------|----------|-------------|------|------------|
-| PREM01 | Access Premium Features | Medium| As a Premium User, I want to access exclusive features, so that I gain extra value beyond standard access | TBD ||
-| PREM02 | Cancel Subscription |Medium | As a premium user, I want to cancel my subscription so that I don't pay for a service I don't use anymore | TBD | [Issue #42](https://github.com/orgs/MESW-LES-2025/projects/8/views/3?pane=issue&itemId=137965944&issue=MESW-LES-2025%7CH%7C42)|
+| PREM01 | Access Personalized Suggestions | Medium| As a Premium User, I want to receive personalized suggestions, so that I can discover options relevant to my specific preferences and history. | TBD ||
+| PREM02 | Access Entry Probability | Medium| As a Premium User, I want to see my personalized probability of entry for a course, so that I can gauge my likelihood of acceptance before applying. | TBD ||
+| PREM03 | Cancel Subscription |Medium | As a premium user, I want to cancel my subscription so that I don't pay for a service I don't use anymore | TBD | [Issue #42](https://github.com/orgs/MESW-LES-2025/projects/8/views/3?pane=issue&itemId=137965944&issue=MESW-LES-2025%7CH%7C42)|
