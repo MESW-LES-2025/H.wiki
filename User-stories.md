@@ -47,6 +47,7 @@
 | US18 | View Scholarship Details | Medium | As an Authenticated User, I want to view detailed information about a specific scholarship, so that I can understand eligibility requirements, application deadlines, and award amounts. | 3 | [Issue #28](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=137964651&issue=MESW-LES-2025%7CH%7C28) |
 | US19 | Student Reviews | High | As an Authenticated User, I want to write and manage my reviews and read others reviews to know more opinions about courses and universities. | 6 |[Issue #94](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140757553&issue=MESW-LES-2025%7CH%7C94)|
 | US20 | Favorites list | High | As an Authenticated User, I want to view, add and remove my favorite courses to always keep track of my choices and possibilities. | 3 |[Issue #95](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?pane=issue&itemId=140762010&issue=MESW-LES-2025%7CH%7C95)|
+| US21 | Subscribe to premium | Medium | As an Authenticated User, I want to subscribe to the premium service to access premium features like personalized suggestions and entry rate previsions | 13 | [Issue #150](https://github.com/orgs/MESW-LES-2025/projects/8/views/1?filterQuery=iterations%3A%40current&pane=issue&itemId=143568545&issue=MESW-LES-2025%7CH%7C150)|
 
 ### 2.4. Administrator
 
