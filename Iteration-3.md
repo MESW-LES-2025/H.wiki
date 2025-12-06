@@ -218,6 +218,10 @@ The following tables summarise unit test coverage for the **Auth module**, focus
 
 **Result:** 97% overall coverage across services, with **UserProfileService** as the main remaining opportunity for coverage improvement.
 
+
+### Frontend Code Coverage
+<img width="1887" height="913" alt="image" src="https://github.com/user-attachments/assets/f9a6a2ee-1a10-4844-903b-ad63c629cbe8" />
+
 ---
 
 ## 7. Planned vs Delivered Work
