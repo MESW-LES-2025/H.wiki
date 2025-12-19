@@ -221,19 +221,7 @@ These metrics will be monitored periodically to ensure alignment with product ex
 
 ---
 
-
-## **11. Product Vision Board**
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/cb31921c-c451-4e27-a89b-b5c8a9bcd1a0"
-       alt="Product vision board LES"
-       width="800">
-</p>
-
-
-
----
-
-## **12. Stakeholders**
+## **11. Stakeholders**
 
 The success of Lernia depends on a diverse ecosystem of stakeholders who interact with the platform in different ways.  
 This section consolidates all relevant groups, extending beyond end users to include all parties who influence or benefit from the system.
@@ -253,7 +241,7 @@ This stakeholder view ensures the product vision reflects the entire educational
 
 ---
 
-## **13. Vision Questions**
+## **12. Vision Questions**
 
 This section explicitly answers the core vision questions that guide the conceptual direction of the platform.
 
@@ -296,7 +284,7 @@ Defining the non-goals maintains focus and prevents misalignment during developm
 
 ---
 
-## **14. Persona Story: A Vision Grounded in Reality**
+## **13. Persona Story: A Vision Grounded in Reality**
 
 To humanise the problem and contextualise the platform, the following narrative illustrates the real-life challenges Lernia aims to resolve.
 
@@ -316,7 +304,7 @@ This story reflects the experience of thousands of students and reinforces the p
 
 ---
 
-## **15. Reflection**
+## **14. Reflection**
 
 The vision described here represents more than a technical ambition; it expresses a commitment to clarity, trust, and empowerment within the educational sphere.  
 In an environment where choice can be overwhelming, the platform aspires to act as both a guide and an enabler, turning complexity into comprehension.  
