@@ -74,6 +74,19 @@ At sprint start, the Backlog contained the following User Stories:
 |**Low (Premium)**|Personalized Suggestions|Course suggestions based on user behaviour|
 |**Low (Premium)**|Cancel Subscription|Subscription cancellation flow|
 
+<img width="1069" height="718" alt="image" src="https://github.com/user-attachments/assets/f967896d-0f06-4cac-bb3f-0ae44adbff11" />
+
+<img width="1071" height="721" alt="image" src="https://github.com/user-attachments/assets/6b36e303-cf9a-45c3-9e2c-599ab5c9cb85" />
+
+<img width="1078" height="718" alt="image" src="https://github.com/user-attachments/assets/fd1618ac-212f-44d7-a9ce-0572c7357994" />
+
+<img width="1078" height="723" alt="image" src="https://github.com/user-attachments/assets/ff8e35d7-a61d-4cfb-b2fd-0ce07ecf1fc9" />
+
+<img width="1080" height="721" alt="image" src="https://github.com/user-attachments/assets/7151e518-0c41-4f9f-a3a6-a873b9bd282a" />
+
+<img width="1077" height="718" alt="image" src="https://github.com/user-attachments/assets/744f4d19-5006-47dd-a89c-9a00acd56e5a" />
+
+
 ### **Initial Status**
 
 - All items are currently in **To Do**.
@@ -207,6 +220,16 @@ The following tables summarise unit test coverage for the **Auth module**, focus
 ---
 
 ## 7. Planned vs Delivered Work
+
+<img width="1074" height="720" alt="image" src="https://github.com/user-attachments/assets/0f7819eb-b53d-423b-b15a-fbf6778f8259" />
+
+<img width="1078" height="724" alt="image" src="https://github.com/user-attachments/assets/3a6f1c52-8f56-425e-9762-2023ed58cdfb" />
+
+<img width="1081" height="727" alt="image" src="https://github.com/user-attachments/assets/968d4ebe-d97c-4350-a872-4bb869b69609" />
+
+<img width="1086" height="732" alt="image" src="https://github.com/user-attachments/assets/918385be-6db8-45cf-aaf8-f0b88da76af1" />
+
+<img width="1081" height="727" alt="image" src="https://github.com/user-attachments/assets/1ca36f49-0ba6-4fd1-a409-e4a54475719f" />
 
 
 By the end of Iteration 4, the team had:
