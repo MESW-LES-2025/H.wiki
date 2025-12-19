@@ -268,8 +268,52 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
     
 - **US20 — Favorites List**
     
-
 ---
+
+## **4.9 Users Management Page**
+
+<img width="888" height="484" alt="image" src="https://github.com/user-attachments/assets/77c98783-557b-416d-9c0a-f89fe7521403" />
+
+### **Key Characteristics**
+
+- Existing users list with block feature.
+    
+### **Related User Stories**
+
+- **ADM01 - Manage Users**
+    
+- **ADM02 - Reset User Passwords**
+    
+---
+
+## **4.10 Universities Management Page**
+
+<img width="886" height="488" alt="image" src="https://github.com/user-attachments/assets/b0ed6cbf-3d89-411f-bec4-84906dcccbe3" />
+
+### **Key Characteristics**
+
+- Existing universities list with edit and delete features.
+    
+### **Related User Stories**
+
+- **ADM03 - Manage Universities**
+    
+---
+
+## **4.11 Reviews Management Page**
+
+<img width="886" height="488" alt="image" src="https://github.com/user-attachments/assets/5f43351c-234f-482b-ac40-8b6c74df3a3c" />
+
+### **Key Characteristics**
+
+- Existing reviews list with delete feature.
+    
+### **Related User Stories**
+
+- **ADM06 - Moderate Reviews**
+    
+---
+
 
 # **5. Navigation and Interaction Flow**
 
