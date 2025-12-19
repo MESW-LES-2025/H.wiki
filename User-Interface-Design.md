@@ -299,6 +299,19 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
 - **ADM03 - Manage Universities**
     
 ---
+## **4.11 Courses Management Page**
+
+<img width="886" height="488" alt="image" src="https://github.com/user-attachments/assets/a68e7c76-3747-4d04-a752-13a459440f42" />
+
+### **Key Characteristics**
+
+- Existing courses list with edit and delete features.
+    
+### **Related User Stories**
+
+- **ADM04 - Manage Courses**
+    
+---
 
 ## **4.11 Reviews Management Page**
 
