@@ -2,9 +2,9 @@ _Lernia - Make higher-education choices clear_
 
 ## Lernia — Make higher-education choices clear
 
-| Vision |  |  |  |
-|---|---|---|---|
-| Make higher-education selection simpler and more transparent by centralising verified programme/institution data and combining it with comparisons, community insight, and personalised recommendations. |  |  |  |
+| Vision |
+|---|
+| Make higher-education selection simpler and more transparent by centralising verified programme/institution data and combining it with comparisons, community insight, and personalised recommendations. | 
 
 | Target Group | Needs Addressed | Product Overview | Company Goals |
 |---|---|---|---|
