@@ -6,20 +6,12 @@
 
 | Target Group | Needs Addressed | Product Overview | Company Goals |
 |---|---|---|---|
-| **Primary:** Students (high school and university) comparing programmes and institutions. <br><br> **Secondary:** Parents/guardians and advisors/teachers supporting decisions. <br><br> **Users:** Students, parents/guardians, advisors/teachers, administrators, premium subscribers. | Fragmented and inconsistent information across many sources. <br><br> Limited tools to compare courses across institutions/countries. <br><br> Low transparency about real student experiences. <br><br> Lack of personalised guidance (interests, grades, mobility preferences). | Lernia is a decision-support platform for exploring and comparing universities and courses in Portugal and internationally. <br><br> Features include catalogue + search/filter, side-by-side comparison, favourites/shortlists, reviews/ratings (moderated), and premium analytics/recommendations. | Reach a strong user base among Portuguese students, then expand internationally. <br><br> Increase engagement through personalisation and community content (reviews, shortlists). <br><br> Maintain high data quality via verification and admin governance. <br><br> Achieve sustainable revenue via premium analytics and recommendation features. |
-
+| **Primary:** Students (high school and university) comparing programmes and institutions. <br><br> **Secondary:** Parents/guardians and advisors/teachers supporting decisions. <br><br> **Users:** Students, parents/guardians, advisors/teachers, administrators, premium subscribers. | Fragmented and inconsistent information across many sources. <br><br> Limited tools to compare courses across institutions/countries. <br><br> Low transparency about real student experiences. <br><br> Lack of personalised guidance (interests, grades, mobility preferences). | Lernia is a decision-support platform for exploring and comparing universities and courses in Portugal and internationally. <br><br> Features include catalogue + search/filter, side-by-side comparison, favourites/shortlists, reviews/ratings (moderated), and premium analytics/recommendations. | - Reach 100,000 registered users in the first 2 years<br><br> 
+Achieve 85% user satisfaction rate (survey-based)<br><br>Convert 10% of users to premium accounts within the first year<br><br> 
+Become a reference academic search tool in Portugal|
 
 
 # Product Vision Board
-
-| **VISION** | Guide students in their academic journey |
-|---|---|
-
-| **TARGET GROUP** | **NEEDS** | **PRODUCT** | **BUSINESS GOALS** |
-|---|---|---|---|
-| - High school students choosing their first degree.<br><br>- University students looking for transfer or master’s programs.<br><br>- Parents and academic advisors helping students make informed choices. | - Centralize and unify official information about universities and courses.<br><br>- Provide easy comparison between institutions (cost, location, admission requirements).<br><br>- Offer the perspective and feedback of local students.<br><br>- Help users discover scholarships and financial support opportunities.<br><br>- Deliver personalized recommendations and analytics to guide decisions. | Web platform (desktop and mobile). | - Reach 100,000 registered users in the first 2 years.<br><br>- Achieve 85% user satisfaction rate (survey-based).<br><br>- Convert 10% of users to premium accounts within the first year.<br><br>- Become a reference academic search tool in Portugal. |
-
-
 
 # **Product Vision**
 
