@@ -1,6 +1,4 @@
-_Lernia - Make higher-education choices clear_
-
-## Lernia — Make higher-education choices clear
+## _Lernia — Make higher-education choices clear_
 
 | Vision |
 |---|
