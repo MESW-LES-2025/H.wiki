@@ -1,3 +1,18 @@
+_Lernia - Make higher-education choices clear_
+
+## Lernia — Make higher-education choices clear
+
+| Vision |  |  |  |
+|---|---|---|---|
+| Make higher-education selection simpler and more transparent by centralising verified programme/institution data and combining it with comparisons, community insight, and personalised recommendations. |  |  |  |
+
+| Target Group | Needs Addressed | Product Overview | Company Goals |
+|---|---|---|---|
+| **Primary:** Students (high school and university) comparing programmes and institutions. <br><br> **Secondary:** Parents/guardians and advisors/teachers supporting decisions. <br><br> **Users:** Students, parents/guardians, advisors/teachers, administrators, premium subscribers. | Fragmented and inconsistent information across many sources. <br><br> Limited tools to compare courses across institutions/countries. <br><br> Low transparency about real student experiences. <br><br> Lack of personalised guidance (interests, grades, mobility preferences). | Lernia is a decision-support platform for exploring and comparing universities and courses in Portugal and internationally. <br><br> Features include catalogue + search/filter, side-by-side comparison, favourites/shortlists, reviews/ratings (moderated), and premium analytics/recommendations. | Reach a strong user base among Portuguese students, then expand internationally. <br><br> Increase engagement through personalisation and community content (reviews, shortlists). <br><br> Maintain high data quality via verification and admin governance. <br><br> Achieve sustainable revenue via premium analytics and recommendation features. |
+
+
+
+
 # **Product Vision**
 
 This document articulates the overall vision for the platform, describing its purpose, intended users, value proposition, long-term objectives, and the strategic foundations that justify its existence.
