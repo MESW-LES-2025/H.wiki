@@ -10,6 +10,16 @@
 
 
 
+# Product Vision Board
+
+| **VISION** | Guide students in their academic journey |
+|---|---|
+
+| **TARGET GROUP** | **NEEDS** | **PRODUCT** | **BUSINESS GOALS** |
+|---|---|---|---|
+| - High school students choosing their first degree.<br><br>- University students looking for transfer or master’s programs.<br><br>- Parents and academic advisors helping students make informed choices. | - Centralize and unify official information about universities and courses.<br><br>- Provide easy comparison between institutions (cost, location, admission requirements).<br><br>- Offer the perspective and feedback of local students.<br><br>- Help users discover scholarships and financial support opportunities.<br><br>- Deliver personalized recommendations and analytics to guide decisions. | Web platform (desktop and mobile). | - Reach 100,000 registered users in the first 2 years.<br><br>- Achieve 85% user satisfaction rate (survey-based).<br><br>- Convert 10% of users to premium accounts within the first year.<br><br>- Become a reference academic search tool in Portugal. |
+
+
 
 # **Product Vision**
 
