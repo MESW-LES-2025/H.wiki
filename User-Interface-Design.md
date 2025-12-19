@@ -313,7 +313,7 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
     
 ---
 
-## **4.11 Reviews Management Page**
+## **4.12 Reviews Management Page**
 
 <img width="886" height="488" alt="image" src="https://github.com/user-attachments/assets/5f43351c-234f-482b-ac40-8b6c74df3a3c" />
 
