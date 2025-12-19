@@ -82,11 +82,11 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
 
 ### **Related User Stories**
 
-- **US06 — Sign In**
+- **[US06 — Sign In](https://github.com/MESW-LES-2025/H/wiki/User-stories#22-unauthenticated-user)**
     
-- **US07 — Recover Password**
+- **[US07 — Recover Password](https://github.com/MESW-LES-2025/H/wiki/User-stories#22-unauthenticated-user)**
     
-- **US08 — Sign In using OAuth API**
+- **[US08 — Sign In using OAuth API](https://github.com/MESW-LES-2025/H/wiki/User-stories#22-unauthenticated-user)**
     
 
 ---
@@ -108,9 +108,9 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
 
 ### **Related User Stories**
 
-- **US05 — Sign Up**
+- **[US05 — Sign Up](https://github.com/MESW-LES-2025/H/wiki/User-stories#22-unauthenticated-user)**
     
-- **US08 — Sign In using OAuth API** (alternative entry to onboarding)
+- **[US08 — Sign In using OAuth API** (alternative entry to onboarding)](https://github.com/MESW-LES-2025/H/wiki/User-stories#22-unauthenticated-user)**
     
 
 ---
@@ -132,11 +132,11 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
 
 ### **Related User Stories**
 
-- **US04 — View Landing Page**
+- **[US04 — View Landing Page](https://github.com/MESW-LES-2025/H/wiki/User-stories#22-unauthenticated-user)**
     
-- **US01 — View About Us Page** (linked from footer)
+- **[US01 — View About Us Page](https://github.com/MESW-LES-2025/H/wiki/User-stories#21-user)**
     
-- **US13 / US14 / US15 — Browse content** (entry points)
+- **[US13 / US14 / US15 — Browse content (entry points)](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
 
 ---
@@ -158,11 +158,11 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
 
 ### **Related User Stories**
 
-- **US13 — View Courses Page**
+- **[US13 — View Courses Page](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US14 — View Universities Page**
+- **[US14 — View Universities Page](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US20 — Favorites List** (saving items from results)
+- **[US20 — Favorites List (saving items from results)](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
 
 ---
@@ -184,11 +184,11 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
 
 ### **Related User Stories**
 
-- **US17 — View University Details**
+- **[US17 — View University Details](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US19 — Student Reviews**
+- **[US19 — Student Reviews](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US20 — Favorites List**
+- **[US20 — Favorites List](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
 
 ---
@@ -208,11 +208,11 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
 
 ### **Related User Stories**
 
-- **US16 — View Course Details**
+- **[US16 — View Course Details](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US19 — Student Reviews**
+- **[US19 — Student Reviews](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US20 — Favorites List**
+- **[US20 — Favorites List](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
 
 ---
@@ -236,7 +236,7 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
 
 ### **Related User Stories**
 
-- **US01 — View About Us Page**
+- **[US01 — View About Us Page](https://github.com/MESW-LES-2025/H/wiki/User-stories#21-user)**
     
 
 ---
@@ -258,15 +258,15 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
 
 ### **Related User Stories**
 
-- **US09 — View Profile**
+- **[US09 — View Profile](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US10 — Edit Profile**
+- **[US10 — Edit Profile](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US11 — Log Out**
+- **[US11 — Log Out](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US12 — Delete Account**
+- **[US12 — Delete Account](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
-- **US20 — Favorites List**
+- **[US20 — Favorites List](https://github.com/MESW-LES-2025/H/wiki/User-stories#23-authenticated-user)**
     
 ---
 
@@ -280,9 +280,9 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
     
 ### **Related User Stories**
 
-- **ADM01 - Manage Users**
+- **[ADM01 - Manage Users](https://github.com/MESW-LES-2025/H/wiki/User-stories#24-administrator)**
     
-- **ADM02 - Reset User Passwords**
+- **[ADM02 - Reset User Passwords](https://github.com/MESW-LES-2025/H/wiki/User-stories#24-administrator)**
     
 ---
 
@@ -296,7 +296,7 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
     
 ### **Related User Stories**
 
-- **ADM03 - Manage Universities**
+- **[ADM03 - Manage Universities](https://github.com/MESW-LES-2025/H/wiki/User-stories#24-administrator)**
     
 ---
 ## **4.11 Courses Management Page**
@@ -309,7 +309,7 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
     
 ### **Related User Stories**
 
-- **ADM04 - Manage Courses**
+- **[ADM04 - Manage Courses](https://github.com/MESW-LES-2025/H/wiki/User-stories#24-administrator)**
     
 ---
 
@@ -323,7 +323,7 @@ Each screen connects directly to specific **User Stories**, ensuring that the vi
     
 ### **Related User Stories**
 
-- **ADM06 - Moderate Reviews**
+- **[ADM06 - Moderate Reviews](https://github.com/MESW-LES-2025/H/wiki/User-stories#24-administrator)**
     
 ---
 
