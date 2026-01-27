@@ -154,19 +154,29 @@ The production environment can be accessed here [Lernia-Production](https://lern
 
 The development environment can be accessed here [Lernia-Development](https://lernia-p6m30q9n4-samuel-oliveiras-projects-38bf8cc6.vercel.app)
 
-### 5.2 Frontend Implementations
 
-|Feature Area|Implementations|
-|---|---|
-||
+## 5.2 Frontend Implementations
 
----
+| Feature Area | Implementations |
+|--------------|-----------------|
+| **Admin Dashboard** | Complete Admin Analytics Dashboard (ADM05) implementation with reports and analytics on platform usage, course popularity, and application trends; Admin Page Routes setup; visual reports for data-driven decision making. |
+| **Premium Subscription Features** | Premium Subscription Flow (US21) with comprehensive frontend unit tests; Subscription Page with payment integration; Cancel Subscription feature with proper UI feedback; Entry probability calculator interface for premium users; Personalized recommendations display for premium users based on preferences and history. |
+| **Profile Management** | Complete Profile page implementation allowing users to complete their profile after registration with personalization options (name, location, preferences, profile image); Profile editing functionality; Change Password interface; Delete Account feature with confirmation dialogs. |
+| **Authentication & Security** | Password Recovery flow with email verification; OAuth integration UI for Sign In using Google and Facebook accounts; Authentication state management across the application. |
+| **University & Course Management** | "Explore Courses" Frontend with dynamic course listings; Manage University Data interface for administrators to add or edit university information; S3 Bucket integration for media storage (university/course images). |
+| **User Experience & Design** | Tab icon set to Iernia logo; Responsive layout and styling improvements; Loading states and error handling; FAQs section for user support and self-service help. |
+| **Testing & Quality Assurance** | Comprehensive acceptance tests implementation; User Profile acceptance tests; University and Course acceptance tests; Frontend unit tests for critical features. |
 
-### 5.3 Backend Implementations
+## 5.3 Backend Implementations
 
-|Feature Area|Implementations|
-|---|---|
-||
+| Feature Area | Implementations |
+|--------------|-----------------|
+| **Admin Features** | Admin Analytics Dashboard API (ADM05) with endpoints for platform usage statistics, course popularity metrics, and application trends; User Management API for viewing, deactivating, and deleting user accounts with security and compliance controls. |
+| **Premium Subscription System** | Premium Subscription Flow backend (US21) with payment processing integration; Subscription management endpoints; Cancel Subscription API with proper cleanup and notifications; Entry probability calculation algorithm for premium users; Personalized recommendations engine based on user history and preferences. |
+| **Authentication & Security** | Change Password implementation with validation and security checks; Password Recovery service with secure token generation and email delivery; OAuth API integration for Google and Facebook authentication; Session management and token refresh mechanisms. |
+| **User Management** | User profile CRUD operations; Account deletion with cascading data cleanup (Bug fix #171); Profile completion validation; User data integrity checks. |
+| **Content Management** | University and Course data management APIs; FAQs content delivery; S3 Bucket backend integration for media file handling and storage. |
+| **Data & Analytics** | Analytics data collection and aggregation; Reporting services for admin dashboard; Performance metrics tracking. |
 
 ---
 
