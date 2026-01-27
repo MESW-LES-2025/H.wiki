@@ -117,6 +117,7 @@ During this sprint, the team:
 
 **Demo video:**  
 
+https://github.com/user-attachments/assets/77830f7b-1c44-4700-80c4-5d92c40ef278
 
 
 ### 4.2 Deliverables
