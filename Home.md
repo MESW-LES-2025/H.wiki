@@ -177,10 +177,10 @@ This structure provides a clear, chronological view of the development process, 
 
 # 👥 **Team**
 
-|Name|GitHub|
-|---|---|
-|Ana Carolina Coutinho|[https://github.com/acarolinacc](https://github.com/acarolinacc)|
-|Maria Vieira|[https://github.com/mariajvieira](https://github.com/mariajvieira)|
-|Samuel Oliveira|[https://github.com/samuoliveira13](https://github.com/samuoliveira13)|
-|Gessica Goulart|[https://github.com/gessicagoulart](https://github.com/gessicagoulart)|
-|Felipe Ferreira|[https://github.com/fjacobf](https://github.com/fjacobf)|
+| Nome | GitHub | Contribuição |
+|---|---|---|
+| Ana Carolina Coutinho | https://github.com/acarolinacc | 20% |
+| Maria Vieira | https://github.com/mariajvieira | 20% |
+| Samuel Oliveira | https://github.com/samuoliveira13 | 20% |
+| Gessica Goulart | https://github.com/gessicagoulart | 20% |
+| Felipe Ferreira | https://github.com/fjacobf | 20% |
